@@ -9,7 +9,6 @@ import os
 from pathlib import Path, PurePosixPath
 import re
 import tarfile
-import tempfile
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -47,6 +46,8 @@ BLOCKED_PATH_TOKENS = {"raw", "logs", "deep_scan", "private", "secrets", "creden
                        "token", "tokens", "capture", "captures", "observations", "research"}
 MAX_BLOB = 90 * 1024 * 1024
 MAX_ARCHIVE = 400 * 1024 * 1024
+FROZEN_DSAT_DIR = Path(__file__).resolve().parent.parent / "source-data/dsat"
+FROZEN_DSAT_COMMIT = "9ef2472d586eedb401b33aacc8ef1f06a0b7d45b"
 
 def safe_path(path):
     p = PurePosixPath(path)
@@ -95,6 +96,8 @@ def api_json(path):
                            8 * 1024 * 1024, os.getenv("GH_TOKEN")))
 
 def get_tree(kind, offline):
+    if kind == "dsat":
+        raise ValueError("historical DSAT source is local-only")
     repo, branch, _ = SOURCES[kind]
     if offline:
         pin = json.loads((offline / "pins.json").read_text())[kind]
@@ -126,6 +129,8 @@ def get_tree(kind, offline):
     return pin, blobs
 
 def read_archive(kind, pin, blobs, offline):
+    if kind == "dsat":
+        raise ValueError("historical DSAT source is local-only")
     repo, _, _ = SOURCES[kind]
     # Full serving archive contains only files already publicly served. For catalogue
     # inputs download selected raw blobs only; never download their historical raw logs.
@@ -169,6 +174,33 @@ def verify_data(kind, pin, blobs, files):
             if data[:2] != b"\x1f\x8b":
                 raise ValueError("invalid gzip: " + path)
 
+def read_frozen_dsat(root=FROZEN_DSAT_DIR):
+    """Read the pinned six-file historical public source; never call the old repo."""
+    snapshot = json.loads((root / "SNAPSHOT.json").read_text(encoding="utf-8"))
+    if (snapshot.get("schemaVersion") != 1 or
+        snapshot.get("status") != "historical-source-snapshot-not-live-feed" or
+        snapshot.get("repo") != "ChiHin-Lio/macau-gtfs-data" or
+        snapshot.get("branch") != "main" or
+        snapshot.get("commit") != FROZEN_DSAT_COMMIT or
+        set(snapshot.get("files", {})) != DSAT_FILES):
+        raise ValueError("unexpected frozen DSAT provenance or file set")
+    actual = {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()}
+    if actual != DSAT_FILES | {"SNAPSHOT.json"}:
+        raise ValueError("unexpected file in frozen DSAT snapshot")
+    blobs, files = {}, {}
+    for path, item in snapshot["files"].items():
+        target = root / path
+        if (not allowed("dsat", path) or target.is_symlink() or
+            not target.resolve().is_relative_to(root.resolve())):
+            raise ValueError("unsafe frozen DSAT path: " + path)
+        data = target.read_bytes()
+        if hashlib.sha256(data).hexdigest() != item["sha256"]:
+            raise ValueError("frozen DSAT SHA-256 mismatch: " + path)
+        blobs[path] = {"size": item["bytes"], "sha": item["gitBlobSha"]}
+        files[path] = data
+    verify_data("dsat", FROZEN_DSAT_COMMIT, blobs, files)
+    return FROZEN_DSAT_COMMIT, blobs, files
+
 def write_index(out, manifest):
     links = [
         ("巴士站點", "bus-stops.json"), ("路線資料", "route-metadata.json"),
@@ -200,9 +232,12 @@ def stage(out, offline=None):
                           "raw_logs, deep_scan, research notebooks and private capture material excluded."],
                 "sources": {}, "files": {}}
     for kind, (repo, branch, prefix) in SOURCES.items():
-        pin, blobs = get_tree(kind, offline)
-        files = read_archive(kind, pin, blobs, offline)
-        verify_data(kind, pin, blobs, files)
+        if kind == "dsat":
+            pin, blobs, files = read_frozen_dsat()
+        else:
+            pin, blobs = get_tree(kind, offline)
+            files = read_archive(kind, pin, blobs, offline)
+            verify_data(kind, pin, blobs, files)
         manifest["sources"][kind] = {"repo": "ChiHin-Lio/" + repo, "branch": branch,
                                       "commit": pin, "files": len(files)}
         for path, data in sorted(files.items()):

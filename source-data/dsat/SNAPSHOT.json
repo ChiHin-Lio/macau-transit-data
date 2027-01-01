@@ -1,0 +1,41 @@
+{
+  "branch": "main",
+  "commit": "9ef2472d586eedb401b33aacc8ef1f06a0b7d45b",
+  "files": {
+    "bus-stops.json": {
+      "bytes": 187097,
+      "gitBlobSha": "472c69e80c5c7997debcb9952e7e0f1c419b4741",
+      "sha256": "ebc99f35bc331871039242efe708fbf9682152a8f0bc0005c17577fc9ac6fcb7"
+    },
+    "dsat-data/BUS_POLE.csv": {
+      "bytes": 133376,
+      "gitBlobSha": "c81f76587b6a169870bc7d77dc6b74486faa8a4d",
+      "sha256": "a84d8e1a5d9d62c9f708d961589a396551466bde2f432e1197a65d4464641dd2"
+    },
+    "dsat-data/ROUTE_NETWORK.csv": {
+      "bytes": 94763,
+      "gitBlobSha": "8157f82e3850ac79239caa45f8329d34866ce0f1",
+      "sha256": "615da5bd14f9ffe7faefa682f20200a641edc03e46b8e6e65c8886e21e9fabec"
+    },
+    "operators.json": {
+      "bytes": 1705,
+      "gitBlobSha": "03e3c4686f81bd270fa62e92eb6aded24cabb65c",
+      "sha256": "2346cb1b150c5e76f2b6e733e759e0397852f647be815320fd4e99414107b91d"
+    },
+    "route-metadata.json": {
+      "bytes": 230303,
+      "gitBlobSha": "99e541207b7c00353fb08a38a201d6b744e60a80",
+      "sha256": "e2f3a0d0995f2458680a3edca73d793d8f49d284642418cba97d482dd7926bac"
+    },
+    "route-stops.json": {
+      "bytes": 20440,
+      "gitBlobSha": "32ea38c1df07aca53152d5bf9951624675157384",
+      "sha256": "b94bac9f8c89c5fc8d908ad7f73e767f05071f054761709719088f3aa3153655"
+    }
+  },
+  "notes": "Six exact public source files only; not official GTFS, not current route catalogue; no raw_logs/deep_scan or research data.",
+  "repo": "ChiHin-Lio/macau-gtfs-data",
+  "schemaVersion": 1,
+  "sourceCommitDate": "2026-09-16T16:00:32Z",
+  "status": "historical-source-snapshot-not-live-feed"
+}

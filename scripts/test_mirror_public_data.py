@@ -1,5 +1,9 @@
 import hashlib
 import unittest
+import shutil
+import tempfile
+from pathlib import Path
+from unittest.mock import patch
 import mirror_public_data as mirror
 
 class MirrorPolicyTests(unittest.TestCase):
@@ -43,6 +47,35 @@ class MirrorPolicyTests(unittest.TestCase):
         meta = {path: {"size": len(bad), "sha": mirror.git_blob_sha(bad)}}
         with self.assertRaisesRegex(ValueError, "invalid JSON"):
             mirror.verify_data("cdn", "unused", meta, {path: bad})
+
+    def test_frozen_snapshot_has_no_network_dependency(self):
+        with patch.object(mirror, "http", side_effect=AssertionError("unexpected network")), patch.object(mirror, "api_json", side_effect=AssertionError("unexpected API")):
+            pin, blobs, files = mirror.read_frozen_dsat()
+        self.assertEqual(pin, mirror.FROZEN_DSAT_COMMIT)
+        self.assertEqual(set(files), mirror.DSAT_FILES)
+        self.assertEqual(len(blobs), 6)
+        with self.assertRaisesRegex(ValueError, "local-only"):
+            mirror.get_tree("dsat", None)
+        with self.assertRaisesRegex(ValueError, "local-only"):
+            mirror.read_archive("dsat", pin, blobs, None)
+
+    def test_frozen_snapshot_tamper_and_unexpected_file_fail_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            snap = Path(tmp) / "dsat"
+            shutil.copytree(mirror.FROZEN_DSAT_DIR, snap)
+            with (snap / "route-metadata.json").open("ab") as f:
+                f.write(b" ")
+            with self.assertRaisesRegex(ValueError, "SHA-256 mismatch"):
+                mirror.read_frozen_dsat(snap)
+            shutil.copy2(mirror.FROZEN_DSAT_DIR / "route-metadata.json", snap / "route-metadata.json")
+            (snap / "extra.json").write_text("{}")
+            with self.assertRaisesRegex(ValueError, "unexpected file"):
+                mirror.read_frozen_dsat(snap)
+
+    def test_live_manifest_contract_requires_https_redirect(self):
+        workflow = (Path(__file__).resolve().parent.parent / ".github/workflows/mirror-public-data.yml").read_text()
+        self.assertIn("--proto '=https' --proto-redir '=https'", workflow)
+        self.assertIn("Live manifest could not be verified over trusted HTTPS", workflow)
 
 if __name__ == "__main__":
     unittest.main()

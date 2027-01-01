@@ -53,11 +53,17 @@ jobs:
             git -C "$SERVING" push origin HEAD:gh-pages
           fi
           deploy=true
-          # Retry a failed or stale deployment even when the serving tree is unchanged.
-          if [[ "${FORCE_REDEPLOY:-false}" != true ]] &&
-             curl -fsSL --max-time 15 "https://chihin-lio.github.io/macau-transit-data/_mirror-manifest.json?run=${GITHUB_RUN_ID}" -o "$RUNNER_TEMP/live-manifest.json" &&
-             cmp -s "$STAGE/_mirror-manifest.json" "$RUNNER_TEMP/live-manifest.json"; then
-            deploy=false
+          # Never accept an HTTP downgrade or an invalid certificate as live verification.
+          # If the Pages domain is awaiting HTTPS, deployment may retry, but no success
+          # assertion about live HTTPS is made.
+          if [[ "${FORCE_REDEPLOY:-false}" != true ]]; then
+            if curl -fsSL --proto '=https' --proto-redir '=https' --max-time 15 "https://chihin-lio.github.io/macau-transit-data/_mirror-manifest.json?run=${GITHUB_RUN_ID}" -o "$RUNNER_TEMP/live-manifest.json"; then
+              if cmp -s "$STAGE/_mirror-manifest.json" "$RUNNER_TEMP/live-manifest.json"; then
+                deploy=false
+              fi
+            else
+              echo "::warning::Live manifest could not be verified over trusted HTTPS; retaining verification gate and retrying Pages deployment."
+            fi
           fi
           echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
       - name: Upload verified Pages artifact
