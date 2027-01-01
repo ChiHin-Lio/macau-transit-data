@@ -42,6 +42,9 @@ REQUIRED = {
     "dsat": DSAT_FILES,
 }
 SAFE_DIRS = {"corridor-baseline", "lrt", "models", "road-eta"}
+# Fail closed if private/raw material is accidentally placed under a public prefix.
+BLOCKED_PATH_TOKENS = {"raw", "logs", "deep_scan", "private", "secrets", "credentials",
+                       "token", "tokens", "capture", "captures", "observations", "research"}
 MAX_BLOB = 90 * 1024 * 1024
 MAX_ARCHIVE = 400 * 1024 * 1024
 
@@ -53,6 +56,9 @@ def safe_path(path):
 
 def allowed(kind, path):
     if not safe_path(path):
+        return False
+    tokens = set(re.split(r"[/_.-]", path.lower()))
+    if tokens.intersection(BLOCKED_PATH_TOKENS):
         return False
     if kind == "bus":
         return path in BUS_FILES

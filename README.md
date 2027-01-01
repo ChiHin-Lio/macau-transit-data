@@ -30,6 +30,12 @@
 
 本庫僅讀取上述公共來源，在每半小時排程或手動觸發時，核對完整 Git tree、逐檔 Git blob SHA、JSON 格式並生成 SHA-256 清單；成功後才推送 `gh-pages`、發佈網站。未經驗證的路徑、新資料類別或缺檔會中止發佈，保留上次有效版本。Repo 內 GitHub token 只需本庫權限，不需要任何舊庫或 VPS 的金鑰。Pages 失敗時下次排程可重試；舊來源及其 CDN 完全不修改。
 
+## 維護守則
+
+新增已公開模型、版本化幾何、輕軌等檔案可沿用現有前綴，毋須逐個版本修改。新增根目錄資料類別、資料格式或來源資料路徑，先核實確實公開且有必要，才修改 `scripts/mirror_public_data.py` 中對應 `ROOT_JSON`／`SAFE_DIRS`／來源檔案清單，並加入測試。即使位於允許前綴，帶 raw/logs/private/credentials 等標記的路徑仍禁止自動發佈。禁止把研究或原始採集紀錄放入公開分支。
+
+    python3 -m unittest discover -s scripts -p 'test_*.py'
+
 ## 遷移規則
 
 1. 現有根目錄檔案與舊 CDN 保持逐位元一致。逐個 App、Worker、MCP、CI 更新入口及驗收；舊入口作兼容後備。
