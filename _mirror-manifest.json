@@ -1,0 +1,605 @@
+{
+  "files": {
+    "bus-stops.json": {
+      "bytes": 193166,
+      "gitBlobSha": "a6f790775d3214d32f04512bbc4d5a875b23bbb3",
+      "sha256": "8b736f7994d5c6d57cf9c034fb43957598e256331ec9b3164c541df8040410f5",
+      "source": "cdn",
+      "sourcePath": "bus-stops.json"
+    },
+    "bus_departure_baseline.json": {
+      "bytes": 567128,
+      "gitBlobSha": "bd6b37c9b6c2452a76364add691680e1984c6ab6",
+      "sha256": "1e01fa24d7bc0351a04b9ea9009465b4fd5fb0a309c8c80609463cd54b6eeb63",
+      "source": "cdn",
+      "sourcePath": "bus_departure_baseline.json"
+    },
+    "corridor-baseline-manifest.json": {
+      "bytes": 783,
+      "gitBlobSha": "be6121b44ca2195d598a580a1e302d81721aa766",
+      "sha256": "27eb2966e28595d335d4ad21fcb74da1809c03db8e2ea73b43ce91b7a3d894e8",
+      "source": "cdn",
+      "sourcePath": "corridor-baseline-manifest.json"
+    },
+    "corridor-baseline/corridor_historical_20261005-6cafaec422cf.json": {
+      "bytes": 14762097,
+      "gitBlobSha": "01baf3e0240dc6782bd8c6d1131b81ecf67b11b7",
+      "sha256": "6cafaec422cf9275a46045375cced57856b7fec190f0cb3759e0e6903a7c31b6",
+      "source": "cdn",
+      "sourcePath": "corridor-baseline/corridor_historical_20261005-6cafaec422cf.json"
+    },
+    "journey-baseline-v1.json.gz": {
+      "bytes": 130277,
+      "gitBlobSha": "150c9e9b3bd5ba485377c0843ef2bbe2956fa840",
+      "sha256": "d98a48ad6c7ede4a010c84f8297efdfb2918f7119e0dcf647a4cfb62adfb7eab",
+      "source": "cdn",
+      "sourcePath": "journey-baseline-v1.json.gz"
+    },
+    "journey-detours.json": {
+      "bytes": 693,
+      "gitBlobSha": "137f4eeda5e27e0a4a1c20ef6202ff4c67be9df7",
+      "sha256": "2c5292e54209e712de1bfb5c5835391546713daa0c3b6adee16a45aa5d7c8347",
+      "source": "cdn",
+      "sourcePath": "journey-detours.json"
+    },
+    "journey-seasonal-service.json": {
+      "bytes": 3477,
+      "gitBlobSha": "00017126cfb38433f51f80b5dbb297a006f8a2a1",
+      "sha256": "3857849690a0452e7b0baefbb5635f57a8aad297b3c9c03d027ba3b578d779a1",
+      "source": "cdn",
+      "sourcePath": "journey-seasonal-service.json"
+    },
+    "lrt/lrt-lines.json": {
+      "bytes": 33990,
+      "gitBlobSha": "0fe8710fcb38845f87220528ef86d7c5fd919efe",
+      "sha256": "d8006d372986c6b39bd97e935ca8d9ce9aa3f47ba4a295e0bfbd65d04694ae9d",
+      "source": "cdn",
+      "sourcePath": "lrt/lrt-lines.json"
+    },
+    "lrt/lrt-manifest.json": {
+      "bytes": 9162,
+      "gitBlobSha": "0dffff82f4d76c94990dc11991929735d7d0227f",
+      "sha256": "59e37e6b3a8e84779e46cfb486ec231440b35e2188418c57d59dae6d463f3525",
+      "source": "cdn",
+      "sourcePath": "lrt/lrt-manifest.json"
+    },
+    "lrt/lrt-stations.json": {
+      "bytes": 3247,
+      "gitBlobSha": "1c7ede5238cad67e2c1f3f5a002dc275a719e2fa",
+      "sha256": "83088e5641575e2793baffe9be0a6a7dd957765f7b64166d168240ad9013c6aa",
+      "source": "cdn",
+      "sourcePath": "lrt/lrt-stations.json"
+    },
+    "lrt/lrt-trips-friday.json": {
+      "bytes": 888533,
+      "gitBlobSha": "ab8bea01afb3bdc0267884c2c82c8f132ea9830a",
+      "sha256": "ef23f8f693f47b4d8568a7266168f303eaab0481a637d64bcb7401834bb49e7f",
+      "source": "cdn",
+      "sourcePath": "lrt/lrt-trips-friday.json"
+    },
+    "lrt/lrt-trips-mon_thu.json": {
+      "bytes": 854701,
+      "gitBlobSha": "21e0ae15bfd9df3ffd4ed7e8b6ab10aba1c5d43f",
+      "sha256": "4e73703af6e26b7a51017d22d42170d5cceb80d88b01f2fed0cab1c7f5b9634b",
+      "source": "cdn",
+      "sourcePath": "lrt/lrt-trips-mon_thu.json"
+    },
+    "lrt/lrt-trips-sat_sun.json": {
+      "bytes": 836665,
+      "gitBlobSha": "447fb265fa84e9fe1aa87d8ff4f1424e67a14466",
+      "sha256": "5f12e688953a757a363185339f242fd532ce131a07404c3de5ce068059f339be",
+      "source": "cdn",
+      "sourcePath": "lrt/lrt-trips-sat_sun.json"
+    },
+    "mini-macau-bus-service-hours.json": {
+      "bytes": 33337,
+      "gitBlobSha": "35b929f7b518974917f19c91101248ce0d5aed86",
+      "sha256": "822145b7b1891d6391d28ddb9e1c888d355a42fd82af872e4e3e2f04af4d5b08",
+      "source": "cdn",
+      "sourcePath": "mini-macau-bus-service-hours.json"
+    },
+    "model-manifest.json": {
+      "bytes": 1208,
+      "gitBlobSha": "dfbb810f4af3ee75a0807c3d6b1a7d0875442695",
+      "sha256": "7018ccba695a528214708129dd7a66436a7b50a6ca4f95855d18a810f7a562b7",
+      "source": "cdn",
+      "sourcePath": "model-manifest.json"
+    },
+    "models/315a4d5f7374/manifest.json": {
+      "bytes": 239,
+      "gitBlobSha": "69843fb4206b16624e026d18df7d5d8ce7b7212a",
+      "sha256": "8a7481726206cfead38f85abeb062e65a79e5d5443a718078b25985aafa0f876",
+      "source": "cdn",
+      "sourcePath": "models/315a4d5f7374/manifest.json"
+    },
+    "models/315a4d5f7374/sunlight-bus-tcm.glb": {
+      "bytes": 2476900,
+      "gitBlobSha": "57050e10471da06282ba4cc5f629ec5b7e01b0f3",
+      "sha256": "f6d9ac737fe05817299391d9d588d086fcc39fc541e620831b8364b27ba964af",
+      "source": "cdn",
+      "sourcePath": "models/315a4d5f7374/sunlight-bus-tcm.glb"
+    },
+    "models/315a4d5f7374/sunlight-bus-transmac.glb": {
+      "bytes": 2530272,
+      "gitBlobSha": "5bbfeb385535eacf4b16dea516b0b67345ef7f35",
+      "sha256": "0f1aff83324f48a0f95776f60a820fffe3a298ac054efe16937fb720fe248934",
+      "source": "cdn",
+      "sourcePath": "models/315a4d5f7374/sunlight-bus-transmac.glb"
+    },
+    "models/5809d3b0335b/macau-tower.glb": {
+      "bytes": 2478028,
+      "gitBlobSha": "944ec5a033b4dc9124ee161faa36eb3b610c48ca",
+      "sha256": "c9d58687d5eb9787a664562ee515414c8f39569c0c0c8b3c3597aac8751956ed",
+      "source": "cdn",
+      "sourcePath": "models/5809d3b0335b/macau-tower.glb"
+    },
+    "models/5809d3b0335b/manifest.json": {
+      "bytes": 595,
+      "gitBlobSha": "b059db20d1b60e17dc47203ee7efefb574ccb7f6",
+      "sha256": "2241cbe67b11054e214cf36dea6789a993f2e127babca784b5265a609913f64c",
+      "source": "cdn",
+      "sourcePath": "models/5809d3b0335b/manifest.json"
+    },
+    "models/5809d3b0335b/sunlight-bus-hzmb.glb": {
+      "bytes": 565516,
+      "gitBlobSha": "936ac4140d12e77c8d2cbef4c9b4f80be2e4bbec",
+      "sha256": "70a49de74364a15e9cde7b81e3fc3b6bcc1dc6cd11d2fc223dd9d11242a4097f",
+      "source": "cdn",
+      "sourcePath": "models/5809d3b0335b/sunlight-bus-hzmb.glb"
+    },
+    "models/5809d3b0335b/sunlight-bus-tcm.glb": {
+      "bytes": 496776,
+      "gitBlobSha": "29b73b8fcbc1efdd7c98d15b5e46838dccf4c953",
+      "sha256": "e2f4b4cf5e0a930690c6cf2e392d2b7c0fdc7b508382b2bc85d5170af2cfd683",
+      "source": "cdn",
+      "sourcePath": "models/5809d3b0335b/sunlight-bus-tcm.glb"
+    },
+    "models/5809d3b0335b/sunlight-bus-transmac.glb": {
+      "bytes": 586828,
+      "gitBlobSha": "ecd9b7297cf6b1938d08d9c1a727f581d83b5f34",
+      "sha256": "51143be085350b6cbc2634ef1650cce1f89ccf48acff04695a31cb5c51682d80",
+      "source": "cdn",
+      "sourcePath": "models/5809d3b0335b/sunlight-bus-transmac.glb"
+    },
+    "models/5809d3b0335b/sunlight-bus.glb": {
+      "bytes": 41796,
+      "gitBlobSha": "38ac1c23f7ad4fa6d1c64d7cc5a97f4636cf44e7",
+      "sha256": "41247a2cbb34c336672cb91a9025d649565ec7e19ac1f6ad84ea355943729e6c",
+      "source": "cdn",
+      "sourcePath": "models/5809d3b0335b/sunlight-bus.glb"
+    },
+    "models/5809d3b0335b/sunlight-car.glb": {
+      "bytes": 214796,
+      "gitBlobSha": "dac6503105794833f7208bfeebf523d473274d56",
+      "sha256": "508d3903e46b5f9e1627d1ed926b546569d67d2f75b0923d99af12ba97fa9726",
+      "source": "cdn",
+      "sourcePath": "models/5809d3b0335b/sunlight-car.glb"
+    },
+    "models/eta/20261108-split-travel-p50-v1/dwell_en_route_all_available_p50.json": {
+      "bytes": 1132576,
+      "gitBlobSha": "6090c1ba92096e60a6016dc6c9c3aeddc5daf2fa",
+      "sha256": "5beae8ce406730299fa0c98ed06e7896c2c78fe1679d4052e736853c6491a316",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261108-split-travel-p50-v1/dwell_en_route_all_available_p50.json"
+    },
+    "models/eta/20261108-split-travel-p50-v1/dwell_en_route_all_available_p50.manifest.json": {
+      "bytes": 180313,
+      "gitBlobSha": "5080f2dc79dbc0ae87949e3af92419d453f0d6c1",
+      "sha256": "a01cb42e5e813c2940d86dbe9d942dce0c0730c58a7620979a133609d839d3ec",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261108-split-travel-p50-v1/dwell_en_route_all_available_p50.manifest.json"
+    },
+    "models/eta/20261108-split-travel-p50-v1/release.json": {
+      "bytes": 523,
+      "gitBlobSha": "b6da56c262703881c321d097c7db4293703ecb45",
+      "sha256": "61e7ebe2bfaa460e3fcf65aa9a5e1a30c68182b3b92db1d7c15a4f8bc91c4ea7",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261108-split-travel-p50-v1/release.json"
+    },
+    "models/eta/20261108-split-travel-p50-v1/running_all_available_p50.json": {
+      "bytes": 756207,
+      "gitBlobSha": "76c4ef90575a09cc66d86a84a42310fc7b90dfc5",
+      "sha256": "3b3ed3228bf23d554ddbe4d962ccc5722f889ca5211b115a8a940da8ace8a7ec",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261108-split-travel-p50-v1/running_all_available_p50.json"
+    },
+    "models/eta/20261108-split-travel-p50-v1/running_all_available_p50.manifest.json": {
+      "bytes": 181656,
+      "gitBlobSha": "35836876ae2b0b1632b1ff4ea39467f833edf26b",
+      "sha256": "904096799ad47fdbf6967852b047a57189dc1819047e71cfeff3fa84e1a41035",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261108-split-travel-p50-v1/running_all_available_p50.manifest.json"
+    },
+    "models/eta/20261108-split-travel-p50-v1/serving.json": {
+      "bytes": 3067,
+      "gitBlobSha": "49cce9a3269871fca8bc87210cfb88be359ee842",
+      "sha256": "77188656db00178cc6eaa13fcd8bb0316fcbbd244dd1d92af4756e236b768217",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261108-split-travel-p50-v1/serving.json"
+    },
+    "models/eta/20261115-split-travel-p50-v2/dwell_en_route_p50_final_new8.json": {
+      "bytes": 1343942,
+      "gitBlobSha": "f56de79797ff1481421c7fada1b604705388ad19",
+      "sha256": "ebbea5d62da66c9d304ff101af55ffe08c70c4a7f7dd8820928b51566653a6c2",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v2/dwell_en_route_p50_final_new8.json"
+    },
+    "models/eta/20261115-split-travel-p50-v2/dwell_en_route_p50_final_new8.manifest.json": {
+      "bytes": 238424,
+      "gitBlobSha": "46ec2b1bad270b31cdc2c3355d68f07ef594c5de",
+      "sha256": "6420ad592556928424007c030407763473ecefe004e41c2f3f91bad4f7ab91af",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v2/dwell_en_route_p50_final_new8.manifest.json"
+    },
+    "models/eta/20261115-split-travel-p50-v2/release.json": {
+      "bytes": 5842,
+      "gitBlobSha": "f8d1551ac06877c5a2b19605449253712ce2ce8f",
+      "sha256": "a8fc064d6599606eefbb78551b9f5645af9c9e272c285d162c10cc46d604c06d",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v2/release.json"
+    },
+    "models/eta/20261115-split-travel-p50-v2/running_p50_final_new8.json": {
+      "bytes": 934315,
+      "gitBlobSha": "523be584ff7422e00450716be7bb20e9ab2f1ab9",
+      "sha256": "46b4c2973151a494867d471b3251aa29e238a90988783c460feebc504a692b28",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v2/running_p50_final_new8.json"
+    },
+    "models/eta/20261115-split-travel-p50-v2/running_p50_final_new8.manifest.json": {
+      "bytes": 241238,
+      "gitBlobSha": "0ca96380788f1f37ec06abcf50bc75a98302e944",
+      "sha256": "82be9d71b464c194a92fa9d87c82808de7667da0c512c3fc8d6973c935601f1f",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v2/running_p50_final_new8.manifest.json"
+    },
+    "models/eta/20261115-split-travel-p50-v2/serving.json": {
+      "bytes": 3055,
+      "gitBlobSha": "c6a0d5af061f0e23b934a0b5c5f9eda75ae92525",
+      "sha256": "0befbf6c7f1d83003b20b7027d795eb603c55cc2c740cfe0442239b79372f608",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v2/serving.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/bus_departure_baseline.json": {
+      "bytes": 574257,
+      "gitBlobSha": "e8280e931e44d360b79921d1df9ad3528b03b705",
+      "sha256": "3ee695c42d914697caf13314f7d85ba0206ae725dc545591fec3e78e46a334a9",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/bus_departure_baseline.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/dwell_en_route_p50_final_new8.json": {
+      "bytes": 1343942,
+      "gitBlobSha": "f56de79797ff1481421c7fada1b604705388ad19",
+      "sha256": "ebbea5d62da66c9d304ff101af55ffe08c70c4a7f7dd8820928b51566653a6c2",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/dwell_en_route_p50_final_new8.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/dwell_en_route_p50_final_new8.manifest.json": {
+      "bytes": 238424,
+      "gitBlobSha": "46ec2b1bad270b31cdc2c3355d68f07ef594c5de",
+      "sha256": "6420ad592556928424007c030407763473ecefe004e41c2f3f91bad4f7ab91af",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/dwell_en_route_p50_final_new8.manifest.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/en_route_remaining.json": {
+      "bytes": 346893,
+      "gitBlobSha": "e91252800d0af4b46ebc7b1d36e904963abcc9b7",
+      "sha256": "6a0d2441359f43e7473104c96b702652152668f7c6e3cabe619df5866b2cd1de",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/en_route_remaining.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/fit-verification-receipt.json": {
+      "bytes": 649,
+      "gitBlobSha": "77f928ccffb31556af4eab806c7197926ca6af9b",
+      "sha256": "d3d169d621dbd9181730e23690000bdfbad65e530601d2b60b59da5b5ac3ae78",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/fit-verification-receipt.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/native-fixtures.json": {
+      "bytes": 106588,
+      "gitBlobSha": "cad47a5d598d67586bf2feb5ba21c4470142b9bf",
+      "sha256": "cd2ab78350dafdc3cb985fa9614a881758b4f3f12d2f63fa7403373abd4ceebe",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/native-fixtures.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/occurrence-support-receipt.json": {
+      "bytes": 538,
+      "gitBlobSha": "392dc70f2ed7941ee2b4e480192e7bcec5d04616",
+      "sha256": "7e9cd76edae2c0d519e8d34f1f73102414cbd8c51bbfd97d6f51d2f428ca7fbf",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/occurrence-support-receipt.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/release.json": {
+      "bytes": 4182,
+      "gitBlobSha": "97329abe0d7d2c8e6799212e23ec43537ab45802",
+      "sha256": "6197119cc73e3c26f2ec560638424e48ee37338f3a842fc85d57e3710cb4b17c",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/release.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/remaining-serving.json": {
+      "bytes": 2488,
+      "gitBlobSha": "7b31ea3ba19596ea488643bab1f19dcf4737e19d",
+      "sha256": "ba675e66911b44f87d61793004989766ec4a6e8b6d5052b44e4ab332950ccead",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/remaining-serving.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/report.json": {
+      "bytes": 3075,
+      "gitBlobSha": "f93f6aa7488c176fbc1ee4802ddc87484f614797",
+      "sha256": "c08bc9e1be7d4109da52c64e3200c921761a3f44f92d21def23398fa5015298f",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/report.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/running_p50_final_new8.json": {
+      "bytes": 934315,
+      "gitBlobSha": "523be584ff7422e00450716be7bb20e9ab2f1ab9",
+      "sha256": "46b4c2973151a494867d471b3251aa29e238a90988783c460feebc504a692b28",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/running_p50_final_new8.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/running_p50_final_new8.manifest.json": {
+      "bytes": 241238,
+      "gitBlobSha": "0ca96380788f1f37ec06abcf50bc75a98302e944",
+      "sha256": "82be9d71b464c194a92fa9d87c82808de7667da0c512c3fc8d6973c935601f1f",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/running_p50_final_new8.manifest.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/serving.json": {
+      "bytes": 3502,
+      "gitBlobSha": "b344f0e7d8320b6c01bb300cca610d14788ea6f5",
+      "sha256": "838c65068e71820cb2f28e1bd0d7e7f8e049ace79fb16ae15a183438370bfc2e",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/serving.json"
+    },
+    "models/eta/20261115-split-travel-p50-v3/terminal_remaining.json": {
+      "bytes": 134158,
+      "gitBlobSha": "91ba7450058ab2aa8577a8eae3c3b5aab269c514",
+      "sha256": "43dee6c2b6a379efa7aba9863cad77af3a561238c66cac4976f6f83f7e265324",
+      "source": "cdn",
+      "sourcePath": "models/eta/20261115-split-travel-p50-v3/terminal_remaining.json"
+    },
+    "models/eta/latest.json": {
+      "bytes": 193,
+      "gitBlobSha": "7181bfebf8267fea72b79ee0ab888f68cc51c428",
+      "sha256": "8b0d0c8679eb39b2613374ef47551d23ea7f77b888a73ff72ccfbc5bec00d8c8",
+      "source": "cdn",
+      "sourcePath": "models/eta/latest.json"
+    },
+    "official-geometry-manifest.json": {
+      "bytes": 45030,
+      "gitBlobSha": "aa52a03a266a2a784fc432d385be3675361c7b69",
+      "sha256": "d82d344d336adfc19b646abe83442dfccba244e029b4295de4f71cde6dec1242",
+      "source": "cdn",
+      "sourcePath": "official-geometry-manifest.json"
+    },
+    "operators.json": {
+      "bytes": 1928,
+      "gitBlobSha": "a5ca015c810c8ccbbab6a3cad5f11a640b49d817",
+      "sha256": "5be758538ffe05003df6a615dbc1e24e6b22f27c3e89e3f37a5a025c2b71b626",
+      "source": "cdn",
+      "sourcePath": "operators.json"
+    },
+    "parking_analytics.json": {
+      "bytes": 30518,
+      "gitBlobSha": "e9a4c534442297152b21e2b882f5399e939beba3",
+      "sha256": "63388fa32fe85a67c8a3dabe781821140983bbab5d94a6e7d17b1b6968374615",
+      "source": "cdn",
+      "sourcePath": "parking_analytics.json"
+    },
+    "predict_results.json": {
+      "bytes": 72801,
+      "gitBlobSha": "89314b6106bf8eb4735ffce1a8d70dda9c41aa7b",
+      "sha256": "d688a18e7bdfc659c52597ec5e1767eec645f90f8fff73615b07eef846b38f47",
+      "source": "cdn",
+      "sourcePath": "predict_results.json"
+    },
+    "road-eta/20261004-59c72ece0f66/macao-route-geometry-official-20261004.json": {
+      "bytes": 5881515,
+      "gitBlobSha": "5347cf0fc9984666a7bb78b2bc5ad2212407a44b",
+      "sha256": "76ccb8259b9394c41b09ee55a8aea23d2a61d0817fb7ad9b1f9aacf4b586a0e5",
+      "source": "cdn",
+      "sourcePath": "road-eta/20261004-59c72ece0f66/macao-route-geometry-official-20261004.json"
+    },
+    "road-eta/20261004-59c72ece0f66/road_model_v1.json.gz": {
+      "bytes": 13581145,
+      "gitBlobSha": "e85b8ef8108f8d1f3187250910180eedb60e175c",
+      "sha256": "39a9959da4a8bb1fc3668b9c521055277d635b0269be6fcb4ee8f9bbdc4d1a07",
+      "source": "cdn",
+      "sourcePath": "road-eta/20261004-59c72ece0f66/road_model_v1.json.gz"
+    },
+    "road-eta/20261004-59c72ece0f66/road_network_v1.json": {
+      "bytes": 5334176,
+      "gitBlobSha": "6e1fdc03fa2aae78462e5f21eee7a3e34a74959e",
+      "sha256": "6645066925b973d630d16c93c32e6824a437e892e27da06589340b929084f6d3",
+      "source": "cdn",
+      "sourcePath": "road-eta/20261004-59c72ece0f66/road_network_v1.json"
+    },
+    "road-eta/20261004-59c72ece0f66/road_service_runtime_v1.json": {
+      "bytes": 18427343,
+      "gitBlobSha": "7bf2f13917b9b92f4a70c1e3dffb58a69c51fbc2",
+      "sha256": "85dcd032bc7f1dd15e31c164899a18d369d8d77edbfbc88e463efb9801c4b78b",
+      "source": "cdn",
+      "sourcePath": "road-eta/20261004-59c72ece0f66/road_service_runtime_v1.json"
+    },
+    "road-eta/20261004-59c72ece0f66/route_paths_v1.json": {
+      "bytes": 19110673,
+      "gitBlobSha": "ef6e041b804c08f90ee42abee36fce771f4d32e5",
+      "sha256": "8cfb5923b4a3b02af257c5491e77fccb00ca94e05eec0ec9fa4b28741646fd4b",
+      "source": "cdn",
+      "sourcePath": "road-eta/20261004-59c72ece0f66/route_paths_v1.json"
+    },
+    "road-runtime-manifest.json": {
+      "bytes": 4328,
+      "gitBlobSha": "67a9aec73d4e18953d33ac40b599be67d039470f",
+      "sha256": "ff778c64b0d265fa76a2c11256f5530e473e1da56820974d3c5e19efa0a0e1ea",
+      "source": "cdn",
+      "sourcePath": "road-runtime-manifest.json"
+    },
+    "route-metadata.json": {
+      "bytes": 227840,
+      "gitBlobSha": "35c65e404f9d2a84942912eec2b88e6a6b06a3c7",
+      "sha256": "87430ea147346a808279b615d704b7c292271a76902c46f6950cddc83afd6d92",
+      "source": "cdn",
+      "sourcePath": "route-metadata.json"
+    },
+    "route-stops.json": {
+      "bytes": 32193,
+      "gitBlobSha": "64f5f09888607358d5ba0fd3e8e99e172139b955",
+      "sha256": "e70281f057bb2dd6e807bda6e052f64e5ea35d7c24a00044851d66d0e6e8f143",
+      "source": "cdn",
+      "sourcePath": "route-stops.json"
+    },
+    "route_polylines.json": {
+      "bytes": 2916083,
+      "gitBlobSha": "05934c7208f6ce995bd2e61e2adbbc37c070705e",
+      "sha256": "5d26e7c33fc4fce3e68aede3b74f1c96e206654b397a48a6e655c3a22a1361d7",
+      "source": "cdn",
+      "sourcePath": "route_polylines.json"
+    },
+    "route_polylines_20260925_d1a2a4c82e37.audit.json": {
+      "bytes": 87897,
+      "gitBlobSha": "d88ebbf67a21cf40dd351a88344234a669cce984",
+      "sha256": "8c00c6c559f55a7f91e6d4bb1d9e5c0e6a2cf6f9e71b62300c61467198243b61",
+      "source": "cdn",
+      "sourcePath": "route_polylines_20260925_d1a2a4c82e37.audit.json"
+    },
+    "route_polylines_20260925_d1a2a4c82e37.json": {
+      "bytes": 3090460,
+      "gitBlobSha": "e518e20307dcde171a20eb470456e7dd34e78ea0",
+      "sha256": "d1a2a4c82e37f7c221d5c677940a6f948bb462385cfacd5f8ca47fc109306bd0",
+      "source": "cdn",
+      "sourcePath": "route_polylines_20260925_d1a2a4c82e37.json"
+    },
+    "route_polylines_20260925_d1a2a4c82e37.manifest.json": {
+      "bytes": 3872,
+      "gitBlobSha": "3d3d14063bff8e854cd6b531b0fe1d7f0112e986",
+      "sha256": "464f4be01f0fd3e7b9bd2e84a0b6bbe63b6a21c89eff1aba4a637d31269056b0",
+      "source": "cdn",
+      "sourcePath": "route_polylines_20260925_d1a2a4c82e37.manifest.json"
+    },
+    "segment_times.json": {
+      "bytes": 2902590,
+      "gitBlobSha": "4228bb4ea9e01dd5a3e6cbd49bcc1ad51a190859",
+      "sha256": "6e3b6c2ff4e58485cc3e0f57f36d0685a437155a58f822ea7ff6339f86ee3b7e",
+      "source": "cdn",
+      "sourcePath": "segment_times.json"
+    },
+    "segment_times_v2.json": {
+      "bytes": 18569876,
+      "gitBlobSha": "7847a9cb01b292426f5bc330b7861cd341a94fc1",
+      "sha256": "1d617a9251a003500be25643d45afab3397ef5852b6fab2754275d29067de571",
+      "source": "cdn",
+      "sourcePath": "segment_times_v2.json"
+    },
+    "sources/bus-catalogue/bus-stops.json": {
+      "bytes": 198217,
+      "gitBlobSha": "e5e77d9719828872c1fdd49539899cf43ff7e6ed",
+      "sha256": "72ab292c1a16019f8769679f6a8a10d8b49b1f6353819079fadde10cbd7e820b",
+      "source": "bus",
+      "sourcePath": "bus-stops.json"
+    },
+    "sources/bus-catalogue/operators.json": {
+      "bytes": 1757,
+      "gitBlobSha": "b7f6da5ae5db66552ff627dc7190e68b03045903",
+      "sha256": "225e90233044516e00c84713508eae8a2034135b4b6801f256a73b7b81fdb257",
+      "source": "bus",
+      "sourcePath": "operators.json"
+    },
+    "sources/bus-catalogue/route-metadata.json": {
+      "bytes": 225313,
+      "gitBlobSha": "14e3088eecc37ea6214363ad2c742860ebadd08c",
+      "sha256": "dffc2c755a8ab767ff89013cd22022ddc477e3e309d7dbe493cdb76910a6184c",
+      "source": "bus",
+      "sourcePath": "route-metadata.json"
+    },
+    "sources/bus-catalogue/route-stops.json": {
+      "bytes": 31321,
+      "gitBlobSha": "e1e3bfec307d7e7e2eb2b7f3e29fe65c84f084dc",
+      "sha256": "9c4b3adb3890bf88e8a53ff1734be934e541112d561aa30f116ebd89a8df62df",
+      "source": "bus",
+      "sourcePath": "route-stops.json"
+    },
+    "sources/bus-catalogue/segment_times.json": {
+      "bytes": 1660152,
+      "gitBlobSha": "34e63b80906436f70bfdf0f9eaff73c2a905225f",
+      "sha256": "94332e6b25bcd47e940abbce151f3c9401038c2df65a09ce9cc2ffd91a20cfce",
+      "source": "bus",
+      "sourcePath": "segment_times.json"
+    },
+    "sources/dsat/bus-stops.json": {
+      "bytes": 187097,
+      "gitBlobSha": "472c69e80c5c7997debcb9952e7e0f1c419b4741",
+      "sha256": "ebc99f35bc331871039242efe708fbf9682152a8f0bc0005c17577fc9ac6fcb7",
+      "source": "dsat",
+      "sourcePath": "bus-stops.json"
+    },
+    "sources/dsat/dsat-data/BUS_POLE.csv": {
+      "bytes": 133376,
+      "gitBlobSha": "c81f76587b6a169870bc7d77dc6b74486faa8a4d",
+      "sha256": "a84d8e1a5d9d62c9f708d961589a396551466bde2f432e1197a65d4464641dd2",
+      "source": "dsat",
+      "sourcePath": "dsat-data/BUS_POLE.csv"
+    },
+    "sources/dsat/dsat-data/ROUTE_NETWORK.csv": {
+      "bytes": 94763,
+      "gitBlobSha": "8157f82e3850ac79239caa45f8329d34866ce0f1",
+      "sha256": "615da5bd14f9ffe7faefa682f20200a641edc03e46b8e6e65c8886e21e9fabec",
+      "source": "dsat",
+      "sourcePath": "dsat-data/ROUTE_NETWORK.csv"
+    },
+    "sources/dsat/operators.json": {
+      "bytes": 1705,
+      "gitBlobSha": "03e3c4686f81bd270fa62e92eb6aded24cabb65c",
+      "sha256": "2346cb1b150c5e76f2b6e733e759e0397852f647be815320fd4e99414107b91d",
+      "source": "dsat",
+      "sourcePath": "operators.json"
+    },
+    "sources/dsat/route-metadata.json": {
+      "bytes": 230303,
+      "gitBlobSha": "99e541207b7c00353fb08a38a201d6b744e60a80",
+      "sha256": "e2f3a0d0995f2458680a3edca73d793d8f49d284642418cba97d482dd7926bac",
+      "source": "dsat",
+      "sourcePath": "route-metadata.json"
+    },
+    "sources/dsat/route-stops.json": {
+      "bytes": 20440,
+      "gitBlobSha": "32ea38c1df07aca53152d5bf9951624675157384",
+      "sha256": "b94bac9f8c89c5fc8d908ad7f73e767f05071f054761709719088f3aa3153655",
+      "source": "dsat",
+      "sourcePath": "route-stops.json"
+    },
+    "static-bus-manifest.json": {
+      "bytes": 11644,
+      "gitBlobSha": "7942dca6e1bfe31a7d00e3da9be780209329e201",
+      "sha256": "646397377554f98da91883efb4b865deaf7ce4e2b259fa5b1e7cb5cbdb690feb",
+      "source": "cdn",
+      "sourcePath": "static-bus-manifest.json"
+    }
+  },
+  "mode": "verified-public-shadow-mirror",
+  "notes": [
+    "No official GTFS feed is claimed.",
+    "Root serving files retain original bytes, including existing absolute legacy URLs in road-runtime-manifest.json.",
+    "raw_logs, deep_scan, research notebooks and private capture material excluded."
+  ],
+  "schemaVersion": 1,
+  "sources": {
+    "bus": {
+      "branch": "main",
+      "commit": "a106933f519331a93598130b02e77e20e7152d22",
+      "files": 5,
+      "repo": "ChiHin-Lio/macau-bus-data"
+    },
+    "cdn": {
+      "branch": "gh-pages",
+      "commit": "ead14021cee779c4fbc42cfaba37a60773ee20f8",
+      "files": 71,
+      "repo": "ChiHin-Lio/macau-bus-data"
+    },
+    "dsat": {
+      "branch": "main",
+      "commit": "9ef2472d586eedb401b33aacc8ef1f06a0b7d45b",
+      "files": 6,
+      "repo": "ChiHin-Lio/macau-gtfs-data"
+    }
+  }
+}

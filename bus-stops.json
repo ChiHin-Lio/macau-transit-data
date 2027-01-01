@@ -1,0 +1,10717 @@
+[
+  {
+    "id": "C650",
+    "name": "C650",
+    "nameCn": "石排灣馬路／擎天匯",
+    "coordinates": [
+      113.5604184,
+      22.1313948
+    ],
+    "routeIds": [
+      "52",
+      "55"
+    ],
+    "nameEn": "EST. SEAK PAI VAN / PRAIA PARK",
+    "namePor": "EST. SEAK PAI VAN / PRAIA PARK"
+  },
+  {
+    "id": "C651",
+    "name": "C651",
+    "nameCn": "路環小型賽車場",
+    "coordinates": [
+      113.5611406,
+      22.1314766
+    ],
+    "routeIds": [
+      "52",
+      "55"
+    ],
+    "namePor": "KARTÓDROMO DE COLOANE",
+    "nameEn": "COLOANE KARTING TRACK"
+  },
+  {
+    "id": "C652",
+    "name": "C652",
+    "nameCn": "安順大廈",
+    "coordinates": [
+      113.5587376,
+      22.1282621
+    ],
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "59",
+      "N3"
+    ],
+    "namePor": "EDIFÍCIO ON SON",
+    "nameEn": "EDIFÍCIO ON SON"
+  },
+  {
+    "id": "C653",
+    "name": "C653",
+    "nameCn": "金峰南岸／金譽峰",
+    "coordinates": [
+      113.5586183,
+      22.1282206
+    ],
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "59",
+      "N3"
+    ],
+    "nameEn": "ONE OASIS / MAHOGANY TOWER",
+    "namePor": "ONE OASIS / MAHOGANY TOWER"
+  },
+  {
+    "id": "C654/1",
+    "name": "C654/1",
+    "nameCn": "聯生圓形地總站",
+    "coordinates": [
+      113.5549635,
+      22.1255891
+    ],
+    "routeIds": [
+      "59"
+    ],
+    "namePor": "ROTUNDA DA CONCÓRDIA / TERMINAL",
+    "nameEn": "ROTUNDA DA CONCÓRDIA / TERMINAL"
+  },
+  {
+    "id": "C654/2",
+    "name": "C654/2",
+    "nameCn": "聯生圓形地總站",
+    "coordinates": [
+      113.5549171,
+      22.1257002
+    ],
+    "routeIds": [
+      "21A",
+      "26A",
+      "50",
+      "N3"
+    ],
+    "namePor": "ROTUNDA DA CONCÓRDIA / TERMINAL",
+    "nameEn": "ROTUNDA DA CONCÓRDIA / TERMINAL"
+  },
+  {
+    "id": "C654/3",
+    "name": "C654/3",
+    "nameCn": "聯生圓形地總站",
+    "coordinates": [
+      113.5549307,
+      22.125851
+    ],
+    "routeIds": [
+      "25",
+      "26"
+    ],
+    "namePor": "ROTUNDA DA CONCÓRDIA / TERMINAL",
+    "nameEn": "ROTUNDA DA CONCÓRDIA / TERMINAL"
+  },
+  {
+    "id": "C655",
+    "name": "C655",
+    "nameCn": "石排灣郊野公園",
+    "coordinates": [
+      113.5553318,
+      22.1254318
+    ],
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ],
+    "namePor": "PARQUE DE SEAC PAI VAN",
+    "nameEn": "SEAK PAI VAN PARK"
+  },
+  {
+    "id": "C656",
+    "name": "C656",
+    "nameCn": "路環警察訓練營-2",
+    "coordinates": [
+      113.5534466,
+      22.1205344
+    ],
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ],
+    "namePor": "EST. DO CAMPO / PSP-2",
+    "nameEn": "EST. DO CAMPO/ PSP-2"
+  },
+  {
+    "id": "C657",
+    "name": "C657",
+    "nameCn": "路環警察訓練營-1",
+    "coordinates": [
+      113.5534999,
+      22.1205109
+    ],
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ],
+    "namePor": "EST. DO CAMPO / PSP-1",
+    "nameEn": "EST. DO CAMPO/ PSP-1"
+  },
+  {
+    "id": "C658",
+    "name": "C658",
+    "nameCn": "九澳七苦聖母小堂",
+    "coordinates": [
+      113.5886577,
+      22.1318248
+    ],
+    "routeIds": [
+      "15",
+      "21A"
+    ],
+    "namePor": "IGREJA DE NOSSA SENHORA DAS DORES(KÁ HÓ)",
+    "nameEn": "IGREJA DE NOSSA SENHORA DAS DORES (KÁ HÓ)"
+  },
+  {
+    "id": "C659",
+    "name": "C659",
+    "nameCn": "路環市區／打纜街",
+    "coordinates": [
+      113.5524564,
+      22.1179376
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "nameEn": "VILA DE COLOANE / RUA DA CORDOARIA",
+    "namePor": "VILA DE COLOANE / RUA DA CORDOARIA"
+  },
+  {
+    "id": "C660",
+    "name": "C660",
+    "nameCn": "路環居民大會堂",
+    "coordinates": [
+      113.5532067,
+      22.1181693
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "ASSOC. DE M. DE COLOANE",
+    "nameEn": "ASSOC. DE M. DE COLOANE"
+  },
+  {
+    "id": "C661",
+    "name": "C661",
+    "nameCn": "少年感化院-2",
+    "coordinates": [
+      113.5552304,
+      22.1179561
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "nameEn": "YOUTH CORRECTIONAL INST.-2",
+    "namePor": "INST. MENORES - 2"
+  },
+  {
+    "id": "C662",
+    "name": "C662",
+    "nameCn": "少年感化院-1",
+    "coordinates": [
+      113.5551945,
+      22.1180211
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "nameEn": "YOUTH CORRECTIONAL INST.-1",
+    "namePor": "INST. MENORES - 1"
+  },
+  {
+    "id": "C663",
+    "name": "C663",
+    "nameCn": "竹灣泳池-2",
+    "coordinates": [
+      113.5579605,
+      22.1145735
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "EST. CHEOC VAN / PISCINA - 2",
+    "nameEn": "CHEOC VAN SWIMMING POOL-2"
+  },
+  {
+    "id": "C664",
+    "name": "C664",
+    "nameCn": "竹灣泳池-1",
+    "coordinates": [
+      113.5578036,
+      22.1147776
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "EST. CHEOC VAN / PISCINA - 1",
+    "nameEn": "CHEOC VAN SWIMMING POOL-1"
+  },
+  {
+    "id": "C665",
+    "name": "C665",
+    "nameCn": "竹灣馬路-2",
+    "coordinates": [
+      113.5603813,
+      22.1142299
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "EST. CHEOC VAN-2",
+    "nameEn": "EST. CHEOC VAN-2"
+  },
+  {
+    "id": "C666",
+    "name": "C666",
+    "nameCn": "竹灣馬路-1",
+    "coordinates": [
+      113.5610386,
+      22.1145456
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "EST. CHEOC VAN-1",
+    "nameEn": "EST. CHEOC VAN-1"
+  },
+  {
+    "id": "C667",
+    "name": "C667",
+    "nameCn": "竹灣海灘-1",
+    "coordinates": [
+      113.5635381,
+      22.1129448
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "PRAIA CHEOC VAN - 1",
+    "nameEn": "CHEOC VAN BEACH -1"
+  },
+  {
+    "id": "C668",
+    "name": "C668",
+    "nameCn": "竹灣海灘-2",
+    "coordinates": [
+      113.5634712,
+      22.1128518
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "PRAIA CHEOC VAN - 2",
+    "nameEn": "CHEOC VAN BEACH -2"
+  },
+  {
+    "id": "C669/1",
+    "name": "C669/1",
+    "nameCn": "黑沙海灘",
+    "coordinates": [
+      113.5693657,
+      22.1182678
+    ],
+    "routeIds": [
+      "15T",
+      "21A",
+      "26A"
+    ],
+    "namePor": "PRAIA DE HAC SÁ",
+    "nameEn": "HAC SA BEACH"
+  },
+  {
+    "id": "C669/2",
+    "name": "C669/2",
+    "nameCn": "黑沙海灘",
+    "coordinates": [
+      113.5693553,
+      22.1187175
+    ],
+    "routeIds": [
+      "15T",
+      "21A",
+      "26A"
+    ],
+    "namePor": "PRAIA DE HAC SÁ",
+    "nameEn": "HAC SA BEACH"
+  },
+  {
+    "id": "C670",
+    "name": "C670",
+    "nameCn": "鷺環海天酒店-2",
+    "coordinates": [
+      113.5757067,
+      22.1265858
+    ],
+    "routeIds": [
+      "21A"
+    ],
+    "namePor": "GRAND COLOANE RESORT-2",
+    "nameEn": "GRAND COLOANE RESORT-2"
+  },
+  {
+    "id": "C671",
+    "name": "C671",
+    "nameCn": "鷺環海天酒店-1",
+    "coordinates": [
+      113.5761083,
+      22.1270073
+    ],
+    "routeIds": [
+      "21A"
+    ],
+    "namePor": "GRAND COLOANE RESORT-1",
+    "nameEn": "GRAND COLOANE RESORT-1"
+  },
+  {
+    "id": "C672",
+    "name": "C672",
+    "nameCn": "九澳村",
+    "coordinates": [
+      113.5815111,
+      22.1320492
+    ],
+    "routeIds": [
+      "15"
+    ],
+    "namePor": "POVOAÇÃO DE KÁ-HÓ",
+    "nameEn": "KA-HO VILLAGE"
+  },
+  {
+    "id": "C673",
+    "name": "C673",
+    "nameCn": "九澳聖若瑟學校",
+    "coordinates": [
+      113.5824438,
+      22.1335224
+    ],
+    "routeIds": [
+      "15",
+      "21A"
+    ],
+    "namePor": "ESCOLA DE S. JOSÉ DE KÁ-HÓ",
+    "nameEn": "ESCOLA DE S. JOSÉ DE KÁ-HÓ"
+  },
+  {
+    "id": "C674",
+    "name": "C674",
+    "nameCn": "九澳油庫",
+    "coordinates": [
+      113.5893628,
+      22.1334941
+    ],
+    "routeIds": [
+      "15",
+      "21A"
+    ],
+    "namePor": "T. DE COMBUSTÍVEIS DO P. DE KÁ-HÓ",
+    "nameEn": "T. DE COMBUSTÍVEIS DO P. DE KÁ-HÓ"
+  },
+  {
+    "id": "C675",
+    "name": "C675",
+    "nameCn": "竹灣豪園-2",
+    "coordinates": [
+      113.5666726,
+      22.1131733
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "VILA CHOK WAN HOU UN-2",
+    "nameEn": "VILA CHOK WAN HOU UN-2"
+  },
+  {
+    "id": "C676",
+    "name": "C676",
+    "nameCn": "竹灣豪園-1",
+    "coordinates": [
+      113.5662511,
+      22.1133171
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "VILA CHOK WAN HOU UN-1",
+    "nameEn": "VILA CHOK WAN HOU UN-1"
+  },
+  {
+    "id": "C677",
+    "name": "C677",
+    "nameCn": "竹灣燒烤公園-1",
+    "coordinates": [
+      113.5624837,
+      22.1144527
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "CHEOC VAN / PICNIC-1",
+    "nameEn": "CHEOC VAN BARBECUE PARK-1"
+  },
+  {
+    "id": "C678",
+    "name": "C678",
+    "nameCn": "竹灣燒烤公園-2",
+    "coordinates": [
+      113.562677,
+      22.1136605
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "CHEOC VAN / PICNIC-2",
+    "nameEn": "CHEOC VAN BARBECUE PARK-2"
+  },
+  {
+    "id": "C679",
+    "name": "C679",
+    "nameCn": "黑沙水庫-2",
+    "coordinates": [
+      113.5716056,
+      22.1238186
+    ],
+    "routeIds": [
+      "15T",
+      "21A"
+    ],
+    "namePor": "BARRAGEM DE HAC SÁ-2",
+    "nameEn": "HAC SA RESERVOIR-2"
+  },
+  {
+    "id": "C680",
+    "name": "C680",
+    "nameCn": "海蘭花園／蘭苑",
+    "coordinates": [
+      113.5695388,
+      22.1163495
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "nameEn": "HELLENE GARDEN / ORCHIDS VILLA",
+    "namePor": "HELLENE GARDEN / ORCHIDS VILLA"
+  },
+  {
+    "id": "C681",
+    "name": "C681",
+    "nameCn": "黑沙水庫-1",
+    "coordinates": [
+      113.5707653,
+      22.1238453
+    ],
+    "routeIds": [
+      "15T",
+      "21A"
+    ],
+    "namePor": "BARRAGEM DE HAC SÁ-1",
+    "nameEn": "HAC SA RESERVOIR-1"
+  },
+  {
+    "id": "C682",
+    "name": "C682",
+    "nameCn": "和諧圓形地",
+    "coordinates": [
+      113.5581185,
+      22.1318115
+    ],
+    "routeIds": [
+      "55"
+    ],
+    "namePor": "ROTUNDA DA HARMONIA",
+    "nameEn": "ROTUNDA DA HARMONIA"
+  },
+  {
+    "id": "C683",
+    "name": "C683",
+    "nameCn": "重型車輛駕考中心",
+    "coordinates": [
+      113.5580777,
+      22.1316932
+    ],
+    "routeIds": [
+      "55"
+    ],
+    "namePor": "CENTRO DE EXM. DE CONDUÇÃO DOS AUTO. PESADOS",
+    "nameEn": "CENTRO DE EXM. DE CONDUÇÃO DOS AUTO. PESADOS"
+  },
+  {
+    "id": "C685",
+    "name": "C685",
+    "nameCn": "聖路濟亞中心",
+    "coordinates": [
+      113.5876778,
+      22.1307734
+    ],
+    "routeIds": [
+      "15",
+      "21A"
+    ],
+    "namePor": "CENTRO DE SANTA LUCIA",
+    "nameEn": "CENTRO DE SANTA LUCIA"
+  },
+  {
+    "id": "C686",
+    "name": "C686",
+    "nameCn": "路環市區／衛生站",
+    "coordinates": [
+      113.5517015,
+      22.1181132
+    ],
+    "routeIds": [
+      "25",
+      "26",
+      "50",
+      "N3"
+    ],
+    "nameEn": "VILA DE COLOANE / POSTO DE SAÚDE",
+    "namePor": "VILA DE COLOANE / POSTO DE SAÚDE"
+  },
+  {
+    "id": "C687",
+    "name": "C687",
+    "nameCn": "海蘭花園／黑沙",
+    "coordinates": [
+      113.5684721,
+      22.1170158
+    ],
+    "routeIds": [
+      "15T",
+      "21A",
+      "26A"
+    ],
+    "nameEn": "HELLENE GARDEN / HAC SÁ",
+    "namePor": "HELLENE GARDEN / HAC SÁ"
+  },
+  {
+    "id": "C688/1",
+    "name": "C688/1",
+    "nameCn": "和諧廣場／業興大廈",
+    "coordinates": [
+      113.5630597,
+      22.1298401
+    ],
+    "routeIds": [
+      "15",
+      "15T",
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "26S",
+      "50",
+      "52",
+      "59",
+      "N3"
+    ],
+    "nameEn": "AL. DA HARMONIA / EDF. IP HENG",
+    "namePor": "AL. DA HARMONIA / EDF. IP HENG"
+  },
+  {
+    "id": "C688/2",
+    "name": "C688/2",
+    "nameCn": "和諧廣場／業興大廈",
+    "coordinates": [
+      113.5630615,
+      22.1296251
+    ],
+    "routeIds": [
+      "51",
+      "51A",
+      "51B",
+      "55",
+      "56",
+      "H3",
+      "N5"
+    ],
+    "nameEn": "AL. DA HARMONIA / EDF. IP HENG",
+    "namePor": "AL. DA HARMONIA / EDF. IP HENG"
+  },
+  {
+    "id": "C689/1",
+    "name": "C689/1",
+    "nameCn": "和諧廣場／樂群樓",
+    "coordinates": [
+      113.5627882,
+      22.1296298
+    ],
+    "routeIds": [
+      "15",
+      "15T",
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ],
+    "nameEn": "AL. DA HARMONIA / EDF. LOK KUAN",
+    "namePor": "AL. DA HARMONIA / EDF. LOK KUAN"
+  },
+  {
+    "id": "C689/2",
+    "name": "C689/2",
+    "nameCn": "和諧廣場／樂群樓",
+    "coordinates": [
+      113.5627864,
+      22.1298393
+    ],
+    "routeIds": [
+      "25AX",
+      "51",
+      "51A",
+      "51B",
+      "52",
+      "55",
+      "56",
+      "59",
+      "H3",
+      "N5"
+    ],
+    "nameEn": "AL. DA HARMONIA / EDF. LOK KUAN",
+    "namePor": "AL. DA HARMONIA / EDF. LOK KUAN"
+  },
+  {
+    "id": "C690/1",
+    "name": "C690/1",
+    "nameCn": "蝴蝶谷大馬路總站",
+    "coordinates": [
+      113.5622303,
+      22.128765
+    ],
+    "routeIds": [
+      "15T",
+      "51A"
+    ],
+    "namePor": "AV. VALE DAS BORBOLETAS / TERMINAL",
+    "nameEn": "AV. VALE DAS BORBOLETAS / TERMINAL"
+  },
+  {
+    "id": "C690/2",
+    "name": "C690/2",
+    "nameCn": "蝴蝶谷大馬路總站",
+    "coordinates": [
+      113.5623631,
+      22.1287649
+    ],
+    "routeIds": [
+      "25AX",
+      "51B",
+      "H3"
+    ],
+    "namePor": "AV. VALE DAS BORBOLETAS / TERMINAL",
+    "nameEn": "AV. VALE DAS BORBOLETAS / TERMINAL"
+  },
+  {
+    "id": "C690/3",
+    "name": "C690/3",
+    "nameCn": "蝴蝶谷大馬路總站",
+    "coordinates": [
+      113.5624968,
+      22.1287648
+    ],
+    "routeIds": [
+      "26S",
+      "51"
+    ],
+    "namePor": "AV. VALE DAS BORBOLETAS / TERMINAL",
+    "nameEn": "AV. VALE DAS BORBOLETAS / TERMINAL"
+  },
+  {
+    "id": "C690/4",
+    "name": "C690/4",
+    "nameCn": "蝴蝶谷大馬路總站",
+    "coordinates": [
+      113.5622312,
+      22.1286837
+    ],
+    "routeIds": [
+      "55"
+    ],
+    "namePor": "AV. VALE DAS BORBOLETAS / TERMINAL",
+    "nameEn": "AV. VALE DAS BORBOLETAS / TERMINAL"
+  },
+  {
+    "id": "C690/5",
+    "name": "C690/5",
+    "nameCn": "蝴蝶谷大馬路總站",
+    "coordinates": [
+      113.562363,
+      22.1286845
+    ],
+    "routeIds": [
+      "52"
+    ],
+    "namePor": "AV. VALE DAS BORBOLETAS / TERMINAL",
+    "nameEn": "AV. VALE DAS BORBOLETAS / TERMINAL"
+  },
+  {
+    "id": "C690/6",
+    "name": "C690/6",
+    "nameCn": "蝴蝶谷大馬路總站",
+    "coordinates": [
+      113.5624977,
+      22.1286844
+    ],
+    "routeIds": [
+      "56",
+      "N5"
+    ],
+    "namePor": "AV. VALE DAS BORBOLETAS / TERMINAL",
+    "nameEn": "AV. VALE DAS BORBOLETAS / TERMINAL"
+  },
+  {
+    "id": "C691",
+    "name": "C691",
+    "nameCn": "樂居大馬路／居雅大廈",
+    "coordinates": [
+      113.5609842,
+      22.1293779
+    ],
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "59",
+      "N3"
+    ],
+    "nameEn": "AV. DE LOK KOI / EDF. KOI NGA",
+    "namePor": "AV. DE LOK KOI / EDF. KOI NGA"
+  },
+  {
+    "id": "C692",
+    "name": "C692",
+    "nameCn": "樂居大馬路／樂群樓",
+    "coordinates": [
+      113.5611053,
+      22.1294221
+    ],
+    "routeIds": [
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "59",
+      "N3"
+    ],
+    "nameEn": "AV. DE LOK KOI / EDF. LOK KUAN",
+    "namePor": "AV. DE LOK KOI / EDF. LOK KUAN"
+  },
+  {
+    "id": "C693",
+    "name": "C693",
+    "nameCn": "黑沙村-1",
+    "coordinates": [
+      113.5662902,
+      22.1180294
+    ],
+    "routeIds": [
+      "21A"
+    ],
+    "namePor": "POVOAÇÃO DE HAC SÁ-1",
+    "nameEn": "HAC SA VILLAGE-1"
+  },
+  {
+    "id": "C694",
+    "name": "C694",
+    "nameCn": "黑沙村-2",
+    "coordinates": [
+      113.5665864,
+      22.1175551
+    ],
+    "routeIds": [
+      "21A"
+    ],
+    "namePor": "POVOAÇÃO DE HAC SÁ-2",
+    "nameEn": "HAC SA VILLAGE-2"
+  },
+  {
+    "id": "C695",
+    "name": "C695",
+    "nameCn": "九澳水庫郊野公園／懲教管理局-1",
+    "coordinates": [
+      113.5784301,
+      22.1338918
+    ],
+    "routeIds": [
+      "15",
+      "21A"
+    ],
+    "nameEn": "KÁ-HÓ RESERVOIR COUNTRY PARK / DSC-1",
+    "namePor": "PARQUE NATURAL BARRAGEM KÁ-HÓ / DSC-1"
+  },
+  {
+    "id": "C696",
+    "name": "C696",
+    "nameCn": "九澳水庫郊野公園／懲教管理局-2",
+    "coordinates": [
+      113.578495,
+      22.1338683
+    ],
+    "routeIds": [
+      "21A"
+    ],
+    "nameEn": "KA-HO RESERVOIR COUNTRY PARK / DSC-2",
+    "namePor": "PARQUE NATURAL BARRAGEM KÁ-HÓ / DSC-2"
+  },
+  {
+    "id": "C697",
+    "name": "C697",
+    "nameCn": "九澳高頂燒烤公園",
+    "coordinates": [
+      113.5751892,
+      22.129429
+    ],
+    "routeIds": [
+      "15",
+      "15T"
+    ],
+    "nameEn": "KA-HO HEIGHT BARBECUE PARK",
+    "namePor": "PARQUE DE M. DO ALTINHO DE KÁ-HÓ"
+  },
+  {
+    "id": "C698",
+    "name": "C698",
+    "nameCn": "九澳高頂馬路",
+    "coordinates": [
+      113.5753211,
+      22.1294109
+    ],
+    "routeIds": [
+      "15",
+      "15T"
+    ],
+    "nameEn": "EST. DO ALTINHO DE KÁ-HÓ",
+    "namePor": "EST. DO ALTINHO DE KÁ-HÓ"
+  },
+  {
+    "id": "C700",
+    "name": "C700",
+    "nameCn": "澳門鏡湖護理學院",
+    "coordinates": [
+      113.5684769,
+      22.136499
+    ],
+    "routeIds": [
+      "25B"
+    ],
+    "namePor": "Instituto de Enfermagem Kiang Wu de Macau",
+    "nameEn": "Kiang Wu Nursing College of Macau"
+  },
+  {
+    "id": "C701",
+    "name": "C701",
+    "nameCn": "澳門協和醫院",
+    "coordinates": [
+      113.5647724,
+      22.1370367
+    ],
+    "routeIds": [
+      "35",
+      "H3"
+    ],
+    "nameEn": "HOSPITAL MACAU UNION",
+    "namePor": "HOSPITAL MACAU UNION"
+  },
+  {
+    "id": "C702",
+    "name": "C702",
+    "nameCn": "澳門協和醫院／綜合服務大樓",
+    "coordinates": [
+      113.5664599,
+      22.1353415
+    ],
+    "routeIds": [
+      "35",
+      "50",
+      "H3",
+      "MT4",
+      "N5"
+    ],
+    "nameEn": "Hospital Macau Union / Edf. de Multi-Serviços",
+    "namePor": "Hospital Macau Union / Edf. de Multi-Serviços"
+  },
+  {
+    "id": "C703",
+    "name": "C703",
+    "nameCn": "榕樹街／金峰南岸",
+    "coordinates": [
+      113.5576025,
+      22.1297058
+    ],
+    "routeIds": [
+      "52"
+    ],
+    "nameEn": "R. ÁRVORES PAGODE / ONE OASIS",
+    "namePor": "R. ÁRVORES PAGODE / ONE OASIS"
+  },
+  {
+    "id": "C704",
+    "name": "C704",
+    "nameCn": "榕樹街／石排灣馬路",
+    "coordinates": [
+      113.5577063,
+      22.129871
+    ],
+    "routeIds": [
+      "52"
+    ],
+    "nameEn": "R. ÁRVORES PAGODE / ESTR. SEAC PAI VAN",
+    "namePor": "R. ÁRVORES PAGODE / ESTR. SEAC PAI VAN"
+  },
+  {
+    "id": "C705",
+    "name": "C705",
+    "nameCn": "連貫公路／協和醫院",
+    "coordinates": [
+      113.5632219,
+      22.1361751
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "26",
+      "51A",
+      "56",
+      "MT4",
+      "N3"
+    ],
+    "nameEn": "EST. DO ISTMO / UNION HOSPITAL",
+    "namePor": "EST. DO ISTMO / HOSPITAL UNION"
+  },
+  {
+    "id": "C706",
+    "name": "C706",
+    "nameCn": "連貫公路／高爾夫俱樂部",
+    "coordinates": [
+      113.5631216,
+      22.1369663
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "26",
+      "50",
+      "51A",
+      "56",
+      "H3",
+      "N3",
+      "N5"
+    ],
+    "nameEn": "EST. DO ISTMO / GOLF CLUB",
+    "namePor": "EST. DO ISTMO / CLUBE DE GOLFE"
+  },
+  {
+    "id": "L17",
+    "name": "L17",
+    "nameCn": "馬萬祺東城大廈臨時站",
+    "coordinates": [
+      113.5649235,
+      22.2051597
+    ],
+    "routeIds": [
+      "101",
+      "102",
+      "2A",
+      "51B",
+      "61"
+    ],
+    "nameEn": "PARAGEM PROVISÓRIA“MA MAN KEI / EDF. TONG SENG",
+    "namePor": "PARAGEM PROVISÓRIA“MA MAN KEI / EDF. TONG SENG"
+  },
+  {
+    "id": "M1/11",
+    "name": "M1/11",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5489077,
+      22.2152168
+    ],
+    "routeIds": [
+      "MT4"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/13",
+    "name": "M1/13",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5488464,
+      22.2148791
+    ],
+    "routeIds": [
+      "25"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/14",
+    "name": "M1/14",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5488165,
+      22.2151961
+    ],
+    "routeIds": [
+      "30",
+      "34"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/16",
+    "name": "M1/16",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5487553,
+      22.2148954
+    ],
+    "routeIds": [
+      "25B"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/17",
+    "name": "M1/17",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5487127,
+      22.2151193
+    ],
+    "routeIds": [
+      "51A",
+      "61"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/18",
+    "name": "M1/18",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5486748,
+      22.214955
+    ],
+    "routeIds": [
+      "17S",
+      "AP1"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/2",
+    "name": "M1/2",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5493305,
+      22.2150016
+    ],
+    "routeIds": [
+      "10"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/3",
+    "name": "M1/3",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5492189,
+      22.2148428
+    ],
+    "routeIds": [
+      "27"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/4",
+    "name": "M1/4",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.549248,
+      22.2150161
+    ],
+    "routeIds": [
+      "3A"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/5",
+    "name": "M1/5",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5492297,
+      22.2151588
+    ],
+    "routeIds": [
+      "1"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/6",
+    "name": "M1/6",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5490336,
+      22.21486
+    ],
+    "routeIds": [
+      "17",
+      "17T"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M1/9",
+    "name": "M1/9",
+    "nameCn": "關閘總站",
+    "coordinates": [
+      113.5491367,
+      22.2154217
+    ],
+    "routeIds": [
+      "3",
+      "3X"
+    ],
+    "namePor": "PORTAS DO CERCO / TERMINAL",
+    "nameEn": "BARRIER GATE / TERMINAL"
+  },
+  {
+    "id": "M10",
+    "name": "M10",
+    "nameCn": "台山街市",
+    "coordinates": [
+      113.5462438,
+      22.2104326
+    ],
+    "routeIds": [
+      "1",
+      "101",
+      "1A",
+      "26",
+      "26A",
+      "28B",
+      "32",
+      "33",
+      "4",
+      "7",
+      "8",
+      "8A",
+      "9",
+      "9A",
+      "H2",
+      "N1A",
+      "N2"
+    ],
+    "namePor": "MERCADO TAMAG. BARBOSA",
+    "nameEn": "MERCADO TAMAG. BARBOSA"
+  },
+  {
+    "id": "M100",
+    "name": "M100",
+    "nameCn": "水坑尾／高可寧大宅",
+    "coordinates": [
+      113.5438089,
+      22.1943598
+    ],
+    "routeIds": [
+      "7",
+      "8"
+    ],
+    "nameEn": "R. CAMPO / MANSÃO DO KOU HO NENG",
+    "namePor": "R. CAMPO / MANSÃO DO KOU HO NENG"
+  },
+  {
+    "id": "M101",
+    "name": "M101",
+    "nameCn": "幸運閣",
+    "coordinates": [
+      113.5475652,
+      22.2041872
+    ],
+    "routeIds": [
+      "17",
+      "4",
+      "8A"
+    ],
+    "namePor": "OUVIDOR ARRIAGA / FORTUNA",
+    "nameEn": "EDF. HANG WAN KOK"
+  },
+  {
+    "id": "M102",
+    "name": "M102",
+    "nameCn": "船澳街",
+    "coordinates": [
+      113.540418,
+      22.2067064
+    ],
+    "routeIds": [
+      "101",
+      "61",
+      "71S",
+      "MT4"
+    ],
+    "namePor": "RUA DA DOCA SECA",
+    "nameEn": "RUA DA DOCA SECA"
+  },
+  {
+    "id": "M103",
+    "name": "M103",
+    "nameCn": "聖方濟各老人院",
+    "coordinates": [
+      113.5485537,
+      22.2045805
+    ],
+    "routeIds": [
+      "19",
+      "7"
+    ],
+    "namePor": "ASILO S. FRANCISCO",
+    "nameEn": "ASILO S. FRANCISCO"
+  },
+  {
+    "id": "M104",
+    "name": "M104",
+    "nameCn": "觀音堂",
+    "coordinates": [
+      113.549821,
+      22.2041717
+    ],
+    "routeIds": [
+      "12",
+      "17",
+      "18",
+      "18B",
+      "23",
+      "28C"
+    ],
+    "namePor": "TEMPLO KUN IAM",
+    "nameEn": "KUN IAM TONG TEMPLE"
+  },
+  {
+    "id": "M105",
+    "name": "M105",
+    "nameCn": "望廈炮台",
+    "coordinates": [
+      113.5479821,
+      22.2056843
+    ],
+    "routeIds": [
+      "17",
+      "23",
+      "25",
+      "25B",
+      "5X"
+    ],
+    "namePor": "FORTE MONG-HÁ",
+    "nameEn": "MONG-HA FORT"
+  },
+  {
+    "id": "M106",
+    "name": "M106",
+    "nameCn": "雅廉訪／聖心",
+    "coordinates": [
+      113.5460035,
+      22.2053692
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "65",
+      "7"
+    ],
+    "nameEn": "OUVIDOR ARRIAGA/ ESC. S. C. JESUS",
+    "namePor": "OUVIDOR ARRIAGA/ ESC. S. C. JESUS"
+  },
+  {
+    "id": "M107",
+    "name": "M107",
+    "nameCn": "聖心學校",
+    "coordinates": [
+      113.5468194,
+      22.2058501
+    ],
+    "routeIds": [
+      "17",
+      "18B",
+      "19"
+    ],
+    "namePor": "ESC. S. C. JESUS",
+    "nameEn": "SACRED HEART CANOSSIAN COLLEGE"
+  },
+  {
+    "id": "M108/1",
+    "name": "M108/1",
+    "nameCn": "俾若翰街／綠楊花園",
+    "coordinates": [
+      113.5408267,
+      22.2074495
+    ],
+    "routeIds": [
+      "101",
+      "1A",
+      "32",
+      "3X",
+      "51A",
+      "5X",
+      "MT4",
+      "N2"
+    ],
+    "nameEn": "R. DO COMANDANTE JOÃO BELO / EDF. LOK YEUNG FA YUEN",
+    "namePor": "R. DO COMANDANTE JOÃO BELO / EDF. LOK YEUNG FA YUEN"
+  },
+  {
+    "id": "M108/2",
+    "name": "M108/2",
+    "nameCn": "俾若翰街／綠楊花園",
+    "coordinates": [
+      113.5409363,
+      22.2074792
+    ],
+    "routeIds": [
+      "H2"
+    ],
+    "nameEn": "R. DO COMANDANTE JOÃO BELO / EDF. LOK YEUNG FA YUEN",
+    "namePor": "R. DO COMANDANTE JOÃO BELO / EDF. LOK YEUNG FA YUEN"
+  },
+  {
+    "id": "M109",
+    "name": "M109",
+    "nameCn": "提督／高士德",
+    "coordinates": [
+      113.5439822,
+      22.2050161
+    ],
+    "routeIds": [
+      "26",
+      "26A",
+      "33"
+    ],
+    "nameEn": "ALMIRANTE LACERDA / HORTA E COSTA",
+    "namePor": "ALMIRANTE LACERDA / HORTA E COSTA"
+  },
+  {
+    "id": "M11",
+    "name": "M11",
+    "nameCn": "拱形馬路／蓮峰廟",
+    "coordinates": [
+      113.5483259,
+      22.2101607
+    ],
+    "routeIds": [
+      "1A",
+      "27",
+      "28B",
+      "8",
+      "N1B"
+    ],
+    "nameEn": "EST. ARCO/ TEMPLO LIN FUNG",
+    "namePor": "EST. ARCO/ TEMPLO LIN FUNG"
+  },
+  {
+    "id": "M110",
+    "name": "M110",
+    "nameCn": "渡船街／婦聯",
+    "coordinates": [
+      113.5440545,
+      22.2022752
+    ],
+    "routeIds": [
+      "18A",
+      "8"
+    ],
+    "nameEn": "RUA DA BARCA/ESC. ASSOC. G. DE MULHERS",
+    "namePor": "RUA DA BARCA/ESC. ASSOC. G. DE MULHERS"
+  },
+  {
+    "id": "M111",
+    "name": "M111",
+    "nameCn": "昌明花園",
+    "coordinates": [
+      113.5432225,
+      22.2044303
+    ],
+    "routeIds": [
+      "1",
+      "16",
+      "16S",
+      "3",
+      "3X",
+      "6A",
+      "N1B"
+    ],
+    "namePor": "JARDIM CHEONG MENG",
+    "nameEn": "JARDIM CHEONG MENG"
+  },
+  {
+    "id": "M112",
+    "name": "M112",
+    "nameCn": "沙梨頭／華寶工業大廈",
+    "coordinates": [
+      113.5386597,
+      22.2026243
+    ],
+    "routeIds": [
+      "1",
+      "16",
+      "16S",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "6A",
+      "N1B"
+    ],
+    "nameEn": "RIBEIRA DO PATANE / EDF. INDUSTRIAL WA POU",
+    "namePor": "RIBEIRA DO PATANE / EDF. INDUSTRIAL WA POU"
+  },
+  {
+    "id": "M113",
+    "name": "M113",
+    "nameCn": "提督／紅街市",
+    "coordinates": [
+      113.5433856,
+      22.2046569
+    ],
+    "routeIds": [
+      "1",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "6A",
+      "8A",
+      "N1A"
+    ],
+    "nameEn": "ALM. LACERDA/ MERCADO VERMELHO",
+    "namePor": "ALM. LACERDA/ MERCADO VERMELHO"
+  },
+  {
+    "id": "M114",
+    "name": "M114",
+    "nameCn": "沙梨頭海邊街",
+    "coordinates": [
+      113.5401379,
+      22.2030698
+    ],
+    "routeIds": [
+      "1",
+      "26A",
+      "3",
+      "33",
+      "6A",
+      "N1A"
+    ],
+    "namePor": "R. RIBEIRA PATANE",
+    "nameEn": "R.  RIBEIRA  PATANE"
+  },
+  {
+    "id": "M116",
+    "name": "M116",
+    "nameCn": "亞利鴉架街",
+    "coordinates": [
+      113.5456624,
+      22.2022862
+    ],
+    "routeIds": [
+      "7",
+      "8"
+    ],
+    "namePor": "RUA MANUEL ARRIAGA",
+    "nameEn": "RUA MANUEL ARRIAGA"
+  },
+  {
+    "id": "M117",
+    "name": "M117",
+    "nameCn": "羅理基／馬六甲街",
+    "coordinates": [
+      113.5527316,
+      22.1962295
+    ],
+    "routeIds": [
+      "23",
+      "28C",
+      "56",
+      "5X",
+      "65",
+      "H3",
+      "N2"
+    ],
+    "nameEn": "AV. R. RODRIGUES / RUA MALACA",
+    "namePor": "AV. R. RODRIGUES / RUA MALACA"
+  },
+  {
+    "id": "M118",
+    "name": "M118",
+    "nameCn": "高美士／馬六甲街停車場",
+    "coordinates": [
+      113.5537748,
+      22.1957277
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ],
+    "nameEn": "GONZAGA GOMES/ AUTO-SILO DA RUA DE MALACA",
+    "namePor": "GONZAGA GOMES/ AUTO-SILO DA RUA DE MALACA"
+  },
+  {
+    "id": "M119",
+    "name": "M119",
+    "nameCn": "永樂戲院",
+    "coordinates": [
+      113.5430291,
+      22.2016571
+    ],
+    "routeIds": [
+      "18A",
+      "26",
+      "8",
+      "8A"
+    ],
+    "namePor": "CINEMA ALEGRIA",
+    "nameEn": "CINEMA ALEGRIA"
+  },
+  {
+    "id": "M12",
+    "name": "M12",
+    "nameCn": "北區警司處",
+    "coordinates": [
+      113.546205,
+      22.2103767
+    ],
+    "routeIds": [
+      "1",
+      "101",
+      "1A",
+      "26A",
+      "27",
+      "28B",
+      "33",
+      "8",
+      "H2",
+      "N1B"
+    ],
+    "namePor": "COMISSARIADO DA ZONA NORTE",
+    "nameEn": "COMISSARIADO DA ZONA NORTE"
+  },
+  {
+    "id": "M120/2",
+    "name": "M120/2",
+    "nameCn": "筷子基街／廣大中學",
+    "coordinates": [
+      113.5390434,
+      22.2059322
+    ],
+    "routeIds": [
+      "1A"
+    ],
+    "nameEn": "RUA DE FÁI CHI KEI / ESCOLA KWONG TAI",
+    "namePor": "RUA DE FÁI CHI KEI / ESCOLA KWONG TAI"
+  },
+  {
+    "id": "M121",
+    "name": "M121",
+    "nameCn": "連勝／鏡湖醫院",
+    "coordinates": [
+      113.5423948,
+      22.1997103
+    ],
+    "routeIds": [
+      "17",
+      "17T",
+      "18",
+      "18A",
+      "18B",
+      "19",
+      "26",
+      "8A"
+    ],
+    "nameEn": "C. AMARAL / HOSPITAL KIANG WU",
+    "namePor": "C. AMARAL / HOSPITAL KIANG WU"
+  },
+  {
+    "id": "M122",
+    "name": "M122",
+    "nameCn": "新勝街",
+    "coordinates": [
+      113.5422963,
+      22.1985111
+    ],
+    "routeIds": [
+      "17",
+      "17T"
+    ],
+    "nameEn": "R. TOMÁS VIEIRA",
+    "namePor": "R. TOMÁS VIEIRA"
+  },
+  {
+    "id": "M123",
+    "name": "M123",
+    "nameCn": "東南小學",
+    "coordinates": [
+      113.5438876,
+      22.1984652
+    ],
+    "routeIds": [
+      "17"
+    ],
+    "namePor": "ALM.COSTA CABRAL / ESC. TONG NAM",
+    "nameEn": "ESC. TONG NAM"
+  },
+  {
+    "id": "M124",
+    "name": "M124",
+    "nameCn": "白鴿巢總站",
+    "coordinates": [
+      113.5394242,
+      22.1993007
+    ],
+    "routeIds": [
+      "17"
+    ],
+    "namePor": "JARDIM CAMÕES / TERMINAL",
+    "nameEn": "JARDIM CAMÕES / TERMINAL"
+  },
+  {
+    "id": "M125",
+    "name": "M125",
+    "nameCn": "栢港停車場",
+    "coordinates": [
+      113.5367546,
+      22.1977115
+    ],
+    "routeIds": [
+      "1",
+      "101",
+      "16",
+      "16S",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "61",
+      "6A",
+      "MT4",
+      "N1B"
+    ],
+    "namePor": "AUTO-SILO PAK KONG",
+    "nameEn": "AUTO-SILO PAK KONG"
+  },
+  {
+    "id": "M126",
+    "name": "M126",
+    "nameCn": "林茂／信譽灣畔",
+    "coordinates": [
+      113.5398273,
+      22.2045149
+    ],
+    "routeIds": [
+      "101",
+      "71S",
+      "MT4"
+    ],
+    "nameEn": "LAM MAU / LA MAGNÍFÍCENCE",
+    "namePor": "LAM MAU / LA MAGNÍFÍCENCE"
+  },
+  {
+    "id": "M127",
+    "name": "M127",
+    "nameCn": "海邊新街",
+    "coordinates": [
+      113.5374785,
+      22.2006615
+    ],
+    "routeIds": [
+      "1",
+      "101",
+      "16",
+      "16S",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "6A",
+      "71S",
+      "MT4",
+      "N1B"
+    ],
+    "namePor": "R. DO GUIMARÃES",
+    "nameEn": "R. DO GUIMARÃES"
+  },
+  {
+    "id": "M128",
+    "name": "M128",
+    "nameCn": "林茂／澳門遊艇會",
+    "coordinates": [
+      113.5394607,
+      22.2045187
+    ],
+    "routeIds": [
+      "101",
+      "3X",
+      "4",
+      "MT4"
+    ],
+    "nameEn": "LAM MAU / MACAU YACHT CLUB",
+    "namePor": "LAM MAU / CLUBE NÁUTICO DE MACAU"
+  },
+  {
+    "id": "M129",
+    "name": "M129",
+    "nameCn": "沙梨頭街市",
+    "coordinates": [
+      113.5375641,
+      22.2012557
+    ],
+    "routeIds": [
+      "1",
+      "101",
+      "26A",
+      "3",
+      "33",
+      "4",
+      "6A",
+      "71S",
+      "MT4",
+      "N1A"
+    ],
+    "namePor": "MERCADO DE PATANE",
+    "nameEn": "PATANE MARKET"
+  },
+  {
+    "id": "M13",
+    "name": "M13",
+    "nameCn": "李寶椿街",
+    "coordinates": [
+      113.5465919,
+      22.2121736
+    ],
+    "routeIds": [
+      "27",
+      "30",
+      "65"
+    ],
+    "namePor": "RUA LEI POU CHON",
+    "nameEn": "RUA DE LEI POU CH’ÔN"
+  },
+  {
+    "id": "M130",
+    "name": "M130",
+    "nameCn": "林茂／運順新邨",
+    "coordinates": [
+      113.5424296,
+      22.20521
+    ],
+    "routeIds": [
+      "4"
+    ],
+    "nameEn": "LAM MAU / VAN SION SON CHUN",
+    "namePor": "LAM MAU / VAN SION SON CHUN"
+  },
+  {
+    "id": "M131",
+    "name": "M131",
+    "nameCn": "十月初五街",
+    "coordinates": [
+      113.5377895,
+      22.1979513
+    ],
+    "routeIds": [
+      "18"
+    ],
+    "namePor": "R. CINCO OUTUBRO",
+    "nameEn": "R. CINCO OUTUBRO"
+  },
+  {
+    "id": "M132/1",
+    "name": "M132/1",
+    "nameCn": "十六浦",
+    "coordinates": [
+      113.5365857,
+      22.1973711
+    ],
+    "routeIds": [
+      "101",
+      "18B",
+      "26",
+      "26A",
+      "33",
+      "4",
+      "8A",
+      "N1A"
+    ],
+    "namePor": "PONTE 16",
+    "nameEn": "PONTE 16"
+  },
+  {
+    "id": "M132/2",
+    "name": "M132/2",
+    "nameCn": "十六浦",
+    "coordinates": [
+      113.5366013,
+      22.1974316
+    ],
+    "routeIds": [
+      "1",
+      "18A",
+      "19",
+      "3",
+      "3X",
+      "61",
+      "6A",
+      "MT4"
+    ],
+    "namePor": "PONTE 16",
+    "nameEn": "PONTE 16"
+  },
+  {
+    "id": "M133",
+    "name": "M133",
+    "nameCn": "草堆街",
+    "coordinates": [
+      113.5391589,
+      22.1962845
+    ],
+    "routeIds": [
+      "18"
+    ],
+    "namePor": "RUA DAS ESTALAGENS",
+    "nameEn": "RUA DAS ESTALAGENS"
+  },
+  {
+    "id": "M134",
+    "name": "M134",
+    "nameCn": "新馬路／華僑",
+    "coordinates": [
+      113.5391704,
+      22.193904
+    ],
+    "routeIds": [
+      "101",
+      "18A",
+      "19",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "4",
+      "6A",
+      "8A",
+      "N1A"
+    ],
+    "nameEn": "ALMEIDA RIBEIRO / OCBC",
+    "namePor": "ALMEIDA RIBEIRO / OCBC"
+  },
+  {
+    "id": "M135/1",
+    "name": "M135/1",
+    "nameCn": "新馬路／大豐",
+    "coordinates": [
+      113.538394,
+      22.1947189
+    ],
+    "routeIds": [
+      "101",
+      "N1B",
+      "N3"
+    ],
+    "nameEn": "ALMEIDA RIBEIRO / TAI FUNG",
+    "namePor": "ALMEIDA RIBEIRO / TAI FUNG"
+  },
+  {
+    "id": "M135/2",
+    "name": "M135/2",
+    "nameCn": "新馬路／大豐",
+    "coordinates": [
+      113.5384076,
+      22.1947062
+    ],
+    "routeIds": [
+      "10",
+      "18",
+      "2",
+      "3",
+      "3A",
+      "3X",
+      "5",
+      "6A"
+    ],
+    "nameEn": "ALMEIDA RIBEIRO / TAI FUNG",
+    "namePor": "ALMEIDA RIBEIRO / TAI FUNG"
+  },
+  {
+    "id": "M136/1",
+    "name": "M136/1",
+    "nameCn": "粵通碼頭",
+    "coordinates": [
+      113.5362862,
+      22.1955786
+    ],
+    "routeIds": [
+      "1",
+      "10",
+      "16",
+      "16S",
+      "2",
+      "3A",
+      "5"
+    ],
+    "namePor": "PONTE CAIS N.14",
+    "nameEn": "PONTE 14"
+  },
+  {
+    "id": "M136/2",
+    "name": "M136/2",
+    "nameCn": "粵通碼頭",
+    "coordinates": [
+      113.5362454,
+      22.1954766
+    ],
+    "routeIds": [
+      "11",
+      "21A",
+      "26",
+      "MT4",
+      "N3"
+    ],
+    "namePor": "PONTE CAIS N.14",
+    "nameEn": "PONTE 14"
+  },
+  {
+    "id": "M137/1",
+    "name": "M137/1",
+    "nameCn": "內港客運碼頭",
+    "coordinates": [
+      113.5356301,
+      22.1943949
+    ],
+    "routeIds": [
+      "10",
+      "18",
+      "18B",
+      "2",
+      "3A",
+      "5",
+      "N3"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DO PORTO INTERIOR",
+    "nameEn": "TERMINAL MARÍTIMO DE PASSAGEIROS DO PORTO INTERIOR"
+  },
+  {
+    "id": "M137/2",
+    "name": "M137/2",
+    "nameCn": "內港客運碼頭",
+    "coordinates": [
+      113.5357806,
+      22.194738
+    ],
+    "routeIds": [
+      "1",
+      "11",
+      "21A",
+      "26",
+      "71S",
+      "MT4"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DO PORTO INTERIOR",
+    "nameEn": "TERMINAL MARÍTIMO DE PASSAGEIROS DO PORTO INTERIOR"
+  },
+  {
+    "id": "M138",
+    "name": "M138",
+    "nameCn": "司打口總站",
+    "coordinates": [
+      113.5351147,
+      22.193381
+    ],
+    "routeIds": [
+      "3A"
+    ],
+    "namePor": "PRAÇA PONTE HORTA / TERMINAL",
+    "nameEn": "PRAÇA PONTE HORTA / TERMINAL"
+  },
+  {
+    "id": "M139/1",
+    "name": "M139/1",
+    "nameCn": "司打口",
+    "coordinates": [
+      113.5352952,
+      22.1935407
+    ],
+    "routeIds": [
+      "16S",
+      "55",
+      "71S",
+      "MT4",
+      "N3"
+    ],
+    "namePor": "PRAÇA PONTE HORTA",
+    "nameEn": "PRAÇA PONTE HORTA"
+  },
+  {
+    "id": "M139/2",
+    "name": "M139/2",
+    "nameCn": "司打口",
+    "coordinates": [
+      113.535332,
+      22.1936075
+    ],
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "16",
+      "2",
+      "21A",
+      "26",
+      "5",
+      "60",
+      "61",
+      "65",
+      "6B"
+    ],
+    "namePor": "PRAÇA PONTE HORTA",
+    "nameEn": "PRAÇA PONTE HORTA"
+  },
+  {
+    "id": "M14",
+    "name": "M14",
+    "nameCn": "蓮峰游泳池",
+    "coordinates": [
+      113.5460591,
+      22.2077948
+    ],
+    "routeIds": [
+      "25",
+      "26A",
+      "3",
+      "33",
+      "5"
+    ],
+    "namePor": "PISCINA LIM FUNG",
+    "nameEn": "LIN FUNG SWIMMING POOL"
+  },
+  {
+    "id": "M140/1",
+    "name": "M140/1",
+    "nameCn": "河邊新街／李道巷",
+    "coordinates": [
+      113.5345285,
+      22.192265
+    ],
+    "routeIds": [
+      "1",
+      "18B",
+      "26",
+      "55",
+      "71S",
+      "MT4"
+    ],
+    "nameEn": "ALM. SÉRGIO / TRAV. LIDO",
+    "namePor": "ALM. SÉRGIO / TRAV. LIDO"
+  },
+  {
+    "id": "M140/2",
+    "name": "M140/2",
+    "nameCn": "河邊新街／李道巷",
+    "coordinates": [
+      113.5345527,
+      22.1923065
+    ],
+    "routeIds": [
+      "10",
+      "11",
+      "18",
+      "2",
+      "21A",
+      "5",
+      "60",
+      "61",
+      "65",
+      "N3"
+    ],
+    "nameEn": "ALM. SÉRGIO / TRAV. LIDO",
+    "namePor": "ALM. SÉRGIO / TRAV. LIDO"
+  },
+  {
+    "id": "M141",
+    "name": "M141",
+    "nameCn": "營地大街",
+    "coordinates": [
+      113.5399604,
+      22.1951219
+    ],
+    "routeIds": [
+      "18"
+    ],
+    "namePor": "RUA DOS MERCADORES",
+    "nameEn": "RUA DOS MERCADORES"
+  },
+  {
+    "id": "M142",
+    "name": "M142",
+    "nameCn": "新馬路／金碧坊",
+    "coordinates": [
+      113.5373345,
+      22.1956549
+    ],
+    "routeIds": [
+      "10",
+      "11",
+      "2",
+      "21A",
+      "3A",
+      "5",
+      "N3"
+    ],
+    "nameEn": "ALMEIDA RIBEIRO / MERCADO KAM PEK",
+    "namePor": "ALMEIDA RIBEIRO / MERCADO KAM PEK"
+  },
+  {
+    "id": "M143",
+    "name": "M143",
+    "nameCn": "新馬路／爐石塘",
+    "coordinates": [
+      113.5379162,
+      22.1951797
+    ],
+    "routeIds": [
+      "11",
+      "21A",
+      "26A",
+      "33"
+    ],
+    "nameEn": "ALMEIDA  RIBEIRO / RUA CAMILO  PESSANHA",
+    "namePor": "ALMEIDA  RIBEIRO / RUA CAMILO  PESSANHA"
+  },
+  {
+    "id": "M144/1",
+    "name": "M144/1",
+    "nameCn": "水坑尾／天神巷",
+    "coordinates": [
+      113.5433643,
+      22.1935093
+    ],
+    "routeIds": [
+      "2",
+      "2A"
+    ],
+    "nameEn": "R. CAMPO / TRAVESSA DOS ANJOS",
+    "namePor": "R. CAMPO / TRAVESSA DOS ANJOS"
+  },
+  {
+    "id": "M144/2",
+    "name": "M144/2",
+    "nameCn": "水坑尾／天神巷",
+    "coordinates": [
+      113.5433664,
+      22.1937532
+    ],
+    "routeIds": [
+      "12",
+      "22",
+      "25",
+      "25B",
+      "N2"
+    ],
+    "nameEn": "R. CAMPO / TRAVESSA DOS ANJOS",
+    "namePor": "R. CAMPO / TRAVESSA DOS ANJOS"
+  },
+  {
+    "id": "M144/3",
+    "name": "M144/3",
+    "nameCn": "水坑尾／天神巷",
+    "coordinates": [
+      113.543378,
+      22.1937793
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "5",
+      "9",
+      "9A"
+    ],
+    "nameEn": "R. CAMPO / TRAVESSA DOS ANJOS",
+    "namePor": "R. CAMPO / TRAVESSA DOS ANJOS"
+  },
+  {
+    "id": "M145/1",
+    "name": "M145/1",
+    "nameCn": "愕斜巷／山頂醫院",
+    "coordinates": [
+      113.5459143,
+      22.194581
+    ],
+    "routeIds": [
+      "17",
+      "6B"
+    ],
+    "nameEn": "CALÇADA DA SURPRESA / HOSPITAL S. JANUÁRIOIO",
+    "namePor": "CALÇADA DA SURPRESA / HOSPITAL S. JANUÁRIOIO"
+  },
+  {
+    "id": "M145/2",
+    "name": "M145/2",
+    "nameCn": "愕斜巷／山頂醫院",
+    "coordinates": [
+      113.5457891,
+      22.194423
+    ],
+    "routeIds": [
+      "28C"
+    ],
+    "nameEn": "CALÇADA DA SURPRESA / HOSPITAL S. JANUÁRIOIO",
+    "namePor": "CALÇADA DA SURPRESA / HOSPITAL S. JANUÁRIOIO"
+  },
+  {
+    "id": "M146",
+    "name": "M146",
+    "nameCn": "水坑尾／方圓廣場",
+    "coordinates": [
+      113.5439563,
+      22.1944067
+    ],
+    "routeIds": [
+      "18A",
+      "19",
+      "2",
+      "4"
+    ],
+    "nameEn": "R. CAMPO / VICKY PLAZA",
+    "namePor": "R. CAMPO / VICKY PLAZA"
+  },
+  {
+    "id": "M147",
+    "name": "M147",
+    "nameCn": "山頂醫院總站",
+    "coordinates": [
+      113.5462496,
+      22.1941293
+    ],
+    "routeIds": [
+      "6A",
+      "H1"
+    ],
+    "namePor": "HOSPITAL S. JANUÁRIO / TERMINAL",
+    "nameEn": "HOSPITAL S. JANUÁRIO / TERMINAL"
+  },
+  {
+    "id": "M148",
+    "name": "M148",
+    "nameCn": "東望洋斜巷",
+    "coordinates": [
+      113.5464891,
+      22.1959128
+    ],
+    "routeIds": [
+      "28C",
+      "H1"
+    ],
+    "namePor": "CALÇADA DA GUIA",
+    "nameEn": "CALÇADA DA GUIA"
+  },
+  {
+    "id": "M149",
+    "name": "M149",
+    "nameCn": "粵華中學",
+    "coordinates": [
+      113.5479047,
+      22.1972297
+    ],
+    "routeIds": [
+      "17",
+      "28C"
+    ],
+    "namePor": "YUET WAH COLLEGE",
+    "nameEn": "YUET WAH COLLEGE"
+  },
+  {
+    "id": "M15",
+    "name": "M15",
+    "nameCn": "台山中街",
+    "coordinates": [
+      113.5450233,
+      22.2114464
+    ],
+    "routeIds": [
+      "9"
+    ],
+    "namePor": "RUA CENTRAL DE T'OI SÁN",
+    "nameEn": "RUA CENTRAL DE TOI SÁN"
+  },
+  {
+    "id": "M150",
+    "name": "M150",
+    "nameCn": "得勝斜路",
+    "coordinates": [
+      113.5482997,
+      22.1960077
+    ],
+    "routeIds": [
+      "28C",
+      "6B",
+      "H1"
+    ],
+    "namePor": "CALÇADA DA VITÓRIA",
+    "nameEn": "CALÇADA DA VITÓRIA"
+  },
+  {
+    "id": "M151",
+    "name": "M151",
+    "nameCn": "山頂醫院急診大樓",
+    "coordinates": [
+      113.5472804,
+      22.1940476
+    ],
+    "routeIds": [
+      "28C",
+      "6A",
+      "6B",
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "namePor": "URGÊNCIAS DO HOSPITAL S. JANUÁRIO",
+    "nameEn": "URGÊNCIAS DO HOSPITAL S. JANUÁRIO"
+  },
+  {
+    "id": "M152",
+    "name": "M152",
+    "nameCn": "塔石廣場",
+    "coordinates": [
+      113.5476298,
+      22.1981095
+    ],
+    "routeIds": [
+      "18A",
+      "19",
+      "2",
+      "4"
+    ],
+    "namePor": "PRAÇA DO TAP SEAC",
+    "nameEn": "PRAÇA DO TAP SEAC"
+  },
+  {
+    "id": "M153",
+    "name": "M153",
+    "nameCn": "水坑尾／公共行政大樓",
+    "coordinates": [
+      113.5437341,
+      22.1941142
+    ],
+    "routeIds": [
+      "12",
+      "18",
+      "18B",
+      "22",
+      "25",
+      "25B",
+      "2A",
+      "7",
+      "8",
+      "8A",
+      "9",
+      "9A",
+      "H1",
+      "H2"
+    ],
+    "nameEn": "R. CAMPO / EDF. ADMIN. PÚBLICA",
+    "namePor": "R. CAMPO / EDF. ADMIN. PÚBLICA"
+  },
+  {
+    "id": "M154",
+    "name": "M154",
+    "nameCn": "友誼馬路／海景花園",
+    "coordinates": [
+      113.5523355,
+      22.1921396
+    ],
+    "routeIds": [
+      "N1B"
+    ],
+    "nameEn": "AV.AMIZADE/ PRACETA DE MIRAMAR",
+    "namePor": "AV.AMIZADE/ PRACETA DE MIRAMAR"
+  },
+  {
+    "id": "M155",
+    "name": "M155",
+    "nameCn": "東方拱門",
+    "coordinates": [
+      113.5498433,
+      22.1938576
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32",
+      "5",
+      "56",
+      "H3"
+    ],
+    "namePor": "ARCO ORIENTE",
+    "nameEn": "ARCO ORIENTE"
+  },
+  {
+    "id": "M156",
+    "name": "M156",
+    "nameCn": "高美士／南園大廈",
+    "coordinates": [
+      113.5502334,
+      22.1926292
+    ],
+    "routeIds": [
+      "1A",
+      "23"
+    ],
+    "nameEn": "GONZAGA GOMES/ NAM YUET",
+    "namePor": "GONZAGA GOMES/ NAM YUET"
+  },
+  {
+    "id": "M157",
+    "name": "M157",
+    "nameCn": "治安警察局",
+    "coordinates": [
+      113.546614,
+      22.1918633
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "25B",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32",
+      "5",
+      "6A",
+      "6B",
+      "H3"
+    ],
+    "namePor": "C. P. S. P.",
+    "nameEn": "C. P. S. P."
+  },
+  {
+    "id": "M158/1",
+    "name": "M158/1",
+    "nameCn": "北京街／假日酒店",
+    "coordinates": [
+      113.547667,
+      22.1917156
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "25B",
+      "28C",
+      "50"
+    ],
+    "nameEn": "RUA DE PEQUIM/ HOLIDAY INN",
+    "namePor": "RUA DE PEQUIM/ HOLIDAY INN"
+  },
+  {
+    "id": "M158/2",
+    "name": "M158/2",
+    "nameCn": "北京街／假日酒店",
+    "coordinates": [
+      113.5477175,
+      22.1917328
+    ],
+    "routeIds": [
+      "28A",
+      "28B",
+      "29",
+      "3",
+      "32",
+      "5X"
+    ],
+    "nameEn": "RUA DE PEQUIM/ HOLIDAY INN",
+    "namePor": "RUA DE PEQUIM/ HOLIDAY INN"
+  },
+  {
+    "id": "M159",
+    "name": "M159",
+    "nameCn": "總統酒店",
+    "coordinates": [
+      113.5469175,
+      22.190085
+    ],
+    "routeIds": [
+      "102",
+      "12",
+      "23",
+      "3A",
+      "65",
+      "8",
+      "MT1",
+      "MT2",
+      "MT5",
+      "N1B"
+    ],
+    "namePor": "AV. AMIZADE / HOTEL PRESIDENTE",
+    "nameEn": "HOTEL PRESIDENTE"
+  },
+  {
+    "id": "M16/1",
+    "name": "M16/1",
+    "nameCn": "提督馬路／雅廉訪",
+    "coordinates": [
+      113.5454611,
+      22.2066346
+    ],
+    "routeIds": [
+      "1",
+      "16S",
+      "26",
+      "26A",
+      "3",
+      "33",
+      "3X",
+      "N1B",
+      "N2"
+    ],
+    "nameEn": "AV. ALM. LACERDA/ OUVIDOR ARRIAGA",
+    "namePor": "AV. ALM. LACERDA/ OUVIDOR ARRIAGA"
+  },
+  {
+    "id": "M16/2",
+    "name": "M16/2",
+    "nameCn": "提督馬路／雅廉訪",
+    "coordinates": [
+      113.5453281,
+      22.2064125
+    ],
+    "routeIds": [
+      "16",
+      "17",
+      "28C",
+      "32",
+      "4",
+      "5",
+      "65",
+      "8",
+      "8A",
+      "9",
+      "9A"
+    ],
+    "nameEn": "AV. ALM. LACERDA/ OUVIDOR ARRIAGA",
+    "namePor": "AV. ALM. LACERDA/ OUVIDOR ARRIAGA"
+  },
+  {
+    "id": "M160/1",
+    "name": "M160/1",
+    "nameCn": "十月一號前地",
+    "coordinates": [
+      113.5462469,
+      22.190862
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "22",
+      "25",
+      "25B",
+      "3",
+      "5X",
+      "8"
+    ],
+    "namePor": "PRACETA DE 1 DE OUTUBRO",
+    "nameEn": "PRACETA DE 1 DE OUTUBRO"
+  },
+  {
+    "id": "M160/2",
+    "name": "M160/2",
+    "nameCn": "十月一號前地",
+    "coordinates": [
+      113.5462237,
+      22.1909198
+    ],
+    "routeIds": [
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "32",
+      "3AX",
+      "50",
+      "N2"
+    ],
+    "namePor": "PRACETA DE 1 DE OUTUBRO",
+    "nameEn": "PRACETA DE 1 DE OUTUBRO"
+  },
+  {
+    "id": "M161",
+    "name": "M161",
+    "nameCn": "高美士／利澳",
+    "coordinates": [
+      113.550184,
+      22.192659
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ],
+    "nameEn": "GONZAGA GOMES/RIO",
+    "namePor": "GONZAGA GOMES/RIO"
+  },
+  {
+    "id": "M162",
+    "name": "M162",
+    "nameCn": "中華廣場",
+    "coordinates": [
+      113.5426221,
+      22.1926924
+    ],
+    "routeIds": [
+      "10B",
+      "28B"
+    ],
+    "namePor": "CHINA PLAZA",
+    "nameEn": "CHINA PLAZA"
+  },
+  {
+    "id": "M163",
+    "name": "M163",
+    "nameCn": "賈羅布／葡京",
+    "coordinates": [
+      113.5450917,
+      22.1904552
+    ],
+    "routeIds": [
+      "28B",
+      "28C",
+      "29"
+    ],
+    "nameEn": "LOPO S. CARVALHO/ HOTEL LISBOA",
+    "namePor": "LOPO S. CARVALHO/ HOTEL LISBOA"
+  },
+  {
+    "id": "M164",
+    "name": "M164",
+    "nameCn": "加思欄馬路",
+    "coordinates": [
+      113.5450107,
+      22.1912735
+    ],
+    "routeIds": [
+      "28C",
+      "6A",
+      "6B",
+      "H1",
+      "H2",
+      "H3"
+    ],
+    "namePor": "S. FRANCISCO / QUARTEL",
+    "nameEn": "S. FRANCISCO/ QUARTEL"
+  },
+  {
+    "id": "M165",
+    "name": "M165",
+    "nameCn": "加思欄／公共衛生專科大樓",
+    "coordinates": [
+      113.5452093,
+      22.1926749
+    ],
+    "routeIds": [
+      "17",
+      "28C",
+      "6A",
+      "6B",
+      "H1"
+    ],
+    "nameEn": "S. FRANCISCO/ PUBLIC HEALTH SPECIALIST BLDG.",
+    "namePor": "S. FRANCISCO/ EDF. ESPECIALIDADE SAÚDE PÚBLICA"
+  },
+  {
+    "id": "M166",
+    "name": "M166",
+    "nameCn": "西坑街",
+    "coordinates": [
+      113.5357399,
+      22.1885276
+    ],
+    "routeIds": [
+      "16",
+      "9"
+    ],
+    "namePor": "RUA DA PENHA",
+    "nameEn": "RUA DA PENHA"
+  },
+  {
+    "id": "M167",
+    "name": "M167",
+    "nameCn": "南灣大馬路／時代",
+    "coordinates": [
+      113.541436,
+      22.1926062
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "2",
+      "28B",
+      "5",
+      "6A"
+    ],
+    "nameEn": "PRAIA GRANDE/ SI TOI",
+    "namePor": "PRAIA GRANDE/ SI TOI"
+  },
+  {
+    "id": "M168",
+    "name": "M168",
+    "nameCn": "八角亭",
+    "coordinates": [
+      113.5439397,
+      22.1923035
+    ],
+    "routeIds": [
+      "12",
+      "28B",
+      "2A",
+      "6A",
+      "8",
+      "8A",
+      "9",
+      "9A",
+      "H1",
+      "H2"
+    ],
+    "namePor": "PRAIA GRANDE / JARDIM S. FRANCISCO",
+    "nameEn": "PRAIA GRANDE/ JARDIM S. FRANCISCO"
+  },
+  {
+    "id": "M170/1",
+    "name": "M170/1",
+    "nameCn": "殷皇子馬路",
+    "coordinates": [
+      113.5416838,
+      22.1916208
+    ],
+    "routeIds": [
+      "11",
+      "21A",
+      "26A",
+      "33"
+    ],
+    "namePor": "AV.INFANTE D. HENRIQUE",
+    "nameEn": "AV.INFANTE D. HENRIQUE"
+  },
+  {
+    "id": "M170/2",
+    "name": "M170/2",
+    "nameCn": "殷皇子馬路",
+    "coordinates": [
+      113.5418204,
+      22.1914898
+    ],
+    "routeIds": [
+      "10",
+      "101",
+      "10B",
+      "3",
+      "3A",
+      "3X",
+      "N1B",
+      "N3"
+    ],
+    "namePor": "AV.INFANTE D. HENRIQUE",
+    "nameEn": "AV.INFANTE D. HENRIQUE"
+  },
+  {
+    "id": "M171/1",
+    "name": "M171/1",
+    "nameCn": "中區／殷皇子馬路",
+    "coordinates": [
+      113.5415305,
+      22.1915784
+    ],
+    "routeIds": [
+      "10",
+      "2",
+      "3A",
+      "5",
+      "8A"
+    ],
+    "nameEn": "CENTRO/INFANTE D. HENRIQUE",
+    "namePor": "CENTRO/INFANTE D. HENRIQUE"
+  },
+  {
+    "id": "M171/2",
+    "name": "M171/2",
+    "nameCn": "中區／殷皇子馬路",
+    "coordinates": [
+      113.5414753,
+      22.1916318
+    ],
+    "routeIds": [
+      "101",
+      "11",
+      "21A",
+      "26A",
+      "33",
+      "N1A",
+      "N3"
+    ],
+    "nameEn": "CENTRO/INFANTE D. HENRIQUE",
+    "namePor": "CENTRO/INFANTE D. HENRIQUE"
+  },
+  {
+    "id": "M172/1",
+    "name": "M172/1",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5436249,
+      22.1892494
+    ],
+    "routeIds": [
+      "101"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/10",
+    "name": "M172/10",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.543237,
+      22.1891936
+    ],
+    "routeIds": [
+      "39",
+      "50B",
+      "MT5"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/11",
+    "name": "M172/11",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5433252,
+      22.189142
+    ],
+    "routeIds": [
+      "22",
+      "28A",
+      "33",
+      "N2"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/12",
+    "name": "M172/12",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5430528,
+      22.1893571
+    ],
+    "routeIds": [
+      "11",
+      "MT2"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/13",
+    "name": "M172/13",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5430761,
+      22.1892442
+    ],
+    "routeIds": [
+      "25B",
+      "MT1"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/14",
+    "name": "M172/14",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5431739,
+      22.1891123
+    ],
+    "routeIds": [
+      "25",
+      "25AX"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/15",
+    "name": "M172/15",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5430741,
+      22.1891169
+    ],
+    "routeIds": [
+      "21A",
+      "26A"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/16",
+    "name": "M172/16",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5431321,
+      22.1889344
+    ],
+    "routeIds": [
+      "22",
+      "25",
+      "25AX",
+      "25B",
+      "28A",
+      "2AS",
+      "3AX",
+      "73"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/17",
+    "name": "M172/17",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.543618,
+      22.1889911
+    ],
+    "routeIds": [
+      "2A",
+      "7"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/2",
+    "name": "M172/2",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5435891,
+      22.1893668
+    ],
+    "routeIds": [
+      "11",
+      "21A",
+      "3A",
+      "N2"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/3",
+    "name": "M172/3",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5435572,
+      22.1894761
+    ],
+    "routeIds": [
+      "26A",
+      "33",
+      "8A",
+      "N1A"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/4",
+    "name": "M172/4",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5433777,
+      22.1894446
+    ],
+    "routeIds": [
+      "6B",
+      "9"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/5",
+    "name": "M172/5",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.543401,
+      22.1893533
+    ],
+    "routeIds": [
+      "23",
+      "32",
+      "9A",
+      "N1B"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/6",
+    "name": "M172/6",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5434281,
+      22.1892332
+    ],
+    "routeIds": [
+      "3X"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/7",
+    "name": "M172/7",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5433437,
+      22.1893317
+    ],
+    "routeIds": [
+      "71",
+      "73"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/8",
+    "name": "M172/8",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5433176,
+      22.1894337
+    ],
+    "routeIds": [
+      "50",
+      "52",
+      "52S",
+      "N3",
+      "N5"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M172/9",
+    "name": "M172/9",
+    "nameCn": "亞馬喇前地",
+    "coordinates": [
+      113.5431663,
+      22.1893986
+    ],
+    "routeIds": [
+      "29",
+      "3A",
+      "6B",
+      "H1"
+    ],
+    "namePor": "PRAÇA FERREIRA AMARAL",
+    "nameEn": "PRAÇA FERREIRA AMARAL"
+  },
+  {
+    "id": "M173",
+    "name": "M173",
+    "nameCn": "約翰四世大馬路",
+    "coordinates": [
+      113.542835,
+      22.1918488
+    ],
+    "routeIds": [
+      "10",
+      "18",
+      "18A",
+      "18B",
+      "19",
+      "22",
+      "25",
+      "25B",
+      "3",
+      "4",
+      "5",
+      "6A",
+      "7"
+    ],
+    "namePor": "AV. D. JOÃO IV",
+    "nameEn": "AV. D. JOÃO IV"
+  },
+  {
+    "id": "M174",
+    "name": "M174",
+    "nameCn": "海事及水務局",
+    "coordinates": [
+      113.5330147,
+      22.1878685
+    ],
+    "routeIds": [
+      "18",
+      "28B"
+    ],
+    "namePor": "D. DOS S. DE A. MARÍTIMOS E DE ÁGUA",
+    "nameEn": "D. DOS S. DE A. MARÍTIMOS E DE ÁGUA"
+  },
+  {
+    "id": "M175",
+    "name": "M175",
+    "nameCn": "濠璟酒店",
+    "coordinates": [
+      113.5360927,
+      22.1861668
+    ],
+    "routeIds": [
+      "16",
+      "9"
+    ],
+    "namePor": "POUSADA RITZ",
+    "nameEn": "RIVIERA HOTEL MACAU"
+  },
+  {
+    "id": "M176",
+    "name": "M176",
+    "nameCn": "初級法院刑事大樓",
+    "coordinates": [
+      113.5375727,
+      22.1845343
+    ],
+    "routeIds": [
+      "18",
+      "23",
+      "32",
+      "9A",
+      "N2"
+    ],
+    "namePor": "EDF. DOS JUÍZOS CRIMINAIS DO TRIBUNAL JUDICIAL DE BASE",
+    "nameEn": "EDF. DOS JUÍZOS CRIMINAIS DO TRIBUNAL JUDICIAL DE BASE"
+  },
+  {
+    "id": "M177",
+    "name": "M177",
+    "nameCn": "澳門旅遊塔",
+    "coordinates": [
+      113.5377239,
+      22.1803764
+    ],
+    "routeIds": [
+      "18",
+      "18B",
+      "23",
+      "26",
+      "32",
+      "60",
+      "65",
+      "9A"
+    ],
+    "namePor": "TORRE DE MACAU",
+    "nameEn": "MACAU TOWER"
+  },
+  {
+    "id": "M178",
+    "name": "M178",
+    "nameCn": "立法會前地",
+    "coordinates": [
+      113.539296,
+      22.1829748
+    ],
+    "routeIds": [
+      "23",
+      "32",
+      "9A"
+    ],
+    "namePor": "PRAÇA DA ASSEMBLEIA LEGISLATIVA",
+    "nameEn": "PRAÇA DA ASSEMBLEIA LEGISLATIVA"
+  },
+  {
+    "id": "M179",
+    "name": "M179",
+    "nameCn": "巴掌圍",
+    "coordinates": [
+      113.5388934,
+      22.1906079
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "23",
+      "28B",
+      "32",
+      "6B",
+      "9",
+      "9A",
+      "N2"
+    ],
+    "namePor": "S. AGOSTINHO",
+    "nameEn": "S. AGOSTINHO"
+  },
+  {
+    "id": "M18/1",
+    "name": "M18/1",
+    "nameCn": "牧場街總站",
+    "coordinates": [
+      113.546675,
+      22.2151763
+    ],
+    "routeIds": [
+      "16",
+      "16S"
+    ],
+    "namePor": "Rua dos Currais / TERMINAL",
+    "nameEn": "RUA DOS CURRAIS/TERMINAL"
+  },
+  {
+    "id": "M18/10",
+    "name": "M18/10",
+    "nameCn": "牧場街總站",
+    "coordinates": [
+      113.5467974,
+      22.2155366
+    ],
+    "routeIds": [
+      "29",
+      "34",
+      "9A"
+    ],
+    "namePor": "Rua dos Currais / TERMINAL",
+    "nameEn": "RUA DOS CURRAIS/TERMINAL"
+  },
+  {
+    "id": "M18/3",
+    "name": "M18/3",
+    "nameCn": "牧場街總站",
+    "coordinates": [
+      113.5465801,
+      22.2153434
+    ],
+    "routeIds": [
+      "65"
+    ],
+    "namePor": "Rua dos Currais / TERMINAL",
+    "nameEn": "RUA DOS CURRAIS/TERMINAL"
+  },
+  {
+    "id": "M18/5",
+    "name": "M18/5",
+    "nameCn": "牧場街總站",
+    "coordinates": [
+      113.5467032,
+      22.215309
+    ],
+    "routeIds": [
+      "9"
+    ],
+    "namePor": "Rua dos Currais / TERMINAL",
+    "nameEn": "RUA DOS CURRAIS/TERMINAL"
+  },
+  {
+    "id": "M18/7",
+    "name": "M18/7",
+    "nameCn": "牧場街總站",
+    "coordinates": [
+      113.5467363,
+      22.2154174
+    ],
+    "routeIds": [
+      "18"
+    ],
+    "namePor": "Rua dos Currais / TERMINAL",
+    "nameEn": "RUA DOS CURRAIS/TERMINAL"
+  },
+  {
+    "id": "M180",
+    "name": "M180",
+    "nameCn": "風順堂街",
+    "coordinates": [
+      113.5365233,
+      22.1904535
+    ],
+    "routeIds": [
+      "16",
+      "18",
+      "28B",
+      "9"
+    ],
+    "namePor": "RUA S. LOURENÇO",
+    "nameEn": "RUA S. LOURENÇO"
+  },
+  {
+    "id": "M181",
+    "name": "M181",
+    "nameCn": "燒灰爐",
+    "coordinates": [
+      113.5377006,
+      22.1885313
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "18",
+      "23",
+      "28B",
+      "32",
+      "6B",
+      "9",
+      "9A",
+      "N2"
+    ],
+    "namePor": "P. LOBO ÁVILA",
+    "nameEn": "P. LOBO ÁVILA"
+  },
+  {
+    "id": "M182/1",
+    "name": "M182/1",
+    "nameCn": "旅遊塔／行車隧道",
+    "coordinates": [
+      113.5369025,
+      22.1801438
+    ],
+    "routeIds": [
+      "26",
+      "60",
+      "65",
+      "N2"
+    ],
+    "nameEn": "MACAU TOWER / TUNNEL",
+    "namePor": "TORRE / TÚNEL RODOVIÁRIO"
+  },
+  {
+    "id": "M182/2",
+    "name": "M182/2",
+    "nameCn": "旅遊塔/行車隧道",
+    "coordinates": [
+      113.53649497260302,
+      22.179941304862425
+    ],
+    "routeIds": [
+      "26S"
+    ],
+    "nameEn": "TORRE/ TÚNEL RODOVIÁRIOS",
+    "namePor": "TORRE/ TÚNEL RODOVIÁRIOS"
+  },
+  {
+    "id": "M183/1",
+    "name": "M183/1",
+    "nameCn": "河邊新街／凱泉灣",
+    "coordinates": [
+      113.5332155,
+      22.1902336
+    ],
+    "routeIds": [
+      "1",
+      "61",
+      "65",
+      "71S",
+      "MT4"
+    ],
+    "nameEn": "ALM. SÉRGIO / RIVIERA MACAU",
+    "namePor": "ALM. SÉRGIO / RIVIERA MACAU"
+  },
+  {
+    "id": "M183/2",
+    "name": "M183/2",
+    "nameCn": "河邊新街／凱泉灣",
+    "coordinates": [
+      113.5334048,
+      22.1905225
+    ],
+    "routeIds": [
+      "10",
+      "18",
+      "18B",
+      "2",
+      "26",
+      "5",
+      "60",
+      "N3"
+    ],
+    "nameEn": "ALM. SÉRGIO / RIVIERA MACAU",
+    "namePor": "ALM. SÉRGIO / RIVIERA MACAU"
+  },
+  {
+    "id": "M184",
+    "name": "M184",
+    "nameCn": "河邊新街／街市",
+    "coordinates": [
+      113.5332931,
+      22.1902615
+    ],
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "16S",
+      "2",
+      "21A",
+      "26",
+      "5",
+      "55",
+      "60",
+      "61",
+      "65",
+      "6B",
+      "71S",
+      "MT4",
+      "N3"
+    ],
+    "nameEn": "ALM. SÉRGIO / MERCADO",
+    "namePor": "ALM. SÉRGIO / MERCADO"
+  },
+  {
+    "id": "M185/2",
+    "name": "M185/2",
+    "nameCn": "凱泉灣總站",
+    "coordinates": [
+      113.5331159,
+      22.190808
+    ],
+    "routeIds": [
+      "6B"
+    ],
+    "namePor": "RIVIERA MACAU / TERMINAL",
+    "nameEn": "RIVIERA MACAU / TERMINAL"
+  },
+  {
+    "id": "M186/2",
+    "name": "M186/2",
+    "nameCn": "河邊新街／貨倉巷",
+    "coordinates": [
+      113.5330564,
+      22.1899916
+    ],
+    "routeIds": [
+      "11",
+      "21A",
+      "55"
+    ],
+    "nameEn": "ALM. SÉRGIO / TRV. DOS ARMAZÉNS",
+    "namePor": "ALM. SÉRGIO / TRV. DOS ARMAZÉNS"
+  },
+  {
+    "id": "M187",
+    "name": "M187",
+    "nameCn": "區華利前地",
+    "coordinates": [
+      113.5391774,
+      22.1903729
+    ],
+    "routeIds": [
+      "18",
+      "18B",
+      "23",
+      "28B",
+      "32",
+      "6B",
+      "9",
+      "9A",
+      "N2"
+    ],
+    "namePor": "PRAÇA JORGE ALVARES",
+    "nameEn": "PRAÇA JORGE ALVARES"
+  },
+  {
+    "id": "M188",
+    "name": "M188",
+    "nameCn": "河邊新街／下環",
+    "coordinates": [
+      113.5322287,
+      22.1886797
+    ],
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "16S",
+      "2",
+      "21A",
+      "26",
+      "5",
+      "55",
+      "60",
+      "65",
+      "6B",
+      "71S",
+      "MT4",
+      "N3"
+    ],
+    "nameEn": "ALM. SÉRGIO / PRAIA MANDUCO",
+    "namePor": "ALM. SÉRGIO / PRAIA MANDUCO"
+  },
+  {
+    "id": "M189",
+    "name": "M189",
+    "nameCn": "下環街市",
+    "coordinates": [
+      113.5345076,
+      22.1911966
+    ],
+    "routeIds": [
+      "16",
+      "9"
+    ],
+    "namePor": "MERCADO DE S. LOURENÇO",
+    "nameEn": "MERCADO DE S. LOURENÇO"
+  },
+  {
+    "id": "M19",
+    "name": "M19",
+    "nameCn": "白朗古將軍馬路",
+    "coordinates": [
+      113.5447923,
+      22.2093351
+    ],
+    "routeIds": [
+      "1",
+      "23",
+      "25B",
+      "9",
+      "9A",
+      "N1A"
+    ],
+    "namePor": "AV. GEN. CASTELO BRANCO",
+    "nameEn": "AV.  GEN.  CASTELO  BRANCO"
+  },
+  {
+    "id": "M190",
+    "name": "M190",
+    "nameCn": "河邊新街／媽閣",
+    "coordinates": [
+      113.5323588,
+      22.1890725
+    ],
+    "routeIds": [
+      "9"
+    ],
+    "nameEn": "ALM. SÉRGIO / BARRA",
+    "namePor": "ALM. SÉRGIO / BARRA"
+  },
+  {
+    "id": "M191",
+    "name": "M191",
+    "nameCn": "亞婆井前地",
+    "coordinates": [
+      113.5350718,
+      22.1886606
+    ],
+    "routeIds": [
+      "18",
+      "28B"
+    ],
+    "namePor": "LARGO DO LILAU",
+    "nameEn": "LILAU SQUARE"
+  },
+  {
+    "id": "M192",
+    "name": "M192",
+    "nameCn": "民國馬路",
+    "coordinates": [
+      113.5361081,
+      22.1858597
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "28B",
+      "6B",
+      "9"
+    ],
+    "namePor": "AV. REPÚBLICA",
+    "nameEn": "AV. REPÚBLICA"
+  },
+  {
+    "id": "M193",
+    "name": "M193",
+    "nameCn": "民國馬路／西灣湖",
+    "coordinates": [
+      113.5358715,
+      22.1857659
+    ],
+    "routeIds": [
+      "9"
+    ],
+    "nameEn": "AV. REPÚBLICA / LAGO SAI WAN",
+    "namePor": "AV. REPÚBLICA / LAGO SAI WAN"
+  },
+  {
+    "id": "M194",
+    "name": "M194",
+    "nameCn": "西灣",
+    "coordinates": [
+      113.533481,
+      22.1831036
+    ],
+    "routeIds": [
+      "9"
+    ],
+    "namePor": "AV. REPÚBLICA",
+    "nameEn": "SAI WAN"
+  },
+  {
+    "id": "M195",
+    "name": "M195",
+    "nameCn": "西灣／大興大廈",
+    "coordinates": [
+      113.533447,
+      22.1829917
+    ],
+    "routeIds": [
+      "16S",
+      "28B",
+      "6B"
+    ],
+    "nameEn": "SAI WAN/ EDF. TAI HENG",
+    "namePor": "SAI WAN/ EDF. TAI HENG"
+  },
+  {
+    "id": "M196",
+    "name": "M196",
+    "nameCn": "半邊橙",
+    "coordinates": [
+      113.531447,
+      22.1817272
+    ],
+    "routeIds": [
+      "9"
+    ],
+    "namePor": "MEIA LARANJA",
+    "nameEn": "MEIA LARANJA"
+  },
+  {
+    "id": "M197",
+    "name": "M197",
+    "nameCn": "半邊橙／迅發花園",
+    "coordinates": [
+      113.5307752,
+      22.1820742
+    ],
+    "routeIds": [
+      "16S",
+      "28B",
+      "6B"
+    ],
+    "nameEn": "MEIA LARANJA/ EDF. SON FAT",
+    "namePor": "MEIA LARANJA/ EDF. SON FAT"
+  },
+  {
+    "id": "M198",
+    "name": "M198",
+    "nameCn": "西灣湖景大馬路／媽閣碼頭",
+    "coordinates": [
+      113.5291191,
+      22.1847416
+    ],
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "18",
+      "18B",
+      "2",
+      "21A",
+      "26",
+      "5",
+      "55",
+      "60",
+      "61",
+      "65",
+      "6B",
+      "71S",
+      "9",
+      "MT4",
+      "N3"
+    ],
+    "nameEn": "AV. PANORÂMICA DO LAGO SAI VAN / PONTE-CAIS DA BARRA",
+    "namePor": "AV. PANORÂMICA DO LAGO SAI VAN / PONTE-CAIS DA BARRA"
+  },
+  {
+    "id": "M199",
+    "name": "M199",
+    "nameCn": "南灣湖景大馬路",
+    "coordinates": [
+      113.5379219,
+      22.1868045
+    ],
+    "routeIds": [
+      "18",
+      "18B",
+      "23",
+      "32",
+      "6B",
+      "9",
+      "9A",
+      "N2"
+    ],
+    "namePor": "AVENIDA PANORÂMICA DO LAGO NAM VAN",
+    "nameEn": "AVENIDA PANORÂMICA DO LAGO NAM VAN"
+  },
+  {
+    "id": "M2/1",
+    "name": "M2/1",
+    "nameCn": "東方明珠總站",
+    "coordinates": [
+      113.5573372,
+      22.2108019
+    ],
+    "routeIds": [
+      "2A"
+    ],
+    "namePor": "PÉROLA ORIENTAL / TERMINAL",
+    "nameEn": "PÉROLA ORIENTAL / TERMINAL"
+  },
+  {
+    "id": "M2/2",
+    "name": "M2/2",
+    "nameCn": "東方明珠總站",
+    "coordinates": [
+      113.5570043,
+      22.2104661
+    ],
+    "routeIds": [
+      "18A",
+      "27",
+      "2A",
+      "7"
+    ],
+    "namePor": "PÉROLA ORIENTAL / TERMINAL",
+    "nameEn": "ORIENTAL PEARL / TERMINAL"
+  },
+  {
+    "id": "M20/2",
+    "name": "M20/2",
+    "nameCn": "青洲坊總站",
+    "coordinates": [
+      113.5437094,
+      22.2119519
+    ],
+    "routeIds": [
+      "34"
+    ],
+    "namePor": "BAIRRO DA ILHA VERDE / TERMINAL",
+    "nameEn": "BAIRRO DA ILHA VERDE/TERMINAL"
+  },
+  {
+    "id": "M20/3",
+    "name": "M20/3",
+    "nameCn": "青洲坊總站",
+    "coordinates": [
+      113.5435319,
+      22.2118869
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "5X"
+    ],
+    "namePor": "BAIRRO DA ILHA VERDE / TERMINAL",
+    "nameEn": "BAIRRO DA ILHA VERDE/TERMINAL"
+  },
+  {
+    "id": "M20/6",
+    "name": "M20/6",
+    "nameCn": "青洲坊總站",
+    "coordinates": [
+      113.5437549,
+      22.2117505
+    ],
+    "routeIds": [
+      "30"
+    ],
+    "namePor": "BAIRRO DA ILHA VERDE / TERMINAL",
+    "nameEn": "BAIRRO DA ILHA VERDE/TERMINAL"
+  },
+  {
+    "id": "M200",
+    "name": "M200",
+    "nameCn": "沙欄仔",
+    "coordinates": [
+      113.5374233,
+      22.1988057
+    ],
+    "routeIds": [
+      "18A",
+      "18B",
+      "19",
+      "26",
+      "8A"
+    ],
+    "namePor": "RUA DO TARRAFEIRO",
+    "nameEn": "RUA DO TARRAFEIRO"
+  },
+  {
+    "id": "M201",
+    "name": "M201",
+    "nameCn": "白鴿巢前地",
+    "coordinates": [
+      113.5394649,
+      22.1991932
+    ],
+    "routeIds": [
+      "18",
+      "18A",
+      "18B",
+      "19",
+      "26",
+      "8A"
+    ],
+    "namePor": "PRAÇA LUÍS CAMÕES",
+    "nameEn": "PRAÇA LUÍS CAMÕES"
+  },
+  {
+    "id": "M202",
+    "name": "M202",
+    "nameCn": "南光大廈",
+    "coordinates": [
+      113.5466286,
+      22.1919925
+    ],
+    "routeIds": [
+      "17",
+      "6A"
+    ],
+    "namePor": "EDF. Nam Kong",
+    "nameEn": "NAM KWONG BUILDING"
+  },
+  {
+    "id": "M203/1",
+    "name": "M203/1",
+    "nameCn": "媽閣廟站",
+    "coordinates": [
+      113.5310915,
+      22.187032
+    ],
+    "routeIds": [
+      "1",
+      "10",
+      "11",
+      "18",
+      "2",
+      "5",
+      "60",
+      "61",
+      "65",
+      "6B"
+    ],
+    "namePor": "TEMPLO Á MA",
+    "nameEn": "A-MA TEMPLE"
+  },
+  {
+    "id": "M203/2",
+    "name": "M203/2",
+    "nameCn": "媽閣廟站",
+    "coordinates": [
+      113.5310294,
+      22.1869896
+    ],
+    "routeIds": [
+      "16S",
+      "21A",
+      "26",
+      "28B",
+      "55",
+      "71S",
+      "MT4",
+      "N3"
+    ],
+    "namePor": "TEMPLO Á MA",
+    "nameEn": "A-MA TEMPLE"
+  },
+  {
+    "id": "M204",
+    "name": "M204",
+    "nameCn": "河邊新街／豐順新邨",
+    "coordinates": [
+      113.5316621,
+      22.1880902
+    ],
+    "routeIds": [
+      "18B"
+    ],
+    "nameEn": "ALM. SÉRGIO / FONG SON SAN CHUN",
+    "namePor": "ALM. SÉRGIO / FONG SON SAN CHUN"
+  },
+  {
+    "id": "M205",
+    "name": "M205",
+    "nameCn": "跨境工業區",
+    "coordinates": [
+      113.5345219,
+      22.2120831
+    ],
+    "routeIds": [
+      "23",
+      "27",
+      "28B",
+      "29"
+    ],
+    "namePor": "PARQUE INDUSTRIAL TRANSFRONTEIRIÇO",
+    "nameEn": "PARQUE INDUSTRIAL TRANSFRONTEIRIÇO"
+  },
+  {
+    "id": "M206",
+    "name": "M206",
+    "nameCn": "黑沙環新街／建華",
+    "coordinates": [
+      113.5544699,
+      22.2085059
+    ],
+    "routeIds": [
+      "103",
+      "10B",
+      "17",
+      "17S",
+      "17S1",
+      "18",
+      "18B",
+      "30",
+      "30X",
+      "3A",
+      "51A",
+      "N1B"
+    ],
+    "nameEn": "R. NOVA AREIA PRETA/ EDF. KIN WA",
+    "namePor": "R. NOVA AREIA PRETA/ EDF. KIN WA"
+  },
+  {
+    "id": "M208",
+    "name": "M208",
+    "nameCn": "青翠花園",
+    "coordinates": [
+      113.5368969,
+      22.2095851
+    ],
+    "routeIds": [
+      "28B",
+      "29",
+      "8",
+      "8A"
+    ],
+    "namePor": "EDF. CHENG CHOI",
+    "nameEn": "EDF.　CHENG　CHOI"
+  },
+  {
+    "id": "M209/1",
+    "name": "M209/1",
+    "nameCn": "青洲總站",
+    "coordinates": [
+      113.5363266,
+      22.2093541
+    ],
+    "routeIds": [
+      "23",
+      "28B"
+    ],
+    "namePor": "EST. ILHA VERDE / TERMINAL",
+    "nameEn": "EST. ILHA VERDE/ TERMINAL"
+  },
+  {
+    "id": "M209/2",
+    "name": "M209/2",
+    "nameCn": "青洲總站",
+    "coordinates": [
+      113.5361251,
+      22.2100216
+    ],
+    "routeIds": [
+      "27",
+      "8",
+      "8A"
+    ],
+    "namePor": "EST. ILHA VERDE / TERMINAL",
+    "nameEn": "EST. ILHA VERDE/ TERMINAL"
+  },
+  {
+    "id": "M21/1",
+    "name": "M21/1",
+    "nameCn": "青洲／嘉應花園",
+    "coordinates": [
+      113.5435691,
+      22.2106858
+    ],
+    "routeIds": [
+      "H2",
+      "N1B"
+    ],
+    "nameEn": "CONS. BORJA/EDF. MAYFAIR GARDEN",
+    "namePor": "CONS. BORJA/EDF. MAYFAIR GARDEN"
+  },
+  {
+    "id": "M21/2",
+    "name": "M21/2",
+    "nameCn": "青洲／嘉應花園",
+    "coordinates": [
+      113.5435283,
+      22.2106903
+    ],
+    "routeIds": [
+      "101",
+      "1A",
+      "23",
+      "26A",
+      "27",
+      "28B",
+      "8"
+    ],
+    "nameEn": "CONS. BORJA / EDF. MAYFAIR GARDEN",
+    "namePor": "CONS. BORJA / EDF. MAYFAIR GARDEN"
+  },
+  {
+    "id": "M210",
+    "name": "M210",
+    "nameCn": "青洲／美樂花園",
+    "coordinates": [
+      113.5379413,
+      22.2132277
+    ],
+    "routeIds": [
+      "23",
+      "27"
+    ],
+    "nameEn": "EST. ILHA VERDE/ EDF. MEI LOK GARDEN",
+    "namePor": "EST. ILHA VERDE/ EDF. MEI LOK GARDEN"
+  },
+  {
+    "id": "M211",
+    "name": "M211",
+    "nameCn": "青洲／鴨涌河",
+    "coordinates": [
+      113.5377047,
+      22.2133515
+    ],
+    "routeIds": [
+      "23",
+      "27",
+      "28B",
+      "29",
+      "8",
+      "8A"
+    ],
+    "nameEn": "EST. ILHA VERDE/ CANAL DOS PATOS",
+    "namePor": "EST. ILHA VERDE/ CANAL DOS PATOS"
+  },
+  {
+    "id": "M213",
+    "name": "M213",
+    "nameCn": "俾若翰街／快富樓",
+    "coordinates": [
+      113.5382766,
+      22.2067687
+    ],
+    "routeIds": [
+      "71S",
+      "H2"
+    ],
+    "nameEn": "R. DO COMANDANTE JOÃO BELO / EDF. FAI FU",
+    "namePor": "R. DO COMANDANTE JOÃO BELO / EDF. FAI FU"
+  },
+  {
+    "id": "M214",
+    "name": "M214",
+    "nameCn": "永寧廣場總站",
+    "coordinates": [
+      113.5524150117058,
+      22.21323706771129
+    ],
+    "routeIds": [
+      "12",
+      "19",
+      "2",
+      "6A"
+    ],
+    "namePor": "AL. TRANQUILIDADE / TERMINAL",
+    "nameEn": "AL. TRANQUILIDADE / TERMINAL"
+  },
+  {
+    "id": "M214/1",
+    "name": "M214/1",
+    "nameCn": "永寧廣場總站",
+    "coordinates": [
+      113.5524147,
+      22.2132373
+    ],
+    "routeIds": [
+      "12",
+      "19",
+      "2",
+      "6A"
+    ],
+    "namePor": "AL. TRANQUILIDADE / TERMINAL",
+    "nameEn": "AL. TRANQUILIDADE / TERMINAL"
+  },
+  {
+    "id": "M214/2",
+    "name": "M214/2",
+    "nameCn": "永寧廣場總站",
+    "coordinates": [
+      113.5535259,
+      22.2127662
+    ],
+    "routeIds": [
+      "12",
+      "2"
+    ],
+    "namePor": "AL. TRANQUILIDADE / TERMINAL",
+    "nameEn": "AL. TRANQUILIDADE / TERMINAL"
+  },
+  {
+    "id": "M214/3",
+    "name": "M214/3",
+    "nameCn": "永寧廣場總站",
+    "coordinates": [
+      113.5541221,
+      22.2123704
+    ],
+    "routeIds": [
+      "19",
+      "6A"
+    ],
+    "nameEn": "AL. TRANQUILIDADE / TERMINAL",
+    "namePor": "AL. TRANQUILIDADE / TERMINAL"
+  },
+  {
+    "id": "M215",
+    "name": "M215",
+    "nameCn": "福泰工業大廈",
+    "coordinates": [
+      113.5528069,
+      22.2089656
+    ],
+    "routeIds": [
+      "10B",
+      "27"
+    ],
+    "namePor": "EDF. IND. FÔK TAI",
+    "nameEn": "EDF. IND. FÔK TAI"
+  },
+  {
+    "id": "M216",
+    "name": "M216",
+    "nameCn": "馬場東大馬路",
+    "coordinates": [
+      113.5543503,
+      22.2129284
+    ],
+    "routeIds": [
+      "17",
+      "28C",
+      "30",
+      "51A"
+    ],
+    "namePor": "AV. LESTE HIPÓDROMO",
+    "nameEn": "AV. LESTE HIPÓDROMO"
+  },
+  {
+    "id": "M219",
+    "name": "M219",
+    "nameCn": "勞動節大馬路",
+    "coordinates": [
+      113.5552436,
+      22.2096543
+    ],
+    "routeIds": [
+      "103",
+      "10B",
+      "17S",
+      "18",
+      "18A",
+      "18B",
+      "27",
+      "2A",
+      "2AS",
+      "3A",
+      "51A",
+      "73",
+      "AP1",
+      "N1A"
+    ],
+    "namePor": "AV. 1º DE MAIO",
+    "nameEn": "AV. 1º DE MAIO"
+  },
+  {
+    "id": "M22",
+    "name": "M22",
+    "nameCn": "青洲／聖德蘭學校",
+    "coordinates": [
+      113.5419059,
+      22.2109367
+    ],
+    "routeIds": [
+      "101",
+      "23",
+      "26",
+      "26A",
+      "28B",
+      "5X",
+      "8",
+      "8A",
+      "N1A",
+      "N1B",
+      "N2"
+    ],
+    "nameEn": "CONS. BORJA/ ESCOLA S. TERESA",
+    "namePor": "CONS. BORJA/ ESCOLA S. TERESA"
+  },
+  {
+    "id": "M220",
+    "name": "M220",
+    "nameCn": "祐漢街市",
+    "coordinates": [
+      113.5520345,
+      22.2115307
+    ],
+    "routeIds": [
+      "10B",
+      "12",
+      "18",
+      "18B",
+      "19",
+      "2",
+      "22",
+      "30",
+      "34",
+      "3A",
+      "6A",
+      "7",
+      "N1A"
+    ],
+    "namePor": "MERCADO IAO HON",
+    "nameEn": "IAO HON MUNICIPAL MARKET"
+  },
+  {
+    "id": "M222/1",
+    "name": "M222/1",
+    "nameCn": "看台街",
+    "coordinates": [
+      113.5501888,
+      22.2131743
+    ],
+    "routeIds": [
+      "17S",
+      "27",
+      "3A",
+      "N1A"
+    ],
+    "namePor": "RUA DA TRIBUNA",
+    "nameEn": "RUA DA TRIBUNA"
+  },
+  {
+    "id": "M222/2",
+    "name": "M222/2",
+    "nameCn": "看台街",
+    "coordinates": [
+      113.5502828,
+      22.2131625
+    ],
+    "routeIds": [
+      "30",
+      "34",
+      "51A",
+      "AP1"
+    ],
+    "namePor": "RUA DA TRIBUNA",
+    "nameEn": "RUA DA TRIBUNA"
+  },
+  {
+    "id": "M224",
+    "name": "M224",
+    "nameCn": "永康街／麗華",
+    "coordinates": [
+      113.5514041,
+      22.2100012
+    ],
+    "routeIds": [
+      "10B",
+      "12",
+      "19",
+      "2",
+      "22",
+      "30",
+      "34",
+      "6A",
+      "7"
+    ],
+    "nameEn": "RUA DA SAÚDE / EDF. LAI WAH",
+    "namePor": "RUA DA SAÚDE / EDF. LAI WAH"
+  },
+  {
+    "id": "M225",
+    "name": "M225",
+    "nameCn": "看台街／騎士馬路",
+    "coordinates": [
+      113.5494604,
+      22.2132478
+    ],
+    "routeIds": [
+      "1",
+      "101",
+      "28C",
+      "9A"
+    ],
+    "nameEn": "R. DA TRIBUNA/EST. DOS CAVALEIROS",
+    "namePor": "R. DA TRIBUNA/EST. DOS CAVALEIROS"
+  },
+  {
+    "id": "M226",
+    "name": "M226",
+    "nameCn": "勞動節街／中葡職業技術學校",
+    "coordinates": [
+      113.554301,
+      22.2098146
+    ],
+    "routeIds": [
+      "18A",
+      "2A",
+      "30X",
+      "3A"
+    ],
+    "nameEn": "R.1 DE MAIO/ESCOLA LUSO-CHINESA TÉCNICO-PROFISSIONAL",
+    "namePor": "R.1 DE MAIO/ESCOLA LUSO-CHINESA TÉCNICO-PROFISSIONAL"
+  },
+  {
+    "id": "M227",
+    "name": "M227",
+    "nameCn": "長壽大馬路／勝意樓",
+    "coordinates": [
+      113.5507983,
+      22.2106382
+    ],
+    "routeIds": [
+      "103",
+      "12",
+      "19",
+      "2",
+      "28C",
+      "6A",
+      "7"
+    ],
+    "nameEn": "AV. DA LONGEVIDADE / EDF. SENG YEE",
+    "namePor": "AV. DA LONGEVIDADE / EDF. SENG YEE"
+  },
+  {
+    "id": "M228",
+    "name": "M228",
+    "nameCn": "祐漢第二街",
+    "coordinates": [
+      113.5502422,
+      22.2115243
+    ],
+    "routeIds": [
+      "22"
+    ],
+    "namePor": "RUA 2 IAO HON",
+    "nameEn": "RUA 2 IAO HON"
+  },
+  {
+    "id": "M229",
+    "name": "M229",
+    "nameCn": "三角花園",
+    "coordinates": [
+      113.5483077,
+      22.2105933
+    ],
+    "routeIds": [
+      "1",
+      "9",
+      "9A"
+    ],
+    "namePor": "JARDIM TRIANGULAR",
+    "nameEn": "TRIANGLE GARDEN"
+  },
+  {
+    "id": "M23",
+    "name": "M23",
+    "nameCn": "青茂／白朗古",
+    "coordinates": [
+      113.5438292,
+      22.2129768
+    ],
+    "routeIds": [
+      "9A",
+      "AP1"
+    ],
+    "nameEn": "QINGMAO / GEN. C. BRANCO",
+    "namePor": "QINGMAO / GEN. C. BRANCO"
+  },
+  {
+    "id": "M230",
+    "name": "M230",
+    "nameCn": "高利亞海軍上將大馬路",
+    "coordinates": [
+      113.5528687,
+      22.2084724
+    ],
+    "routeIds": [
+      "MT3"
+    ],
+    "nameEn": "AV. ALM. MAGALHÃES CORREIA",
+    "namePor": "AV. ALM. MAGALHÃES CORREIA"
+  },
+  {
+    "id": "M231",
+    "name": "M231",
+    "nameCn": "馬場東大馬路／黑沙環衛生中心",
+    "coordinates": [
+      113.5541618,
+      22.2122674
+    ],
+    "routeIds": [
+      "2AS",
+      "73",
+      "MT3"
+    ],
+    "nameEn": "AV. LESTE DO HIPÓDROMO / CENTRO DE SAÚDE DA AREIA PRETA",
+    "namePor": "AV. LESTE DO HIPÓDROMO / CENTRO DE SAÚDE DA AREIA PRETA"
+  },
+  {
+    "id": "M232",
+    "name": "M232",
+    "nameCn": "勞動節街／裕華",
+    "coordinates": [
+      113.5542417,
+      22.2096105
+    ],
+    "routeIds": [
+      "27",
+      "7"
+    ],
+    "nameEn": "RUA 1 DE MAIO / EDF. U WA",
+    "namePor": "RUA 1 DE MAIO / EDF. U WA"
+  },
+  {
+    "id": "M233",
+    "name": "M233",
+    "nameCn": "東北大馬路／東華",
+    "coordinates": [
+      113.5553321,
+      22.2068213
+    ],
+    "routeIds": [
+      "102",
+      "10B",
+      "18",
+      "18A",
+      "18B",
+      "2A",
+      "34",
+      "3A"
+    ],
+    "nameEn": "AV. NORDESTE/ EDF. TONG WA",
+    "namePor": "AV. NORDESTE/ EDF. TONG WA"
+  },
+  {
+    "id": "M234",
+    "name": "M234",
+    "nameCn": "東北大馬路／海濱",
+    "coordinates": [
+      113.5552254,
+      22.2068719
+    ],
+    "routeIds": [
+      "18A",
+      "2A",
+      "30",
+      "34",
+      "MT3"
+    ],
+    "nameEn": "AV. NORDESTE/ EDF. HOI PAN",
+    "namePor": "AV. NORDESTE/ EDF. HOI PAN"
+  },
+  {
+    "id": "M235/1",
+    "name": "M235/1",
+    "nameCn": "東北大馬路／保利達",
+    "coordinates": [
+      113.5571993,
+      22.2089181
+    ],
+    "routeIds": [
+      "102",
+      "30",
+      "34",
+      "51A",
+      "MT3"
+    ],
+    "nameEn": "AV. NORDESTE/ EDF. POLY TEX",
+    "namePor": "AV. NORDESTE/ EDF. POLY TEX"
+  },
+  {
+    "id": "M235/2",
+    "name": "M235/2",
+    "nameCn": "東北大馬路／保利達",
+    "coordinates": [
+      113.5574138,
+      22.2091447
+    ],
+    "routeIds": [
+      "27",
+      "3AS",
+      "3AX",
+      "AP1"
+    ],
+    "nameEn": "AV. NORDESTE/ EDF. POLY TEX",
+    "namePor": "AV. NORDESTE/ EDF. POLY TEX"
+  },
+  {
+    "id": "M236",
+    "name": "M236",
+    "nameCn": "黑沙環中街／黑沙環衛生中心",
+    "coordinates": [
+      113.555045,
+      22.2117342
+    ],
+    "routeIds": [
+      "17S",
+      "17S1",
+      "18A",
+      "27",
+      "2A",
+      "30X",
+      "3A",
+      "7"
+    ],
+    "nameEn": "R.CENTRAL DA AREIA PRETA/CENTRO DE SAÚDE DA AREIA PRETA",
+    "namePor": "R.CENTRAL DA AREIA PRETA/CENTRO DE SAÚDE DA AREIA PRETA"
+  },
+  {
+    "id": "M237",
+    "name": "M237",
+    "nameCn": "社會工作局",
+    "coordinates": [
+      113.5445478,
+      22.1980359
+    ],
+    "routeIds": [
+      "7",
+      "8"
+    ],
+    "namePor": "INSTITUTO DE ACÇÃO SOCIAL",
+    "nameEn": "SOCIAL WELFARE BUREAU"
+  },
+  {
+    "id": "M238",
+    "name": "M238",
+    "nameCn": "黑沙環海邊馬路",
+    "coordinates": [
+      113.5535529,
+      22.2075546
+    ],
+    "routeIds": [
+      "MT3"
+    ],
+    "namePor": "EST. MARGINAL DAAREIA PRETA",
+    "nameEn": "EST. MARGINAL DA AREIA PRETA"
+  },
+  {
+    "id": "M239/1",
+    "name": "M239/1",
+    "nameCn": "外港碼頭",
+    "coordinates": [
+      113.5575909,
+      22.197568
+    ],
+    "routeIds": [
+      "17S",
+      "1A",
+      "3A",
+      "56",
+      "AP1"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DO PORTO EXTERIOR",
+    "nameEn": "OUTER HARBOUR FERRY TERMINAL"
+  },
+  {
+    "id": "M239/2",
+    "name": "M239/2",
+    "nameCn": "外港碼頭",
+    "coordinates": [
+      113.5573494,
+      22.1975474
+    ],
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "28B",
+      "29",
+      "32",
+      "3A",
+      "AP1"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DO PORTO EXTERIOR",
+    "nameEn": "OUTER HARBOUR FERRY TERMINAL"
+  },
+  {
+    "id": "M239/3",
+    "name": "M239/3",
+    "nameCn": "外港碼頭",
+    "coordinates": [
+      113.5576219,
+      22.197475
+    ],
+    "routeIds": [
+      "3",
+      "60",
+      "N1A"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DO PORTO EXTERIOR",
+    "nameEn": "OUTER HARBOUR FERRY TERMINAL"
+  },
+  {
+    "id": "M239/4",
+    "name": "M239/4",
+    "nameCn": "外港碼頭",
+    "coordinates": [
+      113.5573106,
+      22.197467
+    ],
+    "routeIds": [
+      "12",
+      "28A"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DO PORTO EXTERIOR",
+    "nameEn": "OUTER HARBOUR FERRY TERMINAL"
+  },
+  {
+    "id": "M239/9",
+    "name": "M239/9",
+    "nameCn": "外港碼頭",
+    "coordinates": [
+      113.55762234933283,
+      22.19747542154369
+    ],
+    "routeIds": [
+      "3",
+      "60",
+      "N1A"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DO PORTO EXTERIOR",
+    "nameEn": "OUTER HARBOUR FERRY TERMINAL"
+  },
+  {
+    "id": "M24",
+    "name": "M24",
+    "nameCn": "青洲／聖若瑟中學",
+    "coordinates": [
+      113.5400885,
+      22.2110901
+    ],
+    "routeIds": [
+      "28B",
+      "8"
+    ],
+    "nameEn": "CONS. BORJA / COLÉGIO S. JOSÉ",
+    "namePor": "CONS. BORJA / COLÉGIO S. JOSÉ"
+  },
+  {
+    "id": "M241",
+    "name": "M241",
+    "nameCn": "金蓮花廣場",
+    "coordinates": [
+      113.5529333,
+      22.1945108
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "23",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ],
+    "namePor": "A PRAÇA FLOR DE LÓTUS",
+    "nameEn": "LOTUS  SQUARE"
+  },
+  {
+    "id": "M242",
+    "name": "M242",
+    "nameCn": "友誼馬路／海港街",
+    "coordinates": [
+      113.5556253,
+      22.1960356
+    ],
+    "routeIds": [
+      "102",
+      "17",
+      "17S",
+      "17S1",
+      "60",
+      "N1B"
+    ],
+    "nameEn": "AV. AMIZADE / R. TERMINAL MARÍTIMO",
+    "namePor": "AV. AMIZADE / R. TERMINAL MARÍTIMO"
+  },
+  {
+    "id": "M243",
+    "name": "M243",
+    "nameCn": "何賢公園",
+    "coordinates": [
+      113.5487274,
+      22.1926263
+    ],
+    "routeIds": [
+      "23",
+      "25B",
+      "5X",
+      "65"
+    ],
+    "namePor": "JARDIM COMENDADOR HO YIN",
+    "nameEn": "GARDEN OF COMMANDER HO YIN"
+  },
+  {
+    "id": "M244",
+    "name": "M244",
+    "nameCn": "中心街",
+    "coordinates": [
+      113.5520776,
+      22.2123037
+    ],
+    "routeIds": [
+      "103",
+      "12",
+      "17S",
+      "19",
+      "2",
+      "27",
+      "28C",
+      "30",
+      "51A",
+      "6A",
+      "AP1"
+    ],
+    "namePor": "R.DIREITA DO HIPÓDROMO",
+    "nameEn": "R.DIREITA DO HIPÓDROMO"
+  },
+  {
+    "id": "M245",
+    "name": "M245",
+    "nameCn": "鏡湖醫院",
+    "coordinates": [
+      113.5433914,
+      22.1990804
+    ],
+    "routeIds": [
+      "7",
+      "8"
+    ],
+    "namePor": "HOSPITAL KIANG WU",
+    "nameEn": "HOSPITAL KIANG WU"
+  },
+  {
+    "id": "M246",
+    "name": "M246",
+    "nameCn": "永華街",
+    "coordinates": [
+      113.5526216,
+      22.2105018
+    ],
+    "routeIds": [
+      "10B",
+      "18",
+      "18B",
+      "30",
+      "7"
+    ],
+    "namePor": "RUA GRACIOSA",
+    "nameEn": "RUA GRACIOSA"
+  },
+  {
+    "id": "M247",
+    "name": "M247",
+    "nameCn": "海上居",
+    "coordinates": [
+      113.5558238,
+      22.2133728
+    ],
+    "routeIds": [
+      "101",
+      "27",
+      "2AS",
+      "3AS",
+      "3AX",
+      "51",
+      "51B",
+      "61",
+      "73",
+      "AP1",
+      "MT3"
+    ],
+    "namePor": "LA MARINA",
+    "nameEn": "LA MARINA"
+  },
+  {
+    "id": "M25",
+    "name": "M25",
+    "nameCn": "青洲／自來水公司",
+    "coordinates": [
+      113.5400429,
+      22.2111515
+    ],
+    "routeIds": [
+      "23",
+      "28B",
+      "8",
+      "H2"
+    ],
+    "nameEn": "ILHA VERDE/S.A.A.M.",
+    "namePor": "ILHA VERDE/S.A.A.M."
+  },
+  {
+    "id": "M250",
+    "name": "M250",
+    "nameCn": "新口岸／柏嘉街",
+    "coordinates": [
+      113.5501943,
+      22.1869073
+    ],
+    "routeIds": [
+      "17S",
+      "1A",
+      "23",
+      "50",
+      "N1A",
+      "N2"
+    ],
+    "nameEn": "NAPE/ RUA CIDADE DE BRAGA",
+    "namePor": "NAPE/ RUA CIDADE DE BRAGA"
+  },
+  {
+    "id": "M251",
+    "name": "M251",
+    "nameCn": "捐血中心",
+    "coordinates": [
+      113.550403,
+      22.188866
+    ],
+    "routeIds": [
+      "12",
+      "23",
+      "3A",
+      "3AX",
+      "50",
+      "5X",
+      "60",
+      "8",
+      "MT5"
+    ],
+    "namePor": "CENTRO TRANSFUSÕES SANGUE",
+    "nameEn": "CENTRO TRANSFUSÕES SANGUE"
+  },
+  {
+    "id": "M252",
+    "name": "M252",
+    "nameCn": "新口岸／科英布拉街",
+    "coordinates": [
+      113.5501137,
+      22.1884191
+    ],
+    "routeIds": [
+      "17S",
+      "1A",
+      "39"
+    ],
+    "nameEn": "NAPE/RUA DE COIMBRA",
+    "namePor": "NAPE/RUA DE COIMBRA"
+  },
+  {
+    "id": "M253",
+    "name": "M253",
+    "nameCn": "宋玉生廣場／建興龍",
+    "coordinates": [
+      113.5510974,
+      22.1891257
+    ],
+    "routeIds": [
+      "1A",
+      "23",
+      "50",
+      "N1A"
+    ],
+    "nameEn": "AL. DR. C. D’ASSUMPÇÃO / KIN HENG LONG",
+    "namePor": "AL. DR. C. D’ASSUMPÇÃO / KIN HENG LONG"
+  },
+  {
+    "id": "M254",
+    "name": "M254",
+    "nameCn": "友誼馬路／行車天橋",
+    "coordinates": [
+      113.5548458,
+      22.1948521
+    ],
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "1A",
+      "28A",
+      "28B",
+      "29",
+      "3",
+      "32",
+      "3A",
+      "56",
+      "AP1",
+      "N1A"
+    ],
+    "nameEn": "AV. AMIZADE/ VIADUTO",
+    "namePor": "AV. AMIZADE/ VIADUTO"
+  },
+  {
+    "id": "M255",
+    "name": "M255",
+    "nameCn": "馬六甲街",
+    "coordinates": [
+      113.5546445,
+      22.1955015
+    ],
+    "routeIds": [
+      "12",
+      "3A"
+    ],
+    "namePor": "RUA DE MALACA",
+    "nameEn": "RUA DE MALACA"
+  },
+  {
+    "id": "M257",
+    "name": "M257",
+    "nameCn": "新口岸／文化中心",
+    "coordinates": [
+      113.554219,
+      22.1875962
+    ],
+    "routeIds": [
+      "12",
+      "17S",
+      "3A",
+      "3AX",
+      "5X",
+      "60",
+      "8",
+      "N2"
+    ],
+    "nameEn": "NAPE / MACAO CULTURAL CENTRE",
+    "namePor": "NAPE / CENTRO  CULTURAL"
+  },
+  {
+    "id": "M258",
+    "name": "M258",
+    "nameCn": "宋玉生廣場／東南亞",
+    "coordinates": [
+      113.551385,
+      22.1884519
+    ],
+    "routeIds": [
+      "17",
+      "17S",
+      "3AX",
+      "60"
+    ],
+    "nameEn": "AL. DR. C. D’ASSUMPÇÃO / TONG NAM AH",
+    "namePor": "AL. DR. C. D’ASSUMPÇÃO / TONG NAM AH"
+  },
+  {
+    "id": "M259",
+    "name": "M259",
+    "nameCn": "孫逸仙大馬路／金沙",
+    "coordinates": [
+      113.5557399,
+      22.1899344
+    ],
+    "routeIds": [
+      "12",
+      "17",
+      "17S",
+      "17S1",
+      "3A",
+      "3AS",
+      "3AX",
+      "60",
+      "8"
+    ],
+    "nameEn": "AV. DR. SUN YAT-SEN/ SANDS",
+    "namePor": "AV. DR. SUN YAT-SEN/ SANDS"
+  },
+  {
+    "id": "M26/1",
+    "name": "M26/1",
+    "nameCn": "筷子基總站",
+    "coordinates": [
+      113.5435378,
+      22.2083333
+    ],
+    "routeIds": [
+      "1A"
+    ],
+    "namePor": "FAI CHI KEI / TERMINAL",
+    "nameEn": "FAI CHI KEI / TERMINAL"
+  },
+  {
+    "id": "M26/2",
+    "name": "M26/2",
+    "nameCn": "筷子基總站",
+    "coordinates": [
+      113.5434942,
+      22.2084661
+    ],
+    "routeIds": [
+      "4"
+    ],
+    "namePor": "FAI CHI KEI / TERMINAL",
+    "nameEn": "FAI CHI KEI / TERMINAL"
+  },
+  {
+    "id": "M26/3",
+    "name": "M26/3",
+    "nameCn": "筷子基總站",
+    "coordinates": [
+      113.5434042,
+      22.2087361
+    ],
+    "routeIds": [
+      "32"
+    ],
+    "namePor": "FAI CHI KEI / TERMINAL",
+    "nameEn": "FAI CHI KEI / TERMINAL"
+  },
+  {
+    "id": "M26/4",
+    "name": "M26/4",
+    "nameCn": "筷子基總站",
+    "coordinates": [
+      113.5432609,
+      22.2091661
+    ],
+    "routeIds": [
+      "33"
+    ],
+    "namePor": "FAI CHI KEI / TERMINAL",
+    "nameEn": "FAI CHI KEI / TERMINAL"
+  },
+  {
+    "id": "M260",
+    "name": "M260",
+    "nameCn": "城市日大馬路／永利",
+    "coordinates": [
+      113.5479514,
+      22.1885312
+    ],
+    "routeIds": [
+      "3AX",
+      "65"
+    ],
+    "nameEn": "AV. 24 DE JUNHO / WYNN",
+    "namePor": "AV. 24 DE JUNHO / WYNN"
+  },
+  {
+    "id": "M261",
+    "name": "M261",
+    "nameCn": "約翰四世大馬路／馬統領街",
+    "coordinates": [
+      113.542478,
+      22.1916566
+    ],
+    "routeIds": [
+      "12",
+      "2A",
+      "7"
+    ],
+    "nameEn": "AV.D.JOÃO IV / R. DO. COMANDANTE MATA E OLIVERIA",
+    "namePor": "AV.D.JOÃO IV / R. DO. COMANDANTE MATA E OLIVERIA"
+  },
+  {
+    "id": "M262",
+    "name": "M262",
+    "nameCn": "城市日大馬路／波爾圖街",
+    "coordinates": [
+      113.5486383,
+      22.1874237
+    ],
+    "routeIds": [
+      "12",
+      "23",
+      "29",
+      "39",
+      "3A",
+      "3AX",
+      "50",
+      "50B",
+      "60",
+      "65",
+      "7",
+      "8",
+      "MT1",
+      "MT2",
+      "MT5"
+    ],
+    "nameEn": "AV.24 DE JUNHO/R.DO.PORTO",
+    "namePor": "AV.24 DE JUNHO/R.DO.PORTO"
+  },
+  {
+    "id": "M263",
+    "name": "M263",
+    "nameCn": "仙德麗街",
+    "coordinates": [
+      113.5462693,
+      22.1891723
+    ],
+    "routeIds": [
+      "102",
+      "12",
+      "23",
+      "39",
+      "3A",
+      "3AX",
+      "5X",
+      "7",
+      "8",
+      "MT5",
+      "N1A",
+      "N2"
+    ],
+    "namePor": "RUA CIDADE DE SINTRA",
+    "nameEn": "RUA CIDADE DE SINTRA"
+  },
+  {
+    "id": "M264",
+    "name": "M264",
+    "nameCn": "勵庭海景酒店",
+    "coordinates": [
+      113.5566582,
+      22.1899041
+    ],
+    "routeIds": [
+      "12",
+      "17S",
+      "3A",
+      "3AX",
+      "5X",
+      "60",
+      "8",
+      "N2"
+    ],
+    "namePor": "HARBOURVIEW HOTEL",
+    "nameEn": "HARBOURVIEW HOTEL"
+  },
+  {
+    "id": "M265",
+    "name": "M265",
+    "nameCn": "漁人碼頭會展中心",
+    "coordinates": [
+      113.5552082,
+      22.1943886
+    ],
+    "routeIds": [
+      "12",
+      "17S",
+      "3A",
+      "3AX",
+      "60"
+    ],
+    "namePor": "CENTRO DE CONVENÇÕES E EXPOSIÇÕES DA DOCA DOS PESCADORES",
+    "nameEn": "FISHERMAN’S WHARF CONVENTION & EXHIBITION CENTRE"
+  },
+  {
+    "id": "M266",
+    "name": "M266",
+    "nameCn": "澳門科學館",
+    "coordinates": [
+      113.5565159,
+      22.1871055
+    ],
+    "routeIds": [
+      "12",
+      "17S",
+      "3A",
+      "60",
+      "8"
+    ],
+    "namePor": "CENTRO DE CIENCIA DE MACAU",
+    "nameEn": "MACAO SCIENCE CENTER"
+  },
+  {
+    "id": "M267",
+    "name": "M267",
+    "nameCn": "工業園街",
+    "coordinates": [
+      113.5348233,
+      22.2115944
+    ],
+    "routeIds": [
+      "23",
+      "27",
+      "8",
+      "8A"
+    ],
+    "namePor": "R. DO PARQUE INDUSTRIAL",
+    "nameEn": "R. DO PARQUE INDUSTRIAL"
+  },
+  {
+    "id": "M268",
+    "name": "M268",
+    "nameCn": "城市日前地",
+    "coordinates": [
+      113.5478382,
+      22.1872254
+    ],
+    "routeIds": [
+      "29",
+      "3AS",
+      "50",
+      "50B",
+      "60",
+      "7",
+      "MT1",
+      "MT2",
+      "N1A",
+      "N2"
+    ],
+    "namePor": "PRACETA 24 DE JUNHO",
+    "nameEn": "PRACETA 24 DE JUNHO"
+  },
+  {
+    "id": "M27",
+    "name": "M27",
+    "nameCn": "關閘馬路／三角花園",
+    "coordinates": [
+      113.548525,
+      22.2107106
+    ],
+    "routeIds": [
+      "1A",
+      "28B",
+      "7",
+      "H2"
+    ],
+    "nameEn": "ISTMO F. AMARAL / JARDIM TRIANGULAR",
+    "namePor": "ISTMO F. AMARAL / JARDIM TRIANGULAR"
+  },
+  {
+    "id": "M270/1",
+    "name": "M270/1",
+    "nameCn": "塔石體育館",
+    "coordinates": [
+      113.5467719,
+      22.1970469
+    ],
+    "routeIds": [
+      "22",
+      "25",
+      "25B"
+    ],
+    "namePor": "PAVILHÃO POLIDESPORTIVO TAP SEAC",
+    "nameEn": "TAP SEAC MULTISPORT PAVILION"
+  },
+  {
+    "id": "M270/2",
+    "name": "M270/2",
+    "nameCn": "塔石體育館",
+    "coordinates": [
+      113.5465682,
+      22.1968014
+    ],
+    "routeIds": [
+      "12",
+      "18",
+      "18B",
+      "2A",
+      "7",
+      "8",
+      "8A",
+      "9",
+      "9A",
+      "H2"
+    ],
+    "namePor": "PAVILHÃO POLIDESPORTIVO TAP SEAC",
+    "nameEn": "TAP SEAC MULTISPORT PAVILION"
+  },
+  {
+    "id": "M271",
+    "name": "M271",
+    "nameCn": "市政狗房",
+    "coordinates": [
+      113.546496,
+      22.2068942
+    ],
+    "routeIds": [
+      "23",
+      "25",
+      "25B",
+      "5X"
+    ],
+    "namePor": "CANIL MUNICIPAL",
+    "nameEn": "MACAO MUNICIPAL KENNEL"
+  },
+  {
+    "id": "M272",
+    "name": "M272",
+    "nameCn": "愉景花園",
+    "coordinates": [
+      113.549409,
+      22.2045123
+    ],
+    "routeIds": [
+      "22",
+      "25",
+      "25B",
+      "56",
+      "5X"
+    ],
+    "namePor": "SUNNY VIEW GARDEN",
+    "nameEn": "SUNNY VIEW GARDEN"
+  },
+  {
+    "id": "M273",
+    "name": "M273",
+    "nameCn": "青茂／青葱大廈",
+    "coordinates": [
+      113.5411812,
+      22.2124343
+    ],
+    "routeIds": [
+      "23",
+      "27",
+      "29",
+      "8A"
+    ],
+    "nameEn": "QINGMAO / EDIFÍCIO CHENG CHONG",
+    "namePor": "QINGMAO / EDIFÍCIO CHENG CHONG"
+  },
+  {
+    "id": "M274",
+    "name": "M274",
+    "nameCn": "筷子基衛生中心",
+    "coordinates": [
+      113.544843,
+      22.2079534
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "65",
+      "7"
+    ],
+    "namePor": "CENTRO DE SAÚDE FAI CHI KEI",
+    "nameEn": "CENTRO DE SAÚDE FAI CHI KEI"
+  },
+  {
+    "id": "M276",
+    "name": "M276",
+    "nameCn": "馬場海邊馬路",
+    "coordinates": [
+      113.5502355,
+      22.210093
+    ],
+    "routeIds": [
+      "18",
+      "34",
+      "N1B"
+    ],
+    "namePor": "EST. MARGINAL DO HIPÓDROMO",
+    "nameEn": "EST. MARGINAL DO HIPÓDROMO"
+  },
+  {
+    "id": "M277",
+    "name": "M277",
+    "nameCn": "西灣湖景大馬路／媽閣交通樞紐",
+    "coordinates": [
+      113.5291899,
+      22.1846414
+    ],
+    "routeIds": [
+      "16S",
+      "26",
+      "28B",
+      "55",
+      "60",
+      "65",
+      "6B",
+      "71S",
+      "MT4",
+      "N3"
+    ],
+    "nameEn": "AV. PANORÂMICA DO LAGO SAI VAN / CENTRO MODAL DE TRANSPORTES DA BARRA",
+    "namePor": "AV. PANORÂMICA DO LAGO SAI VAN / CENTRO MODAL DE TRANSPORTES DA BARRA"
+  },
+  {
+    "id": "M278",
+    "name": "M278",
+    "nameCn": "巴波沙／李寶椿街",
+    "coordinates": [
+      113.5475102,
+      22.211783
+    ],
+    "routeIds": [
+      "1",
+      "10",
+      "29",
+      "34",
+      "9",
+      "9A",
+      "N1A"
+    ],
+    "nameEn": "AV. ARTUR DE TAMAGNINI BARBOSA / RUA DE LEI POU CH’ÔN",
+    "namePor": "AV. ARTUR DE TAMAGNINI BARBOSA / RUA DE LEI POU CH’ÔN"
+  },
+  {
+    "id": "M28/1",
+    "name": "M28/1",
+    "nameCn": "黑沙環馬路",
+    "coordinates": [
+      113.5497659,
+      22.2080405
+    ],
+    "routeIds": [
+      "10",
+      "12",
+      "19",
+      "1A",
+      "2",
+      "22",
+      "6A",
+      "8"
+    ],
+    "namePor": "EST. AREIA PRETA",
+    "nameEn": "EST. AREIA PRETA"
+  },
+  {
+    "id": "M28/2",
+    "name": "M28/2",
+    "nameCn": "黑沙環馬路",
+    "coordinates": [
+      113.5497398,
+      22.20812
+    ],
+    "routeIds": [
+      "28B",
+      "28C",
+      "29",
+      "34",
+      "H2"
+    ],
+    "namePor": "EST. AREIA PRETA",
+    "nameEn": "EST. AREIA PRETA"
+  },
+  {
+    "id": "M280",
+    "name": "M280",
+    "nameCn": "孫逸仙大馬路／觀光塔街",
+    "coordinates": [
+      113.5412544,
+      22.1822832
+    ],
+    "routeIds": [
+      "60",
+      "65"
+    ],
+    "namePor": "AV. SUN YAT SEN / TORRE DE MACAU",
+    "nameEn": "SUN YAT SEN AV. / MACAU TOWER"
+  },
+  {
+    "id": "M281",
+    "name": "M281",
+    "nameCn": "祐漢第一街",
+    "coordinates": [
+      113.5496635,
+      22.2121008
+    ],
+    "routeIds": [
+      "10",
+      "27",
+      "29"
+    ],
+    "namePor": "RUA 1 IAO HON",
+    "nameEn": "RUA 1 IAO HON"
+  },
+  {
+    "id": "M282",
+    "name": "M282",
+    "nameCn": "永定街",
+    "coordinates": [
+      113.5497822,
+      22.2128765
+    ],
+    "routeIds": [
+      "18",
+      "18B"
+    ],
+    "namePor": "RUA DA SERENIDADE",
+    "nameEn": "RUA DA SERENIDADE"
+  },
+  {
+    "id": "M283",
+    "name": "M283",
+    "nameCn": "馬場大馬路",
+    "coordinates": [
+      113.5502396,
+      22.2137974
+    ],
+    "routeIds": [
+      "10B"
+    ],
+    "namePor": "AVENIDA DO HIPÓDROMO",
+    "nameEn": "AVENIDA DO HIPÓDROMO"
+  },
+  {
+    "id": "M284",
+    "name": "M284",
+    "nameCn": "華大新村",
+    "coordinates": [
+      113.5485217,
+      22.2134379
+    ],
+    "routeIds": [
+      "5",
+      "65"
+    ],
+    "namePor": "WA TAI SAN CHUN",
+    "nameEn": "BAIRRO VÁ TAI"
+  },
+  {
+    "id": "M285",
+    "name": "M285",
+    "nameCn": "台山平民大廈",
+    "coordinates": [
+      113.5461747,
+      22.2135853
+    ],
+    "routeIds": [
+      "16",
+      "16S"
+    ],
+    "namePor": "MORADIAS ECONÓMICAS DA TAMAGNINI BARBOSA",
+    "nameEn": "MORADIAS ECONÓMICAS DA TAMAGNINI BARBOSA"
+  },
+  {
+    "id": "M286",
+    "name": "M286",
+    "nameCn": "東方明珠大馬路／樂居",
+    "coordinates": [
+      113.5596655,
+      22.2087741
+    ],
+    "routeIds": [
+      "34",
+      "51A"
+    ],
+    "nameEn": "AV PÉROLA ORIENTAL / LOK KOI",
+    "namePor": "AV PÉROLA ORIENTAL / LOK KOI"
+  },
+  {
+    "id": "M29",
+    "name": "M29",
+    "nameCn": "慕拉士馬路",
+    "coordinates": [
+      113.550256,
+      22.2085198
+    ],
+    "routeIds": [
+      "10",
+      "1A",
+      "28B",
+      "29",
+      "H2"
+    ],
+    "namePor": "AV. VENCESLAU DE MORAIS",
+    "nameEn": "AV. VENCESLAU DE MORAIS"
+  },
+  {
+    "id": "M3/1",
+    "name": "M3/1",
+    "nameCn": "媽閣交通樞紐",
+    "coordinates": [
+      113.5300293,
+      22.183887
+    ],
+    "routeIds": [
+      "1",
+      "2"
+    ],
+    "namePor": "CENTRO MODAL DE TRANSPORTES DA BARRA",
+    "nameEn": "BARRA PUBLIC TRANSPORT INTERCHANGE"
+  },
+  {
+    "id": "M3/2",
+    "name": "M3/2",
+    "nameCn": "媽閣交通樞紐",
+    "coordinates": [
+      113.530042,
+      22.1840206
+    ],
+    "routeIds": [
+      "18",
+      "18B"
+    ],
+    "namePor": "CENTRO MODAL DE TRANSPORTES DA BARRA",
+    "nameEn": "BARRA PUBLIC TRANSPORT INTERCHANGE"
+  },
+  {
+    "id": "M3/3",
+    "name": "M3/3",
+    "nameCn": "媽閣交通樞紐",
+    "coordinates": [
+      113.5300556,
+      22.1841588
+    ],
+    "routeIds": [
+      "11",
+      "5"
+    ],
+    "namePor": "CENTRO MODAL DE TRANSPORTES DA BARRA",
+    "nameEn": "BARRA PUBLIC TRANSPORT INTERCHANGE"
+  },
+  {
+    "id": "M3/4",
+    "name": "M3/4",
+    "nameCn": "媽閣交通樞紐",
+    "coordinates": [
+      113.5300663,
+      22.1842699
+    ],
+    "routeIds": [
+      "10",
+      "21A",
+      "61"
+    ],
+    "namePor": "CENTRO MODAL DE TRANSPORTES DA BARRA",
+    "nameEn": "BARRA PUBLIC TRANSPORT INTERCHANGE"
+  },
+  {
+    "id": "M30",
+    "name": "M30",
+    "nameCn": "黑沙環第五街",
+    "coordinates": [
+      113.5507554,
+      22.2084473
+    ],
+    "routeIds": [
+      "2",
+      "30",
+      "34",
+      "6A"
+    ],
+    "namePor": "RUA CINCO / AREIA PRETA",
+    "nameEn": "RUA CINCO/AREIA PRETA"
+  },
+  {
+    "id": "M31",
+    "name": "M31",
+    "nameCn": "白朗古／跑狗場",
+    "coordinates": [
+      113.545025,
+      22.209177
+    ],
+    "routeIds": [
+      "1",
+      "23",
+      "25B",
+      "33",
+      "5X",
+      "N1B"
+    ],
+    "nameEn": "GEN. C. BRANCO / CANÍDROMO",
+    "namePor": "GEN. C. BRANCO / CANÍDROMO"
+  },
+  {
+    "id": "M32/2",
+    "name": "M32/2",
+    "nameCn": "望廈總站",
+    "coordinates": [
+      113.5513171,
+      22.2069579
+    ],
+    "routeIds": [
+      "MT3"
+    ],
+    "namePor": "MONG HÁ / TERMINAL",
+    "nameEn": "MONG HÁ / TERMINAL"
+  },
+  {
+    "id": "M32/4",
+    "name": "M32/4",
+    "nameCn": "望廈總站",
+    "coordinates": [
+      113.5512695,
+      22.2068892
+    ],
+    "routeIds": [
+      "27"
+    ],
+    "namePor": "MONG HÁ / TERMINAL",
+    "nameEn": "MONG HÁ / TERMINAL"
+  },
+  {
+    "id": "M33",
+    "name": "M33",
+    "nameCn": "俾利喇／望德樓",
+    "coordinates": [
+      113.5509032,
+      22.2073924
+    ],
+    "routeIds": [
+      "12",
+      "19",
+      "22",
+      "7"
+    ],
+    "nameEn": "XAVIER PEREIRA / EDF. MONG TAK",
+    "namePor": "XAVIER PEREIRA / EDF. MONG TAK"
+  },
+  {
+    "id": "M35/1",
+    "name": "M35/1",
+    "nameCn": "慕拉士馬路／望善樓",
+    "coordinates": [
+      113.5524758,
+      22.2066602
+    ],
+    "routeIds": [
+      "1A",
+      "28B",
+      "29",
+      "H2"
+    ],
+    "nameEn": "VENC. MORAIS/EDF. MONG SIN",
+    "namePor": "VENC. MORAIS/EDF. MONG SIN"
+  },
+  {
+    "id": "M35/2",
+    "name": "M35/2",
+    "nameCn": "慕拉士馬路／望善樓",
+    "coordinates": [
+      113.5522664,
+      22.2068309
+    ],
+    "routeIds": [
+      "10",
+      "2",
+      "34",
+      "6A"
+    ],
+    "nameEn": "VENC. MORAIS/EDF. MONG SIN",
+    "namePor": "VENC. MORAIS/EDF. MONG SIN"
+  },
+  {
+    "id": "M36",
+    "name": "M36",
+    "nameCn": "慕拉士巷",
+    "coordinates": [
+      113.5527202,
+      22.2065508
+    ],
+    "routeIds": [
+      "10",
+      "18A",
+      "1A",
+      "2",
+      "28B",
+      "29",
+      "30",
+      "34",
+      "6A",
+      "H2"
+    ],
+    "namePor": "TRAV. VENC. MORAIS",
+    "nameEn": "TRAV. VENC. MORAIS"
+  },
+  {
+    "id": "M38",
+    "name": "M38",
+    "nameCn": "望賢樓",
+    "coordinates": [
+      113.5495581,
+      22.2057603
+    ],
+    "routeIds": [
+      "12",
+      "19",
+      "22",
+      "7"
+    ],
+    "namePor": "EDF. MONG IN",
+    "nameEn": "EDF. MONG IN"
+  },
+  {
+    "id": "M39",
+    "name": "M39",
+    "nameCn": "澳廣視",
+    "coordinates": [
+      113.5495805,
+      22.2059075
+    ],
+    "routeIds": [
+      "12",
+      "18A",
+      "19",
+      "22",
+      "8"
+    ],
+    "namePor": "TDM",
+    "nameEn": "TDM"
+  },
+  {
+    "id": "M4/1",
+    "name": "M4/1",
+    "nameCn": "鄭觀應公立學校",
+    "coordinates": [
+      113.54491,
+      22.2136545
+    ],
+    "routeIds": [
+      "29",
+      "34",
+      "AP1"
+    ],
+    "namePor": "ESCOLA OFICIAL ZHENG GUANYING",
+    "nameEn": "ESCOLA OFICIAL ZHENG GUANYING"
+  },
+  {
+    "id": "M4/2",
+    "name": "M4/2",
+    "nameCn": "鄭觀應公立學校",
+    "coordinates": [
+      113.5452504,
+      22.2136372
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "18",
+      "25B",
+      "65",
+      "9A"
+    ],
+    "namePor": "ESCOLA OFICIAL ZHENG GUANYING",
+    "nameEn": "ESCOLA OFICIAL ZHENG GUANYING"
+  },
+  {
+    "id": "M40",
+    "name": "M40",
+    "nameCn": "福海花園",
+    "coordinates": [
+      113.5513474,
+      22.2056773
+    ],
+    "routeIds": [
+      "28C"
+    ],
+    "namePor": "RAMPA CAVALEIROS",
+    "nameEn": "EDF. FOK HOI"
+  },
+  {
+    "id": "M43",
+    "name": "M43",
+    "nameCn": "螺絲山公園",
+    "coordinates": [
+      113.5518609,
+      22.2031511
+    ],
+    "routeIds": [
+      "28C"
+    ],
+    "namePor": "JARDIM MONTANHA RUSSA",
+    "nameEn": "MONTANHA RUSSA PARK"
+  },
+  {
+    "id": "M45",
+    "name": "M45",
+    "nameCn": "荷蘭園／栢蕙",
+    "coordinates": [
+      113.550374,
+      22.202862
+    ],
+    "routeIds": [
+      "2",
+      "2A",
+      "6A"
+    ],
+    "nameEn": "CONS.F.ALMEIDA/ PAK WAI",
+    "namePor": "CONS.F.ALMEIDA/ PAK WAI"
+  },
+  {
+    "id": "M46/1",
+    "name": "M46/1",
+    "nameCn": "鮑思高球場",
+    "coordinates": [
+      113.5517403,
+      22.2025885
+    ],
+    "routeIds": [
+      "12",
+      "17",
+      "22",
+      "23"
+    ],
+    "namePor": "COR. MESQUITA / D. BOSCO",
+    "nameEn": "D. BOSCO COLLEGE SPORTS CENTRE"
+  },
+  {
+    "id": "M46/2",
+    "name": "M46/2",
+    "nameCn": "鮑思高球場",
+    "coordinates": [
+      113.5519574,
+      22.2024105
+    ],
+    "routeIds": [
+      "18",
+      "18B",
+      "2",
+      "2A",
+      "5X",
+      "6A"
+    ],
+    "namePor": "COR. MESQUITA / D. BOSCO",
+    "nameEn": "D. BOSCO COLLEGE SPORTS CENTRE"
+  },
+  {
+    "id": "M47",
+    "name": "M47",
+    "nameCn": "新雅馬路／母親會",
+    "coordinates": [
+      113.553047,
+      22.2032291
+    ],
+    "routeIds": [
+      "18",
+      "18A",
+      "18B",
+      "2",
+      "2A",
+      "6A",
+      "H2"
+    ],
+    "nameEn": "EST. BELA VISTA / OBRA DAS MÃES",
+    "namePor": "EST. BELA VISTA / OBRA DAS MÃES"
+  },
+  {
+    "id": "M48",
+    "name": "M48",
+    "nameCn": "慕拉士／飛通大廈",
+    "coordinates": [
+      113.5543913,
+      22.2051718
+    ],
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "1A",
+      "2",
+      "28B",
+      "29",
+      "3A",
+      "6A",
+      "H2"
+    ],
+    "nameEn": "VENCESLAU MORAIS / EDF. AIRWAY",
+    "namePor": "VENCESLAU MORAIS / EDF. AIRWAY"
+  },
+  {
+    "id": "M49",
+    "name": "M49",
+    "nameCn": "望信樓／慕拉士政府綜合服務中心-1",
+    "coordinates": [
+      113.5546588,
+      22.2048989
+    ],
+    "routeIds": [
+      "10",
+      "1A",
+      "2",
+      "28B",
+      "29"
+    ],
+    "nameEn": "EDF. MONG SON / MACAO GOVERNMENT SERVICES CENTRE - 1",
+    "namePor": "EDF. MONG SON / CENTR. SERV. RAEM NA AV. VENC. MORAIS - 1"
+  },
+  {
+    "id": "M5",
+    "name": "M5",
+    "nameCn": "街總社區服務大樓",
+    "coordinates": [
+      113.5440476,
+      22.2132548
+    ],
+    "routeIds": [
+      "25B",
+      "9"
+    ],
+    "namePor": "UNIÃO G. DAS ASSOCIAÇÕES DOS MORADORES",
+    "nameEn": "UNIÃO G. DAS ASSOCIAÇÕES DOS MORADORES"
+  },
+  {
+    "id": "M50",
+    "name": "M50",
+    "nameCn": "勞動節大馬路／廣華",
+    "coordinates": [
+      113.5575196,
+      22.2077981
+    ],
+    "routeIds": [
+      "103",
+      "17S",
+      "25AX",
+      "2AS",
+      "3AX",
+      "73",
+      "AP1",
+      "N1A"
+    ],
+    "nameEn": "AV. 1º DE MAIO / KWONG WA",
+    "namePor": "AV. 1º DE MAIO / KWONG WA"
+  },
+  {
+    "id": "M51",
+    "name": "M51",
+    "nameCn": "東北大馬路／廣華",
+    "coordinates": [
+      113.556188,
+      22.207695
+    ],
+    "routeIds": [
+      "102",
+      "10B",
+      "18",
+      "18A",
+      "18B",
+      "2A",
+      "34",
+      "3A"
+    ],
+    "nameEn": "AV. NORDESTE/ KWONG WA",
+    "namePor": "AV. NORDESTE/ KWONG WA"
+  },
+  {
+    "id": "M52",
+    "name": "M52",
+    "nameCn": "漁翁街／勞工事務局",
+    "coordinates": [
+      113.5599918,
+      22.2047543
+    ],
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "1A",
+      "28B",
+      "29",
+      "3A"
+    ],
+    "nameEn": "RUA DOS PESCADORES/DSAL",
+    "namePor": "RUA DOS PESCADORES/DSAL"
+  },
+  {
+    "id": "M53",
+    "name": "M53",
+    "nameCn": "水塘北角／勞工事務局",
+    "coordinates": [
+      113.5599122,
+      22.204693
+    ],
+    "routeIds": [
+      "10",
+      "102",
+      "10B",
+      "17",
+      "17S",
+      "17S1",
+      "1A",
+      "28B",
+      "29"
+    ],
+    "nameEn": "R BEND / LABOUR AFFAIRS BUREAU",
+    "namePor": "R BEND/DSAL"
+  },
+  {
+    "id": "M54",
+    "name": "M54",
+    "nameCn": "電力公司",
+    "coordinates": [
+      113.5543527,
+      22.2038795
+    ],
+    "routeIds": [
+      "18",
+      "18B",
+      "2",
+      "2A",
+      "6A",
+      "H2"
+    ],
+    "namePor": "CEM",
+    "nameEn": "CEM"
+  },
+  {
+    "id": "M55",
+    "name": "M55",
+    "nameCn": "東北大馬路／南澳",
+    "coordinates": [
+      113.5545054,
+      22.2061227
+    ],
+    "routeIds": [
+      "102",
+      "10B",
+      "17",
+      "17S",
+      "17S1",
+      "18",
+      "18B"
+    ],
+    "nameEn": "AV. NORDESTE  / NAM OU",
+    "namePor": "AV. NORDESTE  / NAM OU"
+  },
+  {
+    "id": "M56",
+    "name": "M56",
+    "nameCn": "望信樓／慕拉士政府綜合服務中心-2",
+    "coordinates": [
+      113.5543008,
+      22.2046083
+    ],
+    "routeIds": [
+      "6A",
+      "H2"
+    ],
+    "nameEn": "EDF. MONG SON / MACAO GOVERNMENT SERVICES CENTRE - 2",
+    "namePor": "EDF. MONG SON / CENTR. SERV. RAEM NA AV. VENC. MORAIS - 2"
+  },
+  {
+    "id": "M59",
+    "name": "M59",
+    "nameCn": "荷蘭花園",
+    "coordinates": [
+      113.5494113,
+      22.2016243
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "2",
+      "2A",
+      "6A"
+    ],
+    "namePor": "CONS.F.ALMEIDA / HOLLAND GARDEN",
+    "nameEn": "CONS.F.ALMEIDA/ HOLLAND GARDEN"
+  },
+  {
+    "id": "M6",
+    "name": "M6",
+    "nameCn": "青茂／鴨涌河變電站",
+    "coordinates": [
+      113.5404646,
+      22.212608
+    ],
+    "routeIds": [
+      "27",
+      "29",
+      "8A",
+      "H2"
+    ],
+    "nameEn": "QINGMAO / SUBESTAÇÃO CANAL DOS PATOS",
+    "namePor": "QINGMAO / SUBESTAÇÃO CANAL DOS PATOS"
+  },
+  {
+    "id": "M60",
+    "name": "M60",
+    "nameCn": "青茂／何賢紳士馬路",
+    "coordinates": [
+      113.5414998,
+      22.2114381
+    ],
+    "routeIds": [
+      "3X",
+      "51A",
+      "61",
+      "MT4",
+      "N1A",
+      "N1B",
+      "N2"
+    ],
+    "nameEn": "QINGMAO / AV. DO COMENDADOR HO YIN",
+    "namePor": "QINGMAO / AV. DO COMENDADOR HO YIN"
+  },
+  {
+    "id": "M61/1",
+    "name": "M61/1",
+    "nameCn": "二龍喉公園",
+    "coordinates": [
+      113.5507511,
+      22.2009509
+    ],
+    "routeIds": [
+      "12",
+      "17",
+      "18A",
+      "2",
+      "2A",
+      "6A"
+    ],
+    "namePor": "JARDIM FLORA",
+    "nameEn": "FLORA GARDEN"
+  },
+  {
+    "id": "M61/2",
+    "name": "M61/2",
+    "nameCn": "二龍喉公園",
+    "coordinates": [
+      113.5506939,
+      22.2009039
+    ],
+    "routeIds": [
+      "18",
+      "18B",
+      "19",
+      "22",
+      "23",
+      "25",
+      "25B",
+      "32",
+      "56",
+      "H2"
+    ],
+    "namePor": "JARDIM FLORA",
+    "nameEn": "FLORA GARDEN"
+  },
+  {
+    "id": "M62/1",
+    "name": "M62/1",
+    "nameCn": "回力",
+    "coordinates": [
+      113.5552043,
+      22.1959401
+    ],
+    "routeIds": [
+      "10B",
+      "29"
+    ],
+    "namePor": "JAI ALAI",
+    "nameEn": "JAI ALAI"
+  },
+  {
+    "id": "M62/2",
+    "name": "M62/2",
+    "nameCn": "回力",
+    "coordinates": [
+      113.5553373,
+      22.1961143
+    ],
+    "routeIds": [
+      "8"
+    ],
+    "namePor": "JAI ALAI",
+    "nameEn": "JAI ALAI"
+  },
+  {
+    "id": "M62/3",
+    "name": "M62/3",
+    "nameCn": "回力",
+    "coordinates": [
+      113.5551911,
+      22.1965605
+    ],
+    "routeIds": [
+      "28C"
+    ],
+    "namePor": "JAI ALAI",
+    "nameEn": "JAI ALAI"
+  },
+  {
+    "id": "M63",
+    "name": "M63",
+    "nameCn": "紀念孫中山公園",
+    "coordinates": [
+      113.5453066,
+      22.2153711
+    ],
+    "routeIds": [
+      "25B",
+      "30",
+      "51A",
+      "65",
+      "AP1",
+      "MT4"
+    ],
+    "namePor": "PARQUE M. DR. SUN YAT SEN",
+    "nameEn": "DR. SUN YAT SEN MUNICIPAL PARK"
+  },
+  {
+    "id": "M64",
+    "name": "M64",
+    "nameCn": "黑沙環新街／南華",
+    "coordinates": [
+      113.557092,
+      22.2063245
+    ],
+    "routeIds": [
+      "103",
+      "25AX",
+      "30",
+      "30X",
+      "3A",
+      "3AS",
+      "3AX",
+      "AP1",
+      "N1B"
+    ],
+    "nameEn": "R. NOVA AREIA PRETA/ NAM WA",
+    "namePor": "R. NOVA AREIA PRETA/ NAM WA"
+  },
+  {
+    "id": "M65",
+    "name": "M65",
+    "nameCn": "青茂／青洲坊",
+    "coordinates": [
+      113.5419044,
+      22.2117332
+    ],
+    "routeIds": [
+      "51A",
+      "61",
+      "H2",
+      "MT4",
+      "N1A"
+    ],
+    "nameEn": "QINGMAO / BAIRRO DA ILHA VERDE",
+    "namePor": "QINGMAO / BAIRRO DA ILHA VERDE"
+  },
+  {
+    "id": "M66",
+    "name": "M66",
+    "nameCn": "水塘馬路",
+    "coordinates": [
+      113.5546548,
+      22.1997324
+    ],
+    "routeIds": [
+      "32",
+      "65"
+    ],
+    "namePor": "EST. DO RESERVATÓRIO",
+    "nameEn": "EST. DO RESERVATÓRIO"
+  },
+  {
+    "id": "M67",
+    "name": "M67",
+    "nameCn": "青茂口岸",
+    "coordinates": [
+      113.542945,
+      22.213538
+    ],
+    "routeIds": [
+      "29",
+      "51A",
+      "61",
+      "9A",
+      "AP1",
+      "MT4"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO QINGMAO",
+    "nameEn": "QINGMAO FRONTIER POST"
+  },
+  {
+    "id": "M68",
+    "name": "M68",
+    "nameCn": "葡京路",
+    "coordinates": [
+      113.5439009,
+      22.1904115
+    ],
+    "routeIds": [
+      "9",
+      "9A"
+    ],
+    "namePor": "AV. LISBOA",
+    "nameEn": "AV. LISBOA"
+  },
+  {
+    "id": "M69/1",
+    "name": "M69/1",
+    "nameCn": "葡京酒店",
+    "coordinates": [
+      113.5447798,
+      22.1892001
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "12",
+      "23",
+      "32",
+      "5X",
+      "6B",
+      "H1",
+      "N1B",
+      "N2"
+    ],
+    "namePor": "HOTEL LISBOA",
+    "nameEn": "HOTEL LISBOA"
+  },
+  {
+    "id": "M69/2",
+    "name": "M69/2",
+    "nameCn": "葡京酒店",
+    "coordinates": [
+      113.5448409,
+      22.1892244
+    ],
+    "routeIds": [
+      "102",
+      "3",
+      "39",
+      "3A",
+      "50",
+      "50B",
+      "7",
+      "8",
+      "MT1",
+      "MT2",
+      "MT5"
+    ],
+    "namePor": "HOTEL LISBOA",
+    "nameEn": "HOTEL LISBOA"
+  },
+  {
+    "id": "M7/1",
+    "name": "M7/1",
+    "nameCn": "關閘馬路",
+    "coordinates": [
+      113.5486406,
+      22.2127867
+    ],
+    "routeIds": [
+      "3",
+      "3X"
+    ],
+    "namePor": "ISTMO F.AMARAL",
+    "nameEn": "ISTMO F. AMARAL"
+  },
+  {
+    "id": "M7/2",
+    "name": "M7/2",
+    "nameCn": "關閘馬路",
+    "coordinates": [
+      113.5486085,
+      22.2125655
+    ],
+    "routeIds": [
+      "16",
+      "16S"
+    ],
+    "namePor": "ISTMO F.AMARAL",
+    "nameEn": "ISTMO F. AMARAL"
+  },
+  {
+    "id": "M7/3",
+    "name": "M7/3",
+    "nameCn": "關閘馬路",
+    "coordinates": [
+      113.5485705,
+      22.2123099
+    ],
+    "routeIds": [
+      "17",
+      "25"
+    ],
+    "namePor": "ISTMO F.AMARAL",
+    "nameEn": "ISTMO F. AMARAL"
+  },
+  {
+    "id": "M70",
+    "name": "M70",
+    "nameCn": "澳門理工大學",
+    "coordinates": [
+      113.5519658,
+      22.1934059
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ],
+    "namePor": "UNIVERSIDADE POLITÉCNICA DE MACAU",
+    "nameEn": "Macao Polytechnic University"
+  },
+  {
+    "id": "M71",
+    "name": "M71",
+    "nameCn": "廈門街／澳門理工大學",
+    "coordinates": [
+      113.5515196,
+      22.1931163
+    ],
+    "routeIds": [
+      "10",
+      "10B",
+      "1A",
+      "23",
+      "28A",
+      "28B",
+      "28C",
+      "29",
+      "3",
+      "32"
+    ],
+    "nameEn": "Rua de Xiamen / M.P.U.",
+    "namePor": "Rua de Xiamen / U.P.M."
+  },
+  {
+    "id": "M72",
+    "name": "M72",
+    "nameCn": "陳瑞祺中學",
+    "coordinates": [
+      113.549041,
+      22.1985043
+    ],
+    "routeIds": [
+      "17",
+      "28C"
+    ],
+    "namePor": "EST. VITÓRIA / ESC. CHAN SUI KI",
+    "nameEn": "ESC. CHAN SUI KI"
+  },
+  {
+    "id": "M73/1",
+    "name": "M73/1",
+    "nameCn": "得勝花園",
+    "coordinates": [
+      113.5489562,
+      22.1994409
+    ],
+    "routeIds": [
+      "12",
+      "22",
+      "25",
+      "25B",
+      "2A",
+      "9A",
+      "H2"
+    ],
+    "namePor": "JARDIM DA VITÓRIA",
+    "nameEn": "VITORY GARDEN"
+  },
+  {
+    "id": "M73/2",
+    "name": "M73/2",
+    "nameCn": "得勝花園",
+    "coordinates": [
+      113.5487001,
+      22.1992107
+    ],
+    "routeIds": [
+      "18",
+      "18A",
+      "18B",
+      "19",
+      "2",
+      "4",
+      "9"
+    ],
+    "namePor": "JARDIM DA VITÓRIA",
+    "nameEn": "VITORY GARDEN"
+  },
+  {
+    "id": "M75",
+    "name": "M75",
+    "nameCn": "高美士中葡中學",
+    "coordinates": [
+      113.5477135,
+      22.1987082
+    ],
+    "routeIds": [
+      "7",
+      "8"
+    ],
+    "namePor": "ESCOLA S. LUSO-CHINESA DE L.G. GOMES",
+    "nameEn": "ESCOLA S. LUSO-CHINESA DE L.G. GOMES"
+  },
+  {
+    "id": "M76/1",
+    "name": "M76/1",
+    "nameCn": "盧廉若公園",
+    "coordinates": [
+      113.5481691,
+      22.2000228
+    ],
+    "routeIds": [
+      "12",
+      "2",
+      "22",
+      "28C",
+      "2A"
+    ],
+    "namePor": "JARDIM LOU LIM IOC",
+    "nameEn": "LOU LIM IOC GARDEN"
+  },
+  {
+    "id": "M76/2",
+    "name": "M76/2",
+    "nameCn": "盧廉若公園",
+    "coordinates": [
+      113.5482845,
+      22.2001736
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "25",
+      "25B",
+      "5",
+      "9",
+      "9A",
+      "N2"
+    ],
+    "namePor": "JARDIM LOU LIM IOC",
+    "nameEn": "LOU LIM IOC GARDEN"
+  },
+  {
+    "id": "M77",
+    "name": "M77",
+    "nameCn": "羅利老馬路",
+    "coordinates": [
+      113.5471257,
+      22.2003051
+    ],
+    "routeIds": [
+      "8A"
+    ],
+    "namePor": "ADOLFO LOUREIRO",
+    "nameEn": "ADOLFO LOUREIRO"
+  },
+  {
+    "id": "M78",
+    "name": "M78",
+    "nameCn": "沙嘉都喇街",
+    "coordinates": [
+      113.5465589,
+      22.19947
+    ],
+    "routeIds": [
+      "7",
+      "8"
+    ],
+    "namePor": "SACADURA CABRAL",
+    "nameEn": "SACADURA CABRAL"
+  },
+  {
+    "id": "M8/1",
+    "name": "M8/1",
+    "nameCn": "巴波沙／新城市",
+    "coordinates": [
+      113.5475883,
+      22.2127529
+    ],
+    "routeIds": [
+      "101",
+      "25",
+      "3"
+    ],
+    "nameEn": "AV. ARTUR DE TAMAGNINI BARBOSA / EDF. JARDIM CIDADE",
+    "namePor": "AV. ARTUR DE TAMAGNINI BARBOSA / EDF. JARDIM CIDADE"
+  },
+  {
+    "id": "M8/2",
+    "name": "M8/2",
+    "nameCn": "巴波沙／新城市",
+    "coordinates": [
+      113.54758783063293,
+      22.212753100433904
+    ],
+    "routeIds": [
+      "101",
+      "25",
+      "3"
+    ],
+    "nameEn": "AV. ARTUR DE TAMAGNINI BARBOSA / EDF. JARDIM CIDADE",
+    "namePor": "AV. ARTUR DE TAMAGNINI BARBOSA / EDF. JARDIM CIDADE"
+  },
+  {
+    "id": "M800/4",
+    "name": "M800/4",
+    "nameCn": "港珠澳大橋邊檢大樓",
+    "coordinates": [
+      113.5748171,
+      22.2018719
+    ],
+    "routeIds": [
+      "103"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO DA PONTE HONG KONG-ZHUHAI-MACAU",
+    "nameEn": "POSTO FRONTEIRIÇO DA PONTE HONG KONG-ZHUHAI-MACAU"
+  },
+  {
+    "id": "M800/6",
+    "name": "M800/6",
+    "nameCn": "港珠澳大橋邊檢大樓",
+    "coordinates": [
+      113.5745705,
+      22.2014693
+    ],
+    "routeIds": [
+      "103"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO DA PONTE HONG KONG-ZHUHAI-MACAU",
+    "nameEn": "POSTO FRONTEIRIÇO DA PONTE HONG KONG-ZHUHAI-MACAU"
+  },
+  {
+    "id": "M800/7",
+    "name": "M800/7",
+    "nameCn": "港珠澳大橋邊檢大樓",
+    "coordinates": [
+      113.5743882,
+      22.201473
+    ],
+    "routeIds": [
+      "102"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO DA PONTE HONG KONG-ZHUHAI-MACAU",
+    "nameEn": "POSTO FRONTEIRIÇO DA PONTE HONG KONG-ZHUHAI-MACAU"
+  },
+  {
+    "id": "M800/8",
+    "name": "M800/8",
+    "nameCn": "港珠澳大橋邊檢大樓",
+    "coordinates": [
+      113.5742408,
+      22.2014758
+    ],
+    "routeIds": [
+      "101"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO DA PONTE HONG KONG-ZHUHAI-MACAU",
+    "nameEn": "POSTO FRONTEIRIÇO DA PONTE HONG KONG-ZHUHAI-MACAU"
+  },
+  {
+    "id": "M801",
+    "name": "M801",
+    "nameCn": "泰安大馬路",
+    "coordinates": [
+      113.5671628,
+      22.2065437
+    ],
+    "routeIds": [
+      "101",
+      "102",
+      "103",
+      "2A",
+      "51B",
+      "60",
+      "61"
+    ],
+    "nameEn": "AV TAI ON",
+    "namePor": "AV TAI ON"
+  },
+  {
+    "id": "M802",
+    "name": "M802",
+    "nameCn": "東啟大廈",
+    "coordinates": [
+      113.5672664,
+      22.2048044
+    ],
+    "routeIds": [
+      "101",
+      "102",
+      "103",
+      "51B"
+    ],
+    "nameEn": "EDF TONG KAI",
+    "namePor": "EDF TONG KAI"
+  },
+  {
+    "id": "M803",
+    "name": "M803",
+    "nameCn": "東城第三街",
+    "coordinates": [
+      113.5676487,
+      22.2051608
+    ],
+    "routeIds": [
+      "2A",
+      "60",
+      "61"
+    ],
+    "nameEn": "R. TRÊS ZONA ESTE",
+    "namePor": "R. TRÊS ZONA ESTE"
+  },
+  {
+    "id": "M804",
+    "name": "M804",
+    "nameCn": "東城大廈",
+    "coordinates": [
+      113.5650909,
+      22.2060167
+    ],
+    "routeIds": [
+      "103",
+      "60"
+    ],
+    "nameEn": "EDF. TONG SENG",
+    "namePor": "EDF. TONG SENG"
+  },
+  {
+    "id": "M805/1",
+    "name": "M805/1",
+    "nameCn": "東強大廈",
+    "coordinates": [
+      113.5641974,
+      22.2070349
+    ],
+    "routeIds": [
+      "101",
+      "102",
+      "2A",
+      "51B",
+      "61"
+    ],
+    "nameEn": "EDF. TONG KEONG",
+    "namePor": "EDF. TONG KEONG"
+  },
+  {
+    "id": "M806/1",
+    "name": "M806/1",
+    "nameCn": "東富樓",
+    "coordinates": [
+      113.5642556,
+      22.2070015
+    ],
+    "routeIds": [
+      "101",
+      "102",
+      "2A",
+      "51B",
+      "61"
+    ],
+    "nameEn": "EDF. TONG FU",
+    "namePor": "EDF. TONG FU"
+  },
+  {
+    "id": "M807/1",
+    "name": "M807/1",
+    "nameCn": "東安樓",
+    "coordinates": [
+      113.5663536,
+      22.2073534
+    ],
+    "routeIds": [
+      "101",
+      "102",
+      "2A",
+      "51B",
+      "61"
+    ],
+    "nameEn": "EDF. TONG ON",
+    "namePor": "EDF. TONG ON"
+  },
+  {
+    "id": "M81",
+    "name": "M81",
+    "nameCn": "歸僑總會",
+    "coordinates": [
+      113.545255,
+      22.200343
+    ],
+    "routeIds": [
+      "7",
+      "8"
+    ],
+    "namePor": "ASSOC GERAL DOS CHINESES ULTRAMARINOS",
+    "nameEn": "ASSOC GERAL DOS CHINESES ULTRAMARINOS"
+  },
+  {
+    "id": "M82",
+    "name": "M82",
+    "nameCn": "賈伯樂／沙嘉都喇",
+    "coordinates": [
+      113.5460386,
+      22.2002099
+    ],
+    "routeIds": [
+      "17"
+    ],
+    "nameEn": "AL. COSTA CABRAL/ SACADURA CABRAL",
+    "namePor": "AL. COSTA CABRAL/ SACADURA CABRAL"
+  },
+  {
+    "id": "M83",
+    "name": "M83",
+    "nameCn": "賈伯樂／培正",
+    "coordinates": [
+      113.5470398,
+      22.2010204
+    ],
+    "routeIds": [
+      "17",
+      "8A"
+    ],
+    "nameEn": "AL. COSTA CABRAL/ ESC. PUI CHING",
+    "namePor": "AL. COSTA CABRAL/ ESC. PUI CHING"
+  },
+  {
+    "id": "M84/1",
+    "name": "M84/1",
+    "nameCn": "高士德／培正",
+    "coordinates": [
+      113.5483959,
+      22.2016103
+    ],
+    "routeIds": [
+      "25",
+      "25B",
+      "28C",
+      "5",
+      "9",
+      "9A"
+    ],
+    "nameEn": "HORTA E COSTA/ ESC. PUI CHING",
+    "namePor": "HORTA E COSTA/ ESC. PUI CHING"
+  },
+  {
+    "id": "M84/2",
+    "name": "M84/2",
+    "nameCn": "高士德／培正",
+    "coordinates": [
+      113.5483784,
+      22.2016266
+    ],
+    "routeIds": [
+      "12",
+      "22",
+      "23",
+      "32",
+      "6A",
+      "N2"
+    ],
+    "nameEn": "HORTA E COSTA/ ESC. PUI CHING",
+    "namePor": "HORTA E COSTA/ ESC. PUI CHING"
+  },
+  {
+    "id": "M85",
+    "name": "M85",
+    "nameCn": "羅利老／得勝花園",
+    "coordinates": [
+      113.5481017,
+      22.1992823
+    ],
+    "routeIds": [
+      "8A"
+    ],
+    "nameEn": "ADOLFO LOUREIRO / JARDIM VITÓRIA",
+    "namePor": "ADOLFO LOUREIRO / JARDIM VITÓRIA"
+  },
+  {
+    "id": "M86",
+    "name": "M86",
+    "nameCn": "渡船街／俾利喇街",
+    "coordinates": [
+      113.5455971,
+      22.2017173
+    ],
+    "routeIds": [
+      "18",
+      "18A",
+      "8"
+    ],
+    "nameEn": "R. BARCA/ R. XAVIER PEREIRA",
+    "namePor": "R. BARCA/ R. XAVIER PEREIRA"
+  },
+  {
+    "id": "M87",
+    "name": "M87",
+    "nameCn": "連勝馬路",
+    "coordinates": [
+      113.5446097,
+      22.2013051
+    ],
+    "routeIds": [
+      "17",
+      "18",
+      "18B",
+      "19",
+      "7"
+    ],
+    "namePor": "EST. COELHO AMARAL",
+    "nameEn": "EST. COELHO AMARAL"
+  },
+  {
+    "id": "M88",
+    "name": "M88",
+    "nameCn": "高士德／賈伯樂",
+    "coordinates": [
+      113.5479482,
+      22.2021723
+    ],
+    "routeIds": [
+      "28C",
+      "32",
+      "5",
+      "65",
+      "6A",
+      "9",
+      "9A",
+      "N2"
+    ],
+    "nameEn": "HORTA COSTA/ COSTA CABRAL",
+    "namePor": "HORTA COSTA/ COSTA CABRAL"
+  },
+  {
+    "id": "M9/1",
+    "name": "M9/1",
+    "nameCn": "關閘廣場",
+    "coordinates": [
+      113.5496693,
+      22.2155018
+    ],
+    "routeIds": [
+      "17S1",
+      "27",
+      "3AS",
+      "61",
+      "AP1"
+    ],
+    "namePor": "PRAÇA DAS PORTAS DO CERCO",
+    "nameEn": "Border Gate Plaza"
+  },
+  {
+    "id": "M9/2",
+    "name": "M9/2",
+    "nameCn": "關閘廣場",
+    "coordinates": [
+      113.5497982,
+      22.2154638
+    ],
+    "routeIds": [
+      "30X",
+      "3AX",
+      "59"
+    ],
+    "namePor": "PRAÇA DAS PORTAS DO CERCO",
+    "nameEn": "Border Gate Plaza"
+  },
+  {
+    "id": "M9/3",
+    "name": "M9/3",
+    "nameCn": "關閘廣場",
+    "coordinates": [
+      113.5499921,
+      22.2153391
+    ],
+    "routeIds": [
+      "25AX",
+      "51B"
+    ],
+    "namePor": "PRAÇA DAS PORTAS DO CERCO",
+    "nameEn": "PORTAS DO CERCO SQUARE"
+  },
+  {
+    "id": "M9/4",
+    "name": "M9/4",
+    "nameCn": "關閘廣場",
+    "coordinates": [
+      113.5499736,
+      22.2152054
+    ],
+    "routeIds": [
+      "51"
+    ],
+    "namePor": "PRAÇA DAS PORTAS DO CERCO",
+    "nameEn": "Border Gate Plaza"
+  },
+  {
+    "id": "M9/5",
+    "name": "M9/5",
+    "nameCn": "關閘廣場",
+    "coordinates": [
+      113.54979784062124,
+      22.215463909258343
+    ],
+    "routeIds": [
+      "30X",
+      "3AX",
+      "59"
+    ],
+    "namePor": "PRAÇA DAS PORTAS DO CERCO",
+    "nameEn": "Border Gate Plaza"
+  },
+  {
+    "id": "M90",
+    "name": "M90",
+    "nameCn": "雅廉花園",
+    "coordinates": [
+      113.548807,
+      22.2031625
+    ],
+    "routeIds": [
+      "19",
+      "4",
+      "8A"
+    ],
+    "namePor": "EDF. NGA LIM",
+    "nameEn": "EDF. NGA LIM"
+  },
+  {
+    "id": "M91",
+    "name": "M91",
+    "nameCn": "高士德／亞利鴉架街",
+    "coordinates": [
+      113.5461441,
+      22.2036307
+    ],
+    "routeIds": [
+      "25",
+      "25B",
+      "5",
+      "5X",
+      "9",
+      "9A",
+      "N2"
+    ],
+    "nameEn": "HORTA E COSTA/ RUA MANUEL ARRIAGA",
+    "namePor": "HORTA E COSTA/ RUA MANUEL ARRIAGA"
+  },
+  {
+    "id": "M92",
+    "name": "M92",
+    "nameCn": "俾利喇／高士德",
+    "coordinates": [
+      113.5473038,
+      22.2032057
+    ],
+    "routeIds": [
+      "12",
+      "18",
+      "18A",
+      "22",
+      "28C",
+      "56",
+      "8"
+    ],
+    "nameEn": "XAVIER PEREIRA/ HORTA E COSTA",
+    "namePor": "XAVIER PEREIRA/ HORTA E COSTA"
+  },
+  {
+    "id": "M93",
+    "name": "M93",
+    "nameCn": "海擎天總站",
+    "coordinates": [
+      113.5416249,
+      22.2056926
+    ],
+    "routeIds": [
+      "51A"
+    ],
+    "namePor": "THE PRAIA / TERMINAL",
+    "nameEn": "THE PRAIA / TERMINAL"
+  },
+  {
+    "id": "M94",
+    "name": "M94",
+    "nameCn": "沙梨頭南街／蘭花前地",
+    "coordinates": [
+      113.5431507,
+      22.2062004
+    ],
+    "routeIds": [
+      "23",
+      "26",
+      "32",
+      "5X",
+      "8A",
+      "N2"
+    ],
+    "nameEn": "RUA SUL DO PATANE / PRAÇA DAS ORQUIDEAS",
+    "namePor": "RUA SUL DO PATANE / PRAÇA DAS ORQUIDEAS"
+  },
+  {
+    "id": "M95/2",
+    "name": "M95/2",
+    "nameCn": "沙梨頭北街／筷子基北灣",
+    "coordinates": [
+      113.5417555,
+      22.2088407
+    ],
+    "routeIds": [
+      "5X",
+      "8A",
+      "N1A"
+    ],
+    "nameEn": "RUA NORTE DO PATANE/BACIA NORTE DO PATANE",
+    "namePor": "RUA NORTE DO PATANE/BACIA NORTE DO PATANE"
+  },
+  {
+    "id": "M95/3",
+    "name": "M95/3",
+    "nameCn": "沙梨頭北街／筷子基北灣",
+    "coordinates": [
+      113.541739,
+      22.2088922
+    ],
+    "routeIds": [
+      "26",
+      "26A",
+      "N1B",
+      "N2"
+    ],
+    "nameEn": "RUA NORTE DO PATANE/BACIA NORTE DO PATANE",
+    "namePor": "RUA NORTE DO PATANE/BACIA NORTE DO PATANE"
+  },
+  {
+    "id": "M96",
+    "name": "M96",
+    "nameCn": "連勝馬路／高士德",
+    "coordinates": [
+      113.5451055,
+      22.2036059
+    ],
+    "routeIds": [
+      "17",
+      "18B",
+      "19",
+      "7"
+    ],
+    "nameEn": "EST. C. AMARAL/ HORTA E COSTA",
+    "namePor": "EST. C. AMARAL/ HORTA E COSTA"
+  },
+  {
+    "id": "M97",
+    "name": "M97",
+    "nameCn": "雅廉訪／俾利喇",
+    "coordinates": [
+      113.5482234,
+      22.2035367
+    ],
+    "routeIds": [
+      "16",
+      "16S",
+      "65"
+    ],
+    "nameEn": "OUVIDOR ARRIAGA / XAVIER PEREIRA",
+    "namePor": "OUVIDOR ARRIAGA / XAVIER PEREIRA"
+  },
+  {
+    "id": "M98",
+    "name": "M98",
+    "nameCn": "高士德／連勝",
+    "coordinates": [
+      113.5459281,
+      22.2039577
+    ],
+    "routeIds": [
+      "28C",
+      "32",
+      "5",
+      "65",
+      "6A",
+      "9",
+      "9A",
+      "N2"
+    ],
+    "nameEn": "HORTA COSTA/ COELHO DO AMARAL",
+    "namePor": "HORTA COSTA/ COELHO DO AMARAL"
+  },
+  {
+    "id": "M99",
+    "name": "M99",
+    "nameCn": "高士德／紅街市",
+    "coordinates": [
+      113.5446814,
+      22.2049191
+    ],
+    "routeIds": [
+      "23",
+      "32",
+      "6A",
+      "N2"
+    ],
+    "nameEn": "HORTA COSTA/ MERCADO VERMELHO",
+    "namePor": "HORTA COSTA/ MERCADO VERMELHO"
+  },
+  {
+    "id": "T300",
+    "name": "T300",
+    "nameCn": "史伯泰／盧廉若",
+    "coordinates": [
+      113.5526859,
+      22.1626601
+    ],
+    "routeIds": [
+      "102",
+      "11",
+      "21A",
+      "22",
+      "25",
+      "25B",
+      "26A",
+      "28A",
+      "33",
+      "39",
+      "50",
+      "50B",
+      "H3",
+      "MT1",
+      "MT5",
+      "N2",
+      "N3"
+    ],
+    "nameEn": "ESPARTEIRO/LOU LIM IEOK",
+    "namePor": "ESPARTEIRO/LOU LIM IEOK"
+  },
+  {
+    "id": "T301",
+    "name": "T301",
+    "nameCn": "盧廉若／菩提園",
+    "coordinates": [
+      113.5513222,
+      22.1616503
+    ],
+    "routeIds": [
+      "35"
+    ],
+    "nameEn": "LOU LIM IEOK/ TEMPLO DE POU TAI UN",
+    "namePor": "LOU LIM IEOK/ TEMPLO DE POU TAI UN"
+  },
+  {
+    "id": "T302",
+    "name": "T302",
+    "nameCn": "盧廉若／葡京花園",
+    "coordinates": [
+      113.5484125,
+      22.1594798
+    ],
+    "routeIds": [
+      "35"
+    ],
+    "nameEn": "LOU LIM IEOK/ JARDINS DE LISBOA",
+    "namePor": "LOU LIM IEOK/ JARDINS DE LISBOA"
+  },
+  {
+    "id": "T303",
+    "name": "T303",
+    "nameCn": "澳門旅遊大學",
+    "coordinates": [
+      113.5593432,
+      22.163501
+    ],
+    "routeIds": [
+      "11",
+      "37"
+    ],
+    "nameEn": "MACAO UNIVERSITY OF TOURISM",
+    "namePor": "UNIVERSIDADE DE TURISMO DE MACAU"
+  },
+  {
+    "id": "T304",
+    "name": "T304",
+    "nameCn": "氹仔大中華廣場",
+    "coordinates": [
+      113.5567024,
+      22.1606848
+    ],
+    "routeIds": [
+      "22",
+      "28A",
+      "33",
+      "35",
+      "50B",
+      "MT1"
+    ],
+    "namePor": "AV. DR. SUN YAT SEN / R. LAGOS",
+    "nameEn": "GREAT CHINA PLAZA / TAIPA"
+  },
+  {
+    "id": "T305",
+    "name": "T305",
+    "nameCn": "城市大學",
+    "coordinates": [
+      113.5568171,
+      22.1642709
+    ],
+    "routeIds": [
+      "11",
+      "37"
+    ],
+    "namePor": "UNIVERSIDADE DA CIDADE",
+    "nameEn": "CITY UNIVERSITY OF MACAO"
+  },
+  {
+    "id": "T306",
+    "name": "T306",
+    "nameCn": "氹仔嘉樂庇馬路",
+    "coordinates": [
+      113.5630672,
+      22.1531008
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "50",
+      "50B",
+      "51B",
+      "56",
+      "AP1",
+      "MT2",
+      "MT4",
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ],
+    "namePor": "EST. GOV. NOBRE CARVALHO",
+    "nameEn": "EST. GOV. NOBRE CARVALHO"
+  },
+  {
+    "id": "T307",
+    "name": "T307",
+    "nameCn": "宋玉生博士圓形地",
+    "coordinates": [
+      113.5550127,
+      22.1625795
+    ],
+    "routeIds": [
+      "11",
+      "35",
+      "37",
+      "39",
+      "72",
+      "N2"
+    ],
+    "namePor": "ROTUNDA DR.CARLOS A. C. P. D'ASSUMPÇÃO",
+    "nameEn": "ROTUNDA DR.CARLOS A. C. P. D'ASSUMPÇÃO"
+  },
+  {
+    "id": "T308/1",
+    "name": "T308/1",
+    "nameCn": "氹仔電訊",
+    "coordinates": [
+      113.5566404,
+      22.1606189
+    ],
+    "routeIds": [
+      "22",
+      "25",
+      "25AX",
+      "25B",
+      "28A",
+      "50",
+      "50B",
+      "MT1"
+    ],
+    "namePor": "AV. SUN YAT SEN / CTM",
+    "nameEn": "AV. SUN YAT SEN/ CTM"
+  },
+  {
+    "id": "T308/3",
+    "name": "T308/3",
+    "nameCn": "氹仔電訊",
+    "coordinates": [
+      113.5563865,
+      22.1608828
+    ],
+    "routeIds": [
+      "102",
+      "21A",
+      "26A",
+      "30",
+      "33",
+      "H3",
+      "N2",
+      "N3"
+    ],
+    "namePor": "AV. SUN YAT SEN / CTM",
+    "nameEn": "AV. SUN YAT SEN/ CTM"
+  },
+  {
+    "id": "T309",
+    "name": "T309",
+    "nameCn": "泉亮花園",
+    "coordinates": [
+      113.5582197,
+      22.1590955
+    ],
+    "routeIds": [
+      "21A",
+      "25",
+      "25AX",
+      "26A",
+      "50",
+      "72",
+      "MT4",
+      "N3",
+      "N5",
+      "N6"
+    ],
+    "namePor": "EDF. CHUN LEONG",
+    "nameEn": "EDF. CHUN LEONG"
+  },
+  {
+    "id": "T310/1",
+    "name": "T310/1",
+    "nameCn": "泉裕豪庭",
+    "coordinates": [
+      113.558523,
+      22.158772
+    ],
+    "routeIds": [
+      "11",
+      "22",
+      "25B",
+      "28A",
+      "33",
+      "MT1"
+    ],
+    "namePor": "CHUN U VILLA",
+    "nameEn": "CHUN U VILLA"
+  },
+  {
+    "id": "T310/2",
+    "name": "T310/2",
+    "nameCn": "泉裕豪庭",
+    "coordinates": [
+      113.5585414,
+      22.1587521
+    ],
+    "routeIds": [
+      "102",
+      "35",
+      "37",
+      "39",
+      "50B",
+      "MT2",
+      "MT5"
+    ],
+    "namePor": "CHUN U VILLA",
+    "nameEn": "CHUN U VILLA"
+  },
+  {
+    "id": "T311/1",
+    "name": "T311/1",
+    "nameCn": "百利寶花園",
+    "coordinates": [
+      113.5592379,
+      22.1578758
+    ],
+    "routeIds": [
+      "22",
+      "25",
+      "25AX",
+      "25B",
+      "28A",
+      "50",
+      "50B",
+      "MT1",
+      "MT4",
+      "MT5"
+    ],
+    "namePor": "TREASURE GARDEN",
+    "nameEn": "TREASURE GARDEN"
+  },
+  {
+    "id": "T311/2",
+    "name": "T311/2",
+    "nameCn": "百利寶花園",
+    "coordinates": [
+      113.5590674,
+      22.1580565
+    ],
+    "routeIds": [
+      "102",
+      "21A",
+      "26A",
+      "33",
+      "MT2",
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ],
+    "namePor": "TREASURE GARDEN",
+    "nameEn": "TREASURE GARDEN"
+  },
+  {
+    "id": "T313",
+    "name": "T313",
+    "nameCn": "氹仔茵景園",
+    "coordinates": [
+      113.5599203,
+      22.1561252
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "26S",
+      "30X",
+      "50",
+      "50B",
+      "56",
+      "MT4",
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ],
+    "namePor": "EDF. GREENVILLE",
+    "nameEn": "EDF. GREENVILLE"
+  },
+  {
+    "id": "T314/1",
+    "name": "T314/1",
+    "nameCn": "信虹花園",
+    "coordinates": [
+      113.5598593,
+      22.1563321
+    ],
+    "routeIds": [
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ],
+    "namePor": "JARDIM LAMEIRAS",
+    "nameEn": "JARDIM LAMEIRAS"
+  },
+  {
+    "id": "T314/2",
+    "name": "T314/2",
+    "nameCn": "信虹花園",
+    "coordinates": [
+      113.55987,
+      22.1563899
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "50",
+      "50B",
+      "51B",
+      "56",
+      "AP1",
+      "MT2",
+      "MT4"
+    ],
+    "namePor": "JARDIM LAMEIRAS",
+    "nameEn": "JARDIM LAMEIRAS"
+  },
+  {
+    "id": "T315",
+    "name": "T315",
+    "nameCn": "氹仔CEM貨倉",
+    "coordinates": [
+      113.5613813,
+      22.1546605
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "26S",
+      "50",
+      "50B",
+      "56",
+      "MT4",
+      "N2",
+      "N3",
+      "N5",
+      "N6"
+    ],
+    "namePor": "NOBRE CARVALHO / ARMAZEM CEM",
+    "nameEn": "NOBRE CARVALHO/ ARMAZEM CEM"
+  },
+  {
+    "id": "T316",
+    "name": "T316",
+    "nameCn": "北安大馬路／新城區",
+    "coordinates": [
+      113.5666844,
+      22.1647585
+    ],
+    "routeIds": [
+      "26",
+      "51",
+      "51A",
+      "51B",
+      "59",
+      "AP1",
+      "MT2"
+    ],
+    "nameEn": "EST PAC ON.NOVOS ATERROS",
+    "namePor": "EST PAC ON.NOVOS ATERROS"
+  },
+  {
+    "id": "T317",
+    "name": "T317",
+    "nameCn": "北安大馬路／和睦街",
+    "coordinates": [
+      113.5710599,
+      22.1633786
+    ],
+    "routeIds": [
+      "51",
+      "51A",
+      "59"
+    ],
+    "nameEn": "EST PAC ON.RUA WO MOK",
+    "namePor": "EST PAC ON.RUA WO MOK"
+  },
+  {
+    "id": "T318",
+    "name": "T318",
+    "nameCn": "泉悅花園",
+    "coordinates": [
+      113.5594842,
+      22.1563846
+    ],
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ],
+    "namePor": "FERNÃO M. PINTO / CHUN IUT GARDEN",
+    "nameEn": "CHUEN YUET GARDEN"
+  },
+  {
+    "id": "T319",
+    "name": "T319",
+    "nameCn": "嘉模泳池",
+    "coordinates": [
+      113.5592147,
+      22.154966
+    ],
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ],
+    "namePor": "PISCINAS DO CARMO",
+    "nameEn": "CARMO SWIMMING POOLS"
+  },
+  {
+    "id": "T320",
+    "name": "T320",
+    "nameCn": "氹仔官也街",
+    "coordinates": [
+      113.5571399,
+      22.1530472
+    ],
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ],
+    "namePor": "RUA DO CUNHA",
+    "nameEn": "RUA DO CUNHA"
+  },
+  {
+    "id": "T321/2",
+    "name": "T321/2",
+    "nameCn": "氹仔中葡小學",
+    "coordinates": [
+      113.5552925,
+      22.1521487
+    ],
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ],
+    "namePor": "LARGO TAMAG. BARBOSA",
+    "nameEn": "ESCOLA LUSO CHINESA DA TAIPA"
+  },
+  {
+    "id": "T322",
+    "name": "T322",
+    "nameCn": "信安馬路",
+    "coordinates": [
+      113.5695098,
+      22.1622507
+    ],
+    "routeIds": [
+      "26",
+      "37"
+    ],
+    "namePor": "AV. SON ON",
+    "nameEn": "AV. SON ON"
+  },
+  {
+    "id": "T323",
+    "name": "T323",
+    "nameCn": "黑橋／地堡街",
+    "coordinates": [
+      113.5562178,
+      22.1544935
+    ],
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "28A",
+      "30",
+      "33",
+      "34"
+    ],
+    "nameEn": "PONTE NEGRA/R. DO REGEDOR",
+    "namePor": "PONTE NEGRA/R. DO REGEDOR"
+  },
+  {
+    "id": "T324/1",
+    "name": "T324/1",
+    "nameCn": "澳門運動場",
+    "coordinates": [
+      113.5550376,
+      22.1554415
+    ],
+    "routeIds": [
+      "102",
+      "35",
+      "37",
+      "MT1",
+      "MT3"
+    ],
+    "namePor": "ESTÁDIO DE MACAU",
+    "nameEn": "MACAU STADIUM"
+  },
+  {
+    "id": "T324/2",
+    "name": "T324/2",
+    "nameCn": "澳門運動場",
+    "coordinates": [
+      113.5549668,
+      22.1554713
+    ],
+    "routeIds": [
+      "11",
+      "15",
+      "22",
+      "25B",
+      "26",
+      "26A",
+      "28A",
+      "30",
+      "33",
+      "34",
+      "72"
+    ],
+    "namePor": "ESTÁDIO DE MACAU",
+    "nameEn": "MACAU STADIUM"
+  },
+  {
+    "id": "T325/1",
+    "name": "T325/1",
+    "nameCn": "華寶花園",
+    "coordinates": [
+      113.5547818,
+      22.1556656
+    ],
+    "routeIds": [
+      "11",
+      "22",
+      "25B",
+      "26A",
+      "28A",
+      "33",
+      "MT1"
+    ],
+    "namePor": "EDF. JARDIM DE VA POU",
+    "nameEn": "EDF. JARDIM DE VA POU"
+  },
+  {
+    "id": "T325/2",
+    "name": "T325/2",
+    "nameCn": "華寶花園",
+    "coordinates": [
+      113.5550667,
+      22.155539
+    ],
+    "routeIds": [
+      "102",
+      "15",
+      "26",
+      "26S",
+      "30",
+      "30X",
+      "34",
+      "37",
+      "72",
+      "MT3",
+      "N2"
+    ],
+    "namePor": "EDF. JARDIM DE VA POU",
+    "nameEn": "EDF. JARDIM DE VA POU"
+  },
+  {
+    "id": "T326/1",
+    "name": "T326/1",
+    "nameCn": "柯維納馬路",
+    "coordinates": [
+      113.546126,
+      22.1570028
+    ],
+    "routeIds": [
+      "15",
+      "34",
+      "35"
+    ],
+    "namePor": "ESTRADA GOV. A. OLIVEIRA",
+    "nameEn": "ESTRADA GOV. A. OLIVEIRA"
+  },
+  {
+    "id": "T326/2",
+    "name": "T326/2",
+    "nameCn": "柯維納馬路",
+    "coordinates": [
+      113.5458623,
+      22.1569984
+    ],
+    "routeIds": [
+      "26",
+      "52",
+      "MT2",
+      "N5"
+    ],
+    "namePor": "ESTRADA GOV. A. OLIVEIRA",
+    "nameEn": "ESTRADA GOV. A. OLIVEIRA"
+  },
+  {
+    "id": "T326/3",
+    "name": "T326/3",
+    "nameCn": "柯維納馬路",
+    "coordinates": [
+      113.5456869,
+      22.1571177
+    ],
+    "routeIds": [
+      "15",
+      "26",
+      "26S",
+      "MT2",
+      "N5"
+    ],
+    "namePor": "ESTRADA GOV. A. OLIVEIRA",
+    "nameEn": "ESTRADA GOV. A. OLIVEIRA"
+  },
+  {
+    "id": "T326/4",
+    "name": "T326/4",
+    "nameCn": "柯維納馬路",
+    "coordinates": [
+      113.5459671,
+      22.1571193
+    ],
+    "routeIds": [
+      "30",
+      "34"
+    ],
+    "namePor": "ESTRADA GOV. A. OLIVEIRA",
+    "nameEn": "ESTRADA GOV. A. OLIVEIRA"
+  },
+  {
+    "id": "T326/5",
+    "name": "T326/5",
+    "nameCn": "柯維納馬路",
+    "coordinates": [
+      113.5462085,
+      22.1571201
+    ],
+    "routeIds": [
+      "11",
+      "22",
+      "28A",
+      "33"
+    ],
+    "namePor": "ESTRADA GOV. A. OLIVEIRA",
+    "nameEn": "ESTRADA GOV. A. OLIVEIRA"
+  },
+  {
+    "id": "T327",
+    "name": "T327",
+    "nameCn": "賽馬會",
+    "coordinates": [
+      113.5498643,
+      22.1569929
+    ],
+    "routeIds": [
+      "15",
+      "26",
+      "30",
+      "34",
+      "35",
+      "52",
+      "MT2",
+      "MT4",
+      "N5"
+    ],
+    "namePor": "JOCKEY CLUB",
+    "nameEn": "JOCKEY CLUB"
+  },
+  {
+    "id": "T328",
+    "name": "T328",
+    "nameCn": "東亞運馬路／羅斯福",
+    "coordinates": [
+      113.5439179,
+      22.1539161
+    ],
+    "routeIds": [
+      "52",
+      "55",
+      "71",
+      "71S",
+      "73"
+    ],
+    "nameEn": "AV. DOS JOGOS DA ÁSIA ORIENTAL / ROOSEVELT",
+    "namePor": "AV. DOS JOGOS DA ÁSIA ORIENTAL / ROOSEVELT"
+  },
+  {
+    "id": "T330/1",
+    "name": "T330/1",
+    "nameCn": "蘇利安圓形地",
+    "coordinates": [
+      113.5498023,
+      22.1638997
+    ],
+    "routeIds": [
+      "11",
+      "21A",
+      "22",
+      "25",
+      "25B",
+      "26A",
+      "28A",
+      "33",
+      "50",
+      "50B",
+      "H3",
+      "MT1",
+      "MT5",
+      "N2",
+      "N3"
+    ],
+    "namePor": "ROTUNDA LEONEL SOUSA",
+    "nameEn": "ROTUNDA LEONEL SOUSA"
+  },
+  {
+    "id": "T330/2",
+    "name": "T330/2",
+    "nameCn": "蘇利安圓形地",
+    "coordinates": [
+      113.5484344,
+      22.1640692
+    ],
+    "routeIds": [
+      "35"
+    ],
+    "namePor": "ROTUNDA LEONEL SOUSA",
+    "nameEn": "ROTUNDA LEONEL SOUSA"
+  },
+  {
+    "id": "T330/4",
+    "name": "T330/4",
+    "nameCn": "蘇利安圓形地",
+    "coordinates": [
+      113.5476462,
+      22.1641933
+    ],
+    "routeIds": [
+      "11",
+      "35",
+      "MT2",
+      "N5"
+    ],
+    "namePor": "ROTUNDA LEONEL SOUSA",
+    "nameEn": "ROTUNDA LEONEL SOUSA"
+  },
+  {
+    "id": "T331",
+    "name": "T331",
+    "nameCn": "美景花園",
+    "coordinates": [
+      113.5533562,
+      22.1566389
+    ],
+    "routeIds": [
+      "11"
+    ],
+    "namePor": "EDF. MEI KENG GARDEN",
+    "nameEn": "EDF. MEI KENG GARDEN"
+  },
+  {
+    "id": "T332/1",
+    "name": "T332/1",
+    "nameCn": "南新花園",
+    "coordinates": [
+      113.5493953,
+      22.1574148
+    ],
+    "routeIds": [
+      "11",
+      "22",
+      "28A",
+      "33",
+      "35",
+      "MT2"
+    ],
+    "namePor": "EDF. NAM SUN",
+    "nameEn": "EDF. NAM SUN"
+  },
+  {
+    "id": "T332/2",
+    "name": "T332/2",
+    "nameCn": "南新花園",
+    "coordinates": [
+      113.5499547,
+      22.1574173
+    ],
+    "routeIds": [
+      "15",
+      "26",
+      "26S",
+      "30",
+      "30X",
+      "34",
+      "37",
+      "MT4",
+      "MT5",
+      "N5"
+    ],
+    "namePor": "EDF. NAM SUN",
+    "nameEn": "EDF. NAM SUN"
+  },
+  {
+    "id": "T334",
+    "name": "T334",
+    "nameCn": "海洋花園／紫荊苑",
+    "coordinates": [
+      113.5438004,
+      22.1611391
+    ],
+    "routeIds": [
+      "26",
+      "35",
+      "52",
+      "MT2",
+      "MT4",
+      "N5"
+    ],
+    "nameEn": "JARDINS DO OCEANO/ BAUHINIA COURT",
+    "namePor": "JARDINS DO OCEANO/ BAUHINIA COURT"
+  },
+  {
+    "id": "T335",
+    "name": "T335",
+    "nameCn": "海洋廣場",
+    "coordinates": [
+      113.5436984,
+      22.1607652
+    ],
+    "routeIds": [
+      "11",
+      "15",
+      "26",
+      "26S",
+      "34",
+      "71",
+      "MT2",
+      "MT4",
+      "N5"
+    ],
+    "namePor": "PLAZA OCEANO",
+    "nameEn": "PLAZA OCEANO"
+  },
+  {
+    "id": "T336/1",
+    "name": "T336/1",
+    "nameCn": "海洋花園瞭望台",
+    "coordinates": [
+      113.5429892,
+      22.1616027
+    ],
+    "routeIds": [
+      "34",
+      "35"
+    ],
+    "namePor": "TERRAÇO PANORÂMICO",
+    "nameEn": "TERRAÇO PANORÂMICO DOS JARDINS DO OCEANO"
+  },
+  {
+    "id": "T336/2",
+    "name": "T336/2",
+    "nameCn": "海洋花園瞭望台",
+    "coordinates": [
+      113.5429047,
+      22.1614546
+    ],
+    "routeIds": [
+      "15"
+    ],
+    "namePor": "TERRAÇO PANORÂMICO",
+    "nameEn": "TERRAÇO PANORÂMICO DOS JARDINS DO OCEANO"
+  },
+  {
+    "id": "T337",
+    "name": "T337",
+    "nameCn": "氹仔海濱花園",
+    "coordinates": [
+      113.5421237,
+      22.1584775
+    ],
+    "routeIds": [
+      "15",
+      "26",
+      "34",
+      "35",
+      "52",
+      "MT2",
+      "MT4",
+      "N5"
+    ],
+    "namePor": "EDIFÍCIO BEIRA-MAR",
+    "nameEn": "EDIFÍCIO JARDIM BEIRA-MAR"
+  },
+  {
+    "id": "T338",
+    "name": "T338",
+    "nameCn": "海洋花園衛生中心",
+    "coordinates": [
+      113.5422397,
+      22.1596162
+    ],
+    "routeIds": [
+      "11",
+      "15",
+      "26",
+      "26S",
+      "34",
+      "MT2",
+      "MT4",
+      "N5"
+    ],
+    "namePor": "CENTRO DE SAÚDE DOS JARDINS DO OCEANO",
+    "nameEn": "CENTRO DE SAÚDE DOS JARDINS DO OCEANO"
+  },
+  {
+    "id": "T339/1",
+    "name": "T339/1",
+    "nameCn": "花城公園",
+    "coordinates": [
+      113.55722651150133,
+      22.156135208090877
+    ],
+    "routeIds": [
+      "11",
+      "22",
+      "25B",
+      "26A",
+      "26S",
+      "28A",
+      "33",
+      "MT1"
+    ],
+    "namePor": "JARDIM CIDADE DAS FLORES",
+    "nameEn": "GARDEN OF FLOWER CITY"
+  },
+  {
+    "id": "T339/2",
+    "name": "T339/2",
+    "nameCn": "花城公園",
+    "coordinates": [
+      113.5572261,
+      22.1561348
+    ],
+    "routeIds": [
+      "11",
+      "22",
+      "25B",
+      "26A",
+      "26S",
+      "28A",
+      "33",
+      "MT1"
+    ],
+    "namePor": "JARDIM CIDADE DAS FLORES",
+    "nameEn": "GARDEN OF FLOWER CITY"
+  },
+  {
+    "id": "T339/4",
+    "name": "T339/4",
+    "nameCn": "花城公園",
+    "coordinates": [
+      113.5574744,
+      22.1562774
+    ],
+    "routeIds": [
+      "102",
+      "15",
+      "26",
+      "30",
+      "30X",
+      "34",
+      "37",
+      "72",
+      "MT3",
+      "N2"
+    ],
+    "nameEn": "JARDIM CIDADE DAS FLORES",
+    "namePor": "JARDIM CIDADE DAS FLORES"
+  },
+  {
+    "id": "T341",
+    "name": "T341",
+    "nameCn": "聖公會中學",
+    "coordinates": [
+      113.5601078,
+      22.1614271
+    ],
+    "routeIds": [
+      "11",
+      "37",
+      "39",
+      "72"
+    ],
+    "namePor": "COLÉGIO ANGLICANO",
+    "nameEn": "COLÉGIO ANGLICANO"
+  },
+  {
+    "id": "T342",
+    "name": "T342",
+    "nameCn": "高勵雅馬路",
+    "coordinates": [
+      113.5616887,
+      22.1622914
+    ],
+    "routeIds": [
+      "26",
+      "30",
+      "30X",
+      "34",
+      "37",
+      "56",
+      "MT3"
+    ],
+    "namePor": "EST. ALM. M. CORREIA",
+    "nameEn": "EST. ALM. M. CORREIA"
+  },
+  {
+    "id": "T343",
+    "name": "T343",
+    "nameCn": "海灣花園／海城閣",
+    "coordinates": [
+      113.561165,
+      22.1620578
+    ],
+    "routeIds": [
+      "26",
+      "30",
+      "30X",
+      "34",
+      "51B",
+      "56",
+      "AP1",
+      "MT2",
+      "MT3"
+    ],
+    "nameEn": "JARDIM HOI VAN / HOI CHENG",
+    "namePor": "JARDIM HOI VAN / HOI CHENG"
+  },
+  {
+    "id": "T344",
+    "name": "T344",
+    "nameCn": "機場倉庫",
+    "coordinates": [
+      113.5738373,
+      22.1615897
+    ],
+    "routeIds": [
+      "26",
+      "51A",
+      "51B",
+      "AP1",
+      "MT1",
+      "MT2",
+      "N2"
+    ],
+    "namePor": "OFICINAS DO AEROPORTO",
+    "nameEn": "OFICINAS DO AEROPORTO"
+  },
+  {
+    "id": "T345/1",
+    "name": "T345/1",
+    "nameCn": "氹仔客運碼頭",
+    "coordinates": [
+      113.5758843,
+      22.1633918
+    ],
+    "routeIds": [
+      "26",
+      "51A"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DA TAIPA",
+    "nameEn": "TAIPA FERRY TERMINAL"
+  },
+  {
+    "id": "T345/2",
+    "name": "T345/2",
+    "nameCn": "氹仔客運碼頭",
+    "coordinates": [
+      113.5758541,
+      22.1631905
+    ],
+    "routeIds": [
+      "103",
+      "AP1"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DA TAIPA",
+    "nameEn": "TAIPA FERRY TERMINAL"
+  },
+  {
+    "id": "T345/3",
+    "name": "T345/3",
+    "nameCn": "氹仔客運碼頭",
+    "coordinates": [
+      113.5757375,
+      22.1627833
+    ],
+    "routeIds": [
+      "MT4"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DA TAIPA",
+    "nameEn": "TAIPA FERRY TERMINAL"
+  },
+  {
+    "id": "T345/4",
+    "name": "T345/4",
+    "nameCn": "氹仔客運碼頭",
+    "coordinates": [
+      113.576335,
+      22.1632588
+    ],
+    "routeIds": [
+      "MT2"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DA TAIPA",
+    "nameEn": "TAIPA FERRY TERMINAL"
+  },
+  {
+    "id": "T345/5",
+    "name": "T345/5",
+    "nameCn": "氹仔客運碼頭",
+    "coordinates": [
+      113.5763233,
+      22.1630646
+    ],
+    "routeIds": [
+      "26",
+      "51A"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DA TAIPA",
+    "nameEn": "TAIPA FERRY TERMINAL"
+  },
+  {
+    "id": "T345/6",
+    "name": "T345/6",
+    "nameCn": "氹仔客運碼頭",
+    "coordinates": [
+      113.5762523,
+      22.1627775
+    ],
+    "routeIds": [
+      "MT1",
+      "N2"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DA TAIPA",
+    "nameEn": "TAIPA FERRY TERMINAL"
+  },
+  {
+    "id": "T345/9",
+    "name": "T345/9",
+    "nameCn": "氹仔客運碼頭",
+    "coordinates": [
+      113.57585445739217,
+      22.16319025317938
+    ],
+    "routeIds": [
+      "103",
+      "AP1"
+    ],
+    "namePor": "TERMINAL MARÍTIMO DE PASSAGEIROS DA TAIPA",
+    "nameEn": "TAIPA FERRY TERMINAL"
+  },
+  {
+    "id": "T346",
+    "name": "T346",
+    "nameCn": "廣東大馬路／鴻發",
+    "coordinates": [
+      113.5546002,
+      22.1618292
+    ],
+    "routeIds": [
+      "35",
+      "MT5"
+    ],
+    "nameEn": "AV.KWONG TUNG/ EDF. HUNG FAT",
+    "namePor": "AV.KWONG TUNG/ EDF. HUNG FAT"
+  },
+  {
+    "id": "T347",
+    "name": "T347",
+    "nameCn": "運動場／體育中心",
+    "coordinates": [
+      113.5525352,
+      22.1551032
+    ],
+    "routeIds": [
+      "102",
+      "25B",
+      "26A",
+      "35",
+      "72",
+      "MT1",
+      "MT3",
+      "N6"
+    ],
+    "nameEn": "ESTÁDIO / CENTRO DE SPORTIVO",
+    "namePor": "ESTÁDIO / CENTRO DE SPORTIVO"
+  },
+  {
+    "id": "T348",
+    "name": "T348",
+    "nameCn": "路環發電廠",
+    "coordinates": [
+      113.5745107,
+      22.1386057
+    ],
+    "routeIds": [
+      "51",
+      "59",
+      "MT4"
+    ],
+    "namePor": "CENTRAL TÉRMICA DE COLOANE",
+    "nameEn": "CENTRAL TÉRMICA DE COLOANE"
+  },
+  {
+    "id": "T349",
+    "name": "T349",
+    "nameCn": "路環電廠圓形地",
+    "coordinates": [
+      113.5743732,
+      22.1387576
+    ],
+    "routeIds": [
+      "35"
+    ],
+    "namePor": "R. DA CENTRAL TÉRMICA DE COLOANE",
+    "nameEn": "R. DA CENTRAL TÉRMICA DE COLOANE"
+  },
+  {
+    "id": "T350",
+    "name": "T350",
+    "nameCn": "廣東大馬路／馬會",
+    "coordinates": [
+      113.5490971,
+      22.1580047
+    ],
+    "routeIds": [
+      "30",
+      "MT2"
+    ],
+    "nameEn": "AV.KWONG TUNG/ JOCKEY CLUB",
+    "namePor": "AV.KWONG TUNG/ JOCKEY CLUB"
+  },
+  {
+    "id": "T351",
+    "name": "T351",
+    "nameCn": "布拉干薩街",
+    "coordinates": [
+      113.5525499,
+      22.1588221
+    ],
+    "routeIds": [
+      "11",
+      "35",
+      "MT5"
+    ],
+    "namePor": "RUA BRAGANÇA",
+    "nameEn": "RUA BRAGANÇA"
+  },
+  {
+    "id": "T352",
+    "name": "T352",
+    "nameCn": "廣東大馬路／濠景",
+    "coordinates": [
+      113.552624,
+      22.1595391
+    ],
+    "routeIds": [
+      "30",
+      "30X",
+      "37",
+      "MT2",
+      "MT5"
+    ],
+    "nameEn": "AV. KWONG TUNG/ NOVA TAIPA",
+    "namePor": "AV. KWONG TUNG/ NOVA TAIPA"
+  },
+  {
+    "id": "T353",
+    "name": "T353",
+    "nameCn": "廣東大馬路／濠尚",
+    "coordinates": [
+      113.5524272,
+      22.1595518
+    ],
+    "routeIds": [
+      "11",
+      "30",
+      "35",
+      "MT2",
+      "MT5"
+    ],
+    "nameEn": "AV. KWONG TUNG / NOVA GRAND",
+    "namePor": "AV. KWONG TUNG / NOVA GRAND"
+  },
+  {
+    "id": "T354",
+    "name": "T354",
+    "nameCn": "北安出入境事務大樓",
+    "coordinates": [
+      113.5734103,
+      22.1637113
+    ],
+    "routeIds": [
+      "51",
+      "51B",
+      "59",
+      "MT2"
+    ],
+    "namePor": "EDIFÍCIO DE SERVIÇOS DE MIGRAÇÃO / PAC ON",
+    "nameEn": "IMMIGRATION BUILDING PAC ON"
+  },
+  {
+    "id": "T355/1",
+    "name": "T355/1",
+    "nameCn": "蓮花路停車場",
+    "coordinates": [
+      113.5607935,
+      22.1389309
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "26",
+      "26A",
+      "50",
+      "N3"
+    ],
+    "namePor": "AUTO-SILO DA ESTRADA FLOR DE LÓTUS",
+    "nameEn": "AUTO-SILO DA ESTRADA FLOR DE LÓTUS"
+  },
+  {
+    "id": "T355/2",
+    "name": "T355/2",
+    "nameCn": "蓮花路停車場",
+    "coordinates": [
+      113.5604775,
+      22.1389681
+    ],
+    "routeIds": [
+      "102",
+      "25B",
+      "25BS",
+      "26",
+      "26S",
+      "50",
+      "701X",
+      "N6"
+    ],
+    "namePor": "AUTO-SILO DA ESTRADA FLOR DE LÓTUS",
+    "nameEn": "AUTO-SILO DA ESTRADA FLOR DE LÓTUS"
+  },
+  {
+    "id": "T356/1",
+    "name": "T356/1",
+    "nameCn": "澳門機場",
+    "coordinates": [
+      113.5738024,
+      22.1576947
+    ],
+    "routeIds": [
+      "26",
+      "51A",
+      "51B"
+    ],
+    "namePor": "AEROPORTO DE MACAU",
+    "nameEn": "MACAU INTERNATIONAL AIRPORT"
+  },
+  {
+    "id": "T356/2",
+    "name": "T356/2",
+    "nameCn": "澳門機場",
+    "coordinates": [
+      113.573754,
+      22.1576695
+    ],
+    "routeIds": [
+      "AP1"
+    ],
+    "namePor": "AEROPORTO DE MACAU",
+    "nameEn": "MACAU INTERNATIONAL AIRPORT"
+  },
+  {
+    "id": "T356/3",
+    "name": "T356/3",
+    "nameCn": "澳門機場",
+    "coordinates": [
+      113.5735289,
+      22.1575513
+    ],
+    "routeIds": [
+      "MT1",
+      "MT2",
+      "MT4",
+      "N2"
+    ],
+    "namePor": "AEROPORTO DE MACAU",
+    "nameEn": "MACAU INTERNATIONAL AIRPORT"
+  },
+  {
+    "id": "T358",
+    "name": "T358",
+    "nameCn": "偉龍／科大醫院",
+    "coordinates": [
+      113.5679331,
+      22.1547705
+    ],
+    "routeIds": [
+      "26",
+      "51A",
+      "51B",
+      "AP1",
+      "MT1",
+      "MT2",
+      "N2",
+      "N5",
+      "N6"
+    ],
+    "nameEn": "WAI LONG/M.U.S.T.-HOSPITAL",
+    "namePor": "WAI LONG/M.U.S.T.-HOSPITAL"
+  },
+  {
+    "id": "T359",
+    "name": "T359",
+    "nameCn": "蓮花圓形地",
+    "coordinates": [
+      113.563572,
+      22.1408827
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "25BS",
+      "26",
+      "26A",
+      "26S",
+      "51A",
+      "51B",
+      "701X",
+      "MT4",
+      "N3",
+      "N6"
+    ],
+    "namePor": "ROTUNDA FLOR DE LÓTUS",
+    "nameEn": "ROTUNDA FLOR DE LÓTUS"
+  },
+  {
+    "id": "T360",
+    "name": "T360",
+    "nameCn": "連貫公路／新濠影匯",
+    "coordinates": [
+      113.5632995,
+      22.1407023
+    ],
+    "routeIds": [
+      "102",
+      "15",
+      "21A",
+      "25",
+      "25B",
+      "25BS",
+      "26",
+      "26A",
+      "51A",
+      "51B",
+      "56",
+      "701X",
+      "MT4",
+      "N3",
+      "N6"
+    ],
+    "nameEn": "EST. DO ISTMO / STUDIO CITY",
+    "namePor": "EST. DO ISTMO / STUDIO CITY"
+  },
+  {
+    "id": "T361",
+    "name": "T361",
+    "nameCn": "運動場／賽馬會",
+    "coordinates": [
+      113.5524646,
+      22.1554256
+    ],
+    "routeIds": [
+      "102",
+      "25B",
+      "26A",
+      "30X",
+      "35",
+      "52",
+      "72",
+      "MT1",
+      "MT3",
+      "N6"
+    ],
+    "nameEn": "ESTÁDIO / JOCKEY CLUB",
+    "namePor": "ESTÁDIO / JOCKEY CLUB"
+  },
+  {
+    "id": "T363/1",
+    "name": "T363/1",
+    "nameCn": "連貫公路／威尼斯人",
+    "coordinates": [
+      113.5637297,
+      22.1492271
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "26",
+      "26A",
+      "51B",
+      "N3"
+    ],
+    "nameEn": "EST. DO ISTMO / VENETIAN",
+    "namePor": "EST. DO ISTMO / VENETIAN"
+  },
+  {
+    "id": "T363/2",
+    "name": "T363/2",
+    "nameCn": "連貫公路／威尼斯人",
+    "coordinates": [
+      113.5637415,
+      22.1494619
+    ],
+    "routeIds": [
+      "25",
+      "25AX",
+      "25B",
+      "56",
+      "MT4"
+    ],
+    "nameEn": "EST. DO ISTMO / VENETIAN",
+    "namePor": "EST. DO ISTMO / VENETIAN"
+  },
+  {
+    "id": "T364/1",
+    "name": "T364/1",
+    "nameCn": "望德聖母灣馬路／軍營",
+    "coordinates": [
+      113.5549795,
+      22.1507671
+    ],
+    "routeIds": [
+      "35",
+      "71S",
+      "MT1",
+      "MT3"
+    ],
+    "nameEn": "EST. BAÍA N. S. ESPERANÇA / QUARTEL",
+    "namePor": "EST. BAÍA N. S. ESPERANÇA / QUARTEL"
+  },
+  {
+    "id": "T364/2",
+    "name": "T364/2",
+    "nameCn": "望德聖母灣馬路／軍營",
+    "coordinates": [
+      113.5552616,
+      22.1506595
+    ],
+    "routeIds": [
+      "25B",
+      "26A",
+      "72"
+    ],
+    "nameEn": "EST. BAÍA N. S. ESPERANÇA / QUARTEL",
+    "namePor": "EST. BAÍA N. S. ESPERANÇA / QUARTEL"
+  },
+  {
+    "id": "T365/1",
+    "name": "T365/1",
+    "nameCn": "排角／銀河",
+    "coordinates": [
+      113.5550977,
+      22.1505512
+    ],
+    "routeIds": [
+      "25B",
+      "30X",
+      "72",
+      "MT1",
+      "MT3"
+    ],
+    "nameEn": "PAI KOK / GALAXY",
+    "namePor": "PAI KOK / GALAXY"
+  },
+  {
+    "id": "T365/2",
+    "name": "T365/2",
+    "nameCn": "排角／銀河",
+    "coordinates": [
+      113.554647,
+      22.1507321
+    ],
+    "routeIds": [
+      "26A",
+      "35"
+    ],
+    "nameEn": "PAI KOK / GALAXY",
+    "namePor": "PAI KOK / GALAXY"
+  },
+  {
+    "id": "T366",
+    "name": "T366",
+    "nameCn": "望德聖母灣馬路／紅樹林",
+    "coordinates": [
+      113.5598748,
+      22.1500872
+    ],
+    "routeIds": [
+      "25B",
+      "25BS",
+      "26A",
+      "35",
+      "51A",
+      "MT1",
+      "MT3"
+    ],
+    "nameEn": "EST. BAÍA N. S. ESPERANÇA / MANGAL",
+    "namePor": "EST. BAÍA N. S. ESPERANÇA / MANGAL"
+  },
+  {
+    "id": "T367",
+    "name": "T367",
+    "nameCn": "望德聖母灣馬路／連貫公路",
+    "coordinates": [
+      113.5623646,
+      22.1504805
+    ],
+    "routeIds": [
+      "25B",
+      "25BS",
+      "26A",
+      "30X",
+      "35",
+      "51A",
+      "701X",
+      "MT1",
+      "MT3"
+    ],
+    "nameEn": "EST. BAÍA N. S. ESPERANÇA / ISTMO",
+    "namePor": "EST. BAÍA N. S. ESPERANÇA / ISTMO"
+  },
+  {
+    "id": "T368",
+    "name": "T368",
+    "nameCn": "奧林匹克大馬路",
+    "coordinates": [
+      113.5588454,
+      22.1565367
+    ],
+    "routeIds": [
+      "102",
+      "25B",
+      "26",
+      "26A",
+      "35",
+      "37",
+      "72",
+      "MT1",
+      "MT3"
+    ],
+    "namePor": "AVENIDA OLÍMPICA",
+    "nameEn": "AVENIDA OLÍMPICA"
+  },
+  {
+    "id": "T369",
+    "name": "T369",
+    "nameCn": "基馬拉斯／氹仔中央公園",
+    "coordinates": [
+      113.5554841,
+      22.1580448
+    ],
+    "routeIds": [
+      "37",
+      "H3",
+      "MT4",
+      "MT5",
+      "N5",
+      "N6"
+    ],
+    "nameEn": "GUIMARÃES / PARQUE CENTRAL DA TAIPA",
+    "namePor": "GUIMARÃES / PARQUE CENTRAL DA TAIPA"
+  },
+  {
+    "id": "T370",
+    "name": "T370",
+    "nameCn": "基馬拉斯／濠珀",
+    "coordinates": [
+      113.5555723,
+      22.1580141
+    ],
+    "routeIds": [
+      "H3",
+      "MT4",
+      "MT5",
+      "N2",
+      "N5",
+      "N6"
+    ],
+    "nameEn": "GUIMARÃES / NOVA PARK",
+    "namePor": "GUIMARÃES / NOVA PARK"
+  },
+  {
+    "id": "T372",
+    "name": "T372",
+    "nameCn": "蓮花路／新濠影匯",
+    "coordinates": [
+      113.5599691,
+      22.1397351
+    ],
+    "routeIds": [
+      "102",
+      "25B",
+      "25BS",
+      "50",
+      "701X",
+      "N6"
+    ],
+    "nameEn": "EST. F. DE LÓTUS / STUDIO CITY",
+    "namePor": "EST. F. DE LÓTUS / STUDIO CITY"
+  },
+  {
+    "id": "T373/1",
+    "name": "T373/1",
+    "nameCn": "偉龍／科技大學",
+    "coordinates": [
+      113.5651121,
+      22.1520819
+    ],
+    "routeIds": [
+      "51B",
+      "AP1",
+      "MT2",
+      "N2",
+      "N5",
+      "N6"
+    ],
+    "nameEn": "WAI LONG/M.U.S.T.",
+    "namePor": "WAI LONG/M.U.S.T."
+  },
+  {
+    "id": "T373/2",
+    "name": "T373/2",
+    "nameCn": "偉龍／科技大學",
+    "coordinates": [
+      113.5647919,
+      22.1517064
+    ],
+    "routeIds": [
+      "26",
+      "51A",
+      "MT1"
+    ],
+    "nameEn": "WAI LONG/M.U.S.T.",
+    "namePor": "WAI LONG/M.U.S.T."
+  },
+  {
+    "id": "T374",
+    "name": "T374",
+    "nameCn": "澳門土木工程實驗室",
+    "coordinates": [
+      113.5647854,
+      22.1521426
+    ],
+    "routeIds": [
+      "26",
+      "35",
+      "50B",
+      "51A",
+      "MT1",
+      "N2",
+      "N5"
+    ],
+    "namePor": "L.E.C.M",
+    "nameEn": "L.E.C.M."
+  },
+  {
+    "id": "T375",
+    "name": "T375",
+    "nameCn": "連貫公路／新濠天地",
+    "coordinates": [
+      113.5639818,
+      22.1493317
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "25AX",
+      "25B",
+      "25BS",
+      "26",
+      "26A",
+      "26S",
+      "51B",
+      "56",
+      "MT4",
+      "N3"
+    ],
+    "nameEn": "EST. DO ISTMO/ C.O.D.",
+    "namePor": "EST. DO ISTMO/ C.O.D."
+  },
+  {
+    "id": "T376/1",
+    "name": "T376/1",
+    "nameCn": "連貫公路／巴黎人",
+    "coordinates": [
+      113.56349,
+      22.1444346
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "26",
+      "26A",
+      "701X",
+      "N3"
+    ],
+    "nameEn": "EST. DO ISTMO / PARISIAN",
+    "namePor": "EST. DO ISTMO / PARISIAN"
+  },
+  {
+    "id": "T376/2",
+    "name": "T376/2",
+    "nameCn": "連貫公路／巴黎人",
+    "coordinates": [
+      113.5635077,
+      22.1447868
+    ],
+    "routeIds": [
+      "25",
+      "25AX",
+      "25B",
+      "25BS",
+      "51B",
+      "56",
+      "MT4"
+    ],
+    "nameEn": "EST. DO ISTMO / PARISIAN",
+    "namePor": "EST. DO ISTMO / PARISIAN"
+  },
+  {
+    "id": "T377",
+    "name": "T377",
+    "nameCn": "路氹城馬路／巴黎人",
+    "coordinates": [
+      113.5620968,
+      22.142641
+    ],
+    "routeIds": [
+      "51A",
+      "701X",
+      "N6"
+    ],
+    "nameEn": "AV. DE COTAI / PARISIAN",
+    "namePor": "AV. DE COTAI / PARISIAN"
+  },
+  {
+    "id": "T378",
+    "name": "T378",
+    "nameCn": "路氹城馬路／新濠影匯",
+    "coordinates": [
+      113.562053,
+      22.1424775
+    ],
+    "routeIds": [
+      "51A",
+      "N6"
+    ],
+    "nameEn": "AV. DE COTAI / STUDIO CITY",
+    "namePor": "AV. DE COTAI / STUDIO CITY"
+  },
+  {
+    "id": "T379",
+    "name": "T379",
+    "nameCn": "連貫公路／巴黎人花園",
+    "coordinates": [
+      113.5637164,
+      22.1438095
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "25BS",
+      "26",
+      "26A",
+      "26S",
+      "51B",
+      "56",
+      "MT4",
+      "N3"
+    ],
+    "nameEn": "EST.DO ISTMO / LE JARDIN",
+    "namePor": "EST.DO ISTMO / LE JARDIN"
+  },
+  {
+    "id": "T380",
+    "name": "T380",
+    "nameCn": "連貫公路／倫敦人",
+    "coordinates": [
+      113.5638295,
+      22.1461909
+    ],
+    "routeIds": [
+      "15",
+      "21A",
+      "25",
+      "25AX",
+      "25BS",
+      "26",
+      "26A",
+      "26S",
+      "51B",
+      "56",
+      "MT4",
+      "N3"
+    ],
+    "nameEn": "EST.DO ISTMO / LONDONER",
+    "namePor": "EST.DO ISTMO / LONDONER"
+  },
+  {
+    "id": "T384",
+    "name": "T384",
+    "nameCn": "蓮花路／體育館馬路",
+    "coordinates": [
+      113.5674964,
+      22.1386119
+    ],
+    "routeIds": [
+      "51",
+      "59",
+      "701X",
+      "MT4"
+    ],
+    "nameEn": "EST. F. DE LóTUS / AV. DA NAVE DESPORTIVA",
+    "namePor": "EST. F. DE LóTUS / AV. DA NAVE DESPORTIVA"
+  },
+  {
+    "id": "T385",
+    "name": "T385",
+    "nameCn": "蓮花路／蓮花圓形地-1",
+    "coordinates": [
+      113.5677221,
+      22.1384076
+    ],
+    "routeIds": [
+      "25B",
+      "50",
+      "51",
+      "59",
+      "MT4",
+      "N5"
+    ],
+    "nameEn": "EST. F. DE LÓTUS / ROTUNDA F. DE LÓTUS-1",
+    "namePor": "EST. F. DE LÓTUS / ROTUNDA F. DE LÓTUS-1"
+  },
+  {
+    "id": "T386",
+    "name": "T386",
+    "nameCn": "蓮花路／蓮花圓形地-2",
+    "coordinates": [
+      113.5644645,
+      22.1390453
+    ],
+    "routeIds": [
+      "59"
+    ],
+    "nameEn": "EST. F. DE LÓTUS / ROTUNDA F. DE LÓTUS-2",
+    "namePor": "EST. F. DE LÓTUS / ROTUNDA F. DE LÓTUS-2"
+  },
+  {
+    "id": "T387",
+    "name": "T387",
+    "nameCn": "東亞運／保齡球中心",
+    "coordinates": [
+      113.5688656,
+      22.1434399
+    ],
+    "routeIds": [
+      "50"
+    ],
+    "nameEn": "JOGOS DA ÁSIA ORIENTAL / CENTRO DE BOWLING",
+    "namePor": "JOGOS DA ÁSIA ORIENTAL / CENTRO DE BOWLING"
+  },
+  {
+    "id": "T388",
+    "name": "T388",
+    "nameCn": "東亞運／巴黎人花園",
+    "coordinates": [
+      113.5686055,
+      22.142956
+    ],
+    "routeIds": [
+      "50"
+    ],
+    "nameEn": "JOGOS DA ÁSIA ORIENTAL / LE JARDIN",
+    "namePor": "JOGOS DA ÁSIA ORIENTAL / LE JARDIN"
+  },
+  {
+    "id": "T389",
+    "name": "T389",
+    "nameCn": "澳門東亞運動會體育館",
+    "coordinates": [
+      113.5685141,
+      22.1398629
+    ],
+    "routeIds": [
+      "50"
+    ],
+    "namePor": "N. D. DOS J. DA ÁSIA ORIENTAL DE MACAU",
+    "nameEn": "MACAU EAST ASIAN GAMES DOME"
+  },
+  {
+    "id": "T391",
+    "name": "T391",
+    "nameCn": "霍英東馬路／科技大學",
+    "coordinates": [
+      113.5668627,
+      22.1503677
+    ],
+    "routeIds": [
+      "50",
+      "N6"
+    ],
+    "nameEn": "AV. DR. HENRY FOK / M.U.S.T.",
+    "namePor": "AV. DR. HENRY FOK / M.U.S.T."
+  },
+  {
+    "id": "T392",
+    "name": "T392",
+    "nameCn": "霍英東馬路／新濠天地",
+    "coordinates": [
+      113.5654336,
+      22.1502394
+    ],
+    "routeIds": [
+      "35",
+      "50",
+      "50B",
+      "701X"
+    ],
+    "nameEn": "AV. DR. HENRY FOK / C.O.D.",
+    "namePor": "AV. DR. HENRY FOK / C.O.D."
+  },
+  {
+    "id": "T394",
+    "name": "T394",
+    "nameCn": "新城大馬路／威尼斯人",
+    "coordinates": [
+      113.5580999,
+      22.1487959
+    ],
+    "routeIds": [
+      "51A",
+      "701X",
+      "71S",
+      "72"
+    ],
+    "nameEn": "AV. CIDADE NOVA/ VENETIAN",
+    "namePor": "AV. CIDADE NOVA/ VENETIAN"
+  },
+  {
+    "id": "T395",
+    "name": "T395",
+    "nameCn": "新城大馬路／銀河",
+    "coordinates": [
+      113.5579051,
+      22.1488131
+    ],
+    "routeIds": [
+      "51A",
+      "72"
+    ],
+    "nameEn": "AV. CIDADE NOVA/ GALAXY",
+    "namePor": "AV. CIDADE NOVA/ GALAXY"
+  },
+  {
+    "id": "T396",
+    "name": "T396",
+    "nameCn": "路氹西／金光會展",
+    "coordinates": [
+      113.5579132,
+      22.1447095
+    ],
+    "routeIds": [
+      "51A",
+      "701X",
+      "71S",
+      "72"
+    ],
+    "nameEn": "COTAI OESTE / COTAI EXPO",
+    "namePor": "COTAI OESTE / COTAI EXPO"
+  },
+  {
+    "id": "T397",
+    "name": "T397",
+    "nameCn": "路氹西／銀河",
+    "coordinates": [
+      113.5577048,
+      22.1447846
+    ],
+    "routeIds": [
+      "51A",
+      "72"
+    ],
+    "nameEn": "COTAI OESTE / GALAXY",
+    "namePor": "COTAI OESTE / GALAXY"
+  },
+  {
+    "id": "T398",
+    "name": "T398",
+    "nameCn": "體育館大馬路／美獅美高梅",
+    "coordinates": [
+      113.5691053,
+      22.1465897
+    ],
+    "routeIds": [
+      "50",
+      "701X",
+      "N5"
+    ],
+    "nameEn": "AV. NAVE DESPORTIVA / MGM COTAI",
+    "namePor": "AV. NAVE DESPORTIVA / MGM COTAI"
+  },
+  {
+    "id": "T399",
+    "name": "T399",
+    "nameCn": "路氹東／永利皇宮",
+    "coordinates": [
+      113.5692948,
+      22.1472335
+    ],
+    "routeIds": [
+      "50",
+      "N5"
+    ],
+    "nameEn": "COTAI LESTE / WYNN PALACE",
+    "namePor": "COTAI LESTE / WYNN PALACE"
+  },
+  {
+    "id": "T400",
+    "name": "T400",
+    "nameCn": "路氹東／新濠天地",
+    "coordinates": [
+      113.5688181,
+      22.1491022
+    ],
+    "routeIds": [
+      "50",
+      "701X",
+      "N5"
+    ],
+    "nameEn": "COTAI LESTE / C.O.D.",
+    "namePor": "COTAI LESTE / C.O.D."
+  },
+  {
+    "id": "T401",
+    "name": "T401",
+    "nameCn": "雞頸馬路／孝思-1",
+    "coordinates": [
+      113.5659145,
+      22.1617336
+    ],
+    "routeIds": [
+      "37"
+    ],
+    "nameEn": "EST. DA PONTA DA CABRITA / HAU SI-1",
+    "namePor": "EST. DA PONTA DA CABRITA / HAU SI-1"
+  },
+  {
+    "id": "T402",
+    "name": "T402",
+    "nameCn": "泉澧花園",
+    "coordinates": [
+      113.5561676,
+      22.1612577
+    ],
+    "routeIds": [
+      "102",
+      "21A",
+      "25",
+      "25B",
+      "26A",
+      "50",
+      "72",
+      "H3",
+      "N2",
+      "N3"
+    ],
+    "namePor": "CHUN LAI GARDEN",
+    "nameEn": "CHUN LAI GARDEN"
+  },
+  {
+    "id": "T403",
+    "name": "T403",
+    "nameCn": "史伯泰／麗景灣",
+    "coordinates": [
+      113.5536516,
+      22.162749
+    ],
+    "routeIds": [
+      "102",
+      "21A",
+      "22",
+      "25",
+      "25AX",
+      "25B",
+      "26A",
+      "28A",
+      "33",
+      "39",
+      "50",
+      "50B",
+      "H3",
+      "MT1",
+      "MT5",
+      "N3"
+    ],
+    "nameEn": "ESPARTEIRO/ REGENCY",
+    "namePor": "ESPARTEIRO/ REGENCY"
+  },
+  {
+    "id": "T404",
+    "name": "T404",
+    "nameCn": "駕駛學習暨考試中心",
+    "coordinates": [
+      113.5753605,
+      22.151252
+    ],
+    "routeIds": [
+      "35",
+      "50B"
+    ],
+    "namePor": "CENTRO DE APRENDIZAGEM E EXAMES DE CONDUÇÃO",
+    "nameEn": "CENTRO DE APRENDIZAGEM E EXAMES DE CONDUÇÃO"
+  },
+  {
+    "id": "T406",
+    "name": "T406",
+    "nameCn": "機場圓形地／偉龍",
+    "coordinates": [
+      113.5678576,
+      22.1549494
+    ],
+    "routeIds": [
+      "26",
+      "37",
+      "51A",
+      "MT1",
+      "N2",
+      "N5"
+    ],
+    "nameEn": "ROTUNDA DO AEROPORTO / WAI LONG",
+    "namePor": "ROTUNDA DO AEROPORTO / WAI LONG"
+  },
+  {
+    "id": "T407",
+    "name": "T407",
+    "nameCn": "霍英東馬路／永利皇宮",
+    "coordinates": [
+      113.5696836,
+      22.150199
+    ],
+    "routeIds": [
+      "35",
+      "50B",
+      "N5"
+    ],
+    "nameEn": "AV.DR.HENRY FOK / WYNN PALACE",
+    "namePor": "AV.DR.HENRY FOK / WYNN PALACE"
+  },
+  {
+    "id": "T408/1",
+    "name": "T408/1",
+    "nameCn": "湖畔大廈",
+    "coordinates": [
+      113.5610321,
+      22.1589188
+    ],
+    "routeIds": [
+      "26",
+      "37",
+      "MT2",
+      "N2",
+      "N5"
+    ],
+    "namePor": "EDIFÍCIO DO LAGO",
+    "nameEn": "EDIFÍCIO DO LAGO"
+  },
+  {
+    "id": "T408/10",
+    "name": "T408/10",
+    "nameCn": "湖畔大廈",
+    "coordinates": [
+      113.5613665,
+      22.1587759
+    ],
+    "routeIds": [
+      "39",
+      "MT2"
+    ],
+    "namePor": "EDIFÍCIO DO LAGO",
+    "nameEn": "EDIFÍCIO DO LAGO"
+  },
+  {
+    "id": "T408/2",
+    "name": "T408/2",
+    "nameCn": "湖畔大廈",
+    "coordinates": [
+      113.5611495,
+      22.1590117
+    ],
+    "routeIds": [
+      "35",
+      "72"
+    ],
+    "namePor": "EDIFÍCIO DO LAGO",
+    "nameEn": "EDIFÍCIO DO LAGO"
+  },
+  {
+    "id": "T408/5",
+    "name": "T408/5",
+    "nameCn": "湖畔大廈",
+    "coordinates": [
+      113.561129,
+      22.1588013
+    ],
+    "routeIds": [
+      "30",
+      "34"
+    ],
+    "namePor": "EDIFÍCIO DO LAGO",
+    "nameEn": "EDIFÍCIO DO LAGO"
+  },
+  {
+    "id": "T408/6",
+    "name": "T408/6",
+    "nameCn": "湖畔大廈",
+    "coordinates": [
+      113.5612473,
+      22.1588979
+    ],
+    "routeIds": [
+      "30X",
+      "51B",
+      "56",
+      "AP1",
+      "MT3",
+      "N2",
+      "N5"
+    ],
+    "namePor": "EDIFÍCIO DO LAGO",
+    "nameEn": "EDIFÍCIO DO LAGO"
+  },
+  {
+    "id": "T408/8",
+    "name": "T408/8",
+    "nameCn": "湖畔大廈",
+    "coordinates": [
+      113.5611163,
+      22.158692
+    ],
+    "routeIds": [
+      "MT5"
+    ],
+    "namePor": "EDIFÍCIO DO LAGO",
+    "nameEn": "EDIFÍCIO DO LAGO"
+  },
+  {
+    "id": "T408/9",
+    "name": "T408/9",
+    "nameCn": "湖畔大廈",
+    "coordinates": [
+      113.5612482,
+      22.1586784
+    ],
+    "routeIds": [
+      "11"
+    ],
+    "namePor": "EDIFÍCIO DO LAGO",
+    "nameEn": "EDIFÍCIO DO LAGO"
+  },
+  {
+    "id": "T409",
+    "name": "T409",
+    "nameCn": "湖畔公園",
+    "coordinates": [
+      113.5621227,
+      22.1587393
+    ],
+    "routeIds": [
+      "26",
+      "30",
+      "30X",
+      "34",
+      "35",
+      "56",
+      "MT3"
+    ],
+    "namePor": "JARDIM DO LAGO",
+    "nameEn": "LAKESIDE GARDEN"
+  },
+  {
+    "id": "T410",
+    "name": "T410",
+    "nameCn": "雞頸馬路／孝思-2",
+    "coordinates": [
+      113.5687146,
+      22.1605841
+    ],
+    "routeIds": [
+      "37"
+    ],
+    "nameEn": "EST. DA PONTA DA CABRITA / HAU SI-2",
+    "namePor": "EST. DA PONTA DA CABRITA / HAU SI-2"
+  },
+  {
+    "id": "T411",
+    "name": "T411",
+    "nameCn": "金皇冠中國大酒店",
+    "coordinates": [
+      113.5737161,
+      22.1589997
+    ],
+    "routeIds": [
+      "37"
+    ],
+    "namePor": "HOTEL CHINA COROA D'OURO",
+    "nameEn": "GOLDEN CROWN CHINA HOTEL"
+  },
+  {
+    "id": "T412",
+    "name": "T412",
+    "nameCn": "氹仔中央公園／成都街",
+    "coordinates": [
+      113.5544499,
+      22.1583524
+    ],
+    "routeIds": [
+      "30X",
+      "MT2"
+    ],
+    "nameEn": "PARQUE CENTRAL DATAIPA/R. SENG TOU",
+    "namePor": "PARQUE CENTRAL DATAIPA/R. SENG TOU"
+  },
+  {
+    "id": "T413",
+    "name": "T413",
+    "nameCn": "氹仔中央公園／哥英布拉街",
+    "coordinates": [
+      113.5554778,
+      22.1588974
+    ],
+    "routeIds": [
+      "11",
+      "30",
+      "39",
+      "MT2"
+    ],
+    "nameEn": "PARQUE CENTRALDATAIPA/RUADE COIMBRA",
+    "namePor": "PARQUE CENTRALDATAIPA/RUADE COIMBRA"
+  },
+  {
+    "id": "T414",
+    "name": "T414",
+    "nameCn": "永進馬路／美獅美高梅",
+    "coordinates": [
+      113.5669553,
+      22.1454504
+    ],
+    "routeIds": [
+      "25B",
+      "701X"
+    ],
+    "nameEn": "AV.DOPROGRESSO/MGM COTAI",
+    "namePor": "AV.DOPROGRESSO/MGM COTAI"
+  },
+  {
+    "id": "T415",
+    "name": "T415",
+    "nameCn": "路氹新城",
+    "coordinates": [
+      113.5667666,
+      22.1416982
+    ],
+    "routeIds": [
+      "25B",
+      "701X"
+    ],
+    "namePor": "NOVA CIDADE DE COTAI",
+    "nameEn": "NOVA CIDADE DE COTAL"
+  },
+  {
+    "id": "T417",
+    "name": "T417",
+    "nameCn": "科大／機場貨運站",
+    "coordinates": [
+      113.5704099,
+      22.153166
+    ],
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "N5"
+    ],
+    "nameEn": "M.U.S.T. / TERMINAL DE CARGA DO AEROPORTO",
+    "namePor": "M.U.S.T. / TERMINAL DE CARGA DO AEROPORTO"
+  },
+  {
+    "id": "T418",
+    "name": "T418",
+    "nameCn": "機場大馬路／輕軌車廠",
+    "coordinates": [
+      113.5731882,
+      22.1489325
+    ],
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "59",
+      "MT4"
+    ],
+    "nameEn": "AV. DO AEROPORTO / OFICINA DO METRO LIGEIRO",
+    "namePor": "AV. DO AEROPORTO / OFICINA DO METRO LIGEIRO"
+  },
+  {
+    "id": "T419",
+    "name": "T419",
+    "nameCn": "機場大馬路／永利皇宮",
+    "coordinates": [
+      113.5722341,
+      22.1500375
+    ],
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "59",
+      "MT4"
+    ],
+    "nameEn": "AV. DO AEROPORTO / WYNN PALACE",
+    "namePor": "AV. DO AEROPORTO / WYNN PALACE"
+  },
+  {
+    "id": "T420",
+    "name": "T420",
+    "nameCn": "蓮花海濱大馬路／銀河-1",
+    "coordinates": [
+      113.5516563,
+      22.1491812
+    ],
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "73",
+      "H3",
+      "N6"
+    ],
+    "nameEn": "AV. M. FLOR DE LÓTUS / GALAXY-1",
+    "namePor": "AV. M. FLOR DE LÓTUS / GALAXY-1"
+  },
+  {
+    "id": "T421",
+    "name": "T421",
+    "nameCn": "皇庭海景酒店",
+    "coordinates": [
+      113.5509656,
+      22.1500241
+    ],
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "71S",
+      "73",
+      "H3",
+      "N6"
+    ],
+    "namePor": "POUSADA MARINA INFANTE",
+    "nameEn": "ROYAL INFANTE HARBOUR VIEW HOTEL"
+  },
+  {
+    "id": "T422",
+    "name": "T422",
+    "nameCn": "蓮花海濱大馬路／銀河-2",
+    "coordinates": [
+      113.5526166,
+      22.145125
+    ],
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "73",
+      "H3",
+      "N6"
+    ],
+    "nameEn": "AV. M. FLOR DE LÓTUS / GALAXY-2",
+    "namePor": "AV. M. FLOR DE LÓTUS / GALAXY-2"
+  },
+  {
+    "id": "T423",
+    "name": "T423",
+    "nameCn": "蓮花海濱大馬路／百老匯",
+    "coordinates": [
+      113.5524705,
+      22.1455748
+    ],
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "71S",
+      "73",
+      "H3",
+      "N6"
+    ],
+    "nameEn": "AV. M. FLOR DE LÓTUS / BROADWAY",
+    "namePor": "AV. M. FLOR DE LÓTUS / BROADWAY"
+  },
+  {
+    "id": "T424",
+    "name": "T424",
+    "nameCn": "海濱圓形地／生態保護區",
+    "coordinates": [
+      113.5525679,
+      22.1413989
+    ],
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "71S",
+      "72",
+      "73",
+      "H3"
+    ],
+    "nameEn": "ROTUNDA MARGINAL / ZONAS ECOLÓGICAS",
+    "namePor": "ROTUNDA MARGINAL / ZONAS ECOLÓGICAS"
+  },
+  {
+    "id": "T425",
+    "name": "T425",
+    "nameCn": "海濱圓形地／西堤馬路",
+    "coordinates": [
+      113.5523816,
+      22.1410775
+    ],
+    "routeIds": [
+      "102",
+      "52",
+      "55",
+      "71",
+      "71S",
+      "72",
+      "73",
+      "H3"
+    ],
+    "nameEn": "ROTUNDA MARGINAL/ EST. DO DIQUE OESTE",
+    "namePor": "ROTUNDA MARGINAL/ EST. DO DIQUE OESTE"
+  },
+  {
+    "id": "T426",
+    "name": "T426",
+    "nameCn": "澳大河隧／高爾夫俱樂部",
+    "coordinates": [
+      113.5525312,
+      22.1348967
+    ],
+    "routeIds": [
+      "52",
+      "55"
+    ],
+    "nameEn": "TÚNEL S. DA UM / GOLF CLUB",
+    "namePor": "TÚNEL S. DA UM / CLUBE DE GOLFE"
+  },
+  {
+    "id": "T427",
+    "name": "T427",
+    "nameCn": "澳大河隧／西堤馬路",
+    "coordinates": [
+      113.5523339,
+      22.1339485
+    ],
+    "routeIds": [
+      "52",
+      "55"
+    ],
+    "nameEn": "TÚNEL S. DA UM / EST. DO DIQUE OESTE",
+    "namePor": "TÚNEL S. DA UM / EST. DO DIQUE OESTE"
+  },
+  {
+    "id": "T428",
+    "name": "T428",
+    "nameCn": "聚龍明珠／榮苑",
+    "coordinates": [
+      113.5589267,
+      22.1656361
+    ],
+    "routeIds": [
+      "39",
+      "72"
+    ],
+    "nameEn": "TJOI LONG SEA VIEW/BLOCO 1",
+    "namePor": "TJOI LONG SEA VIEW/BLOCO 1"
+  },
+  {
+    "id": "T429",
+    "name": "T429",
+    "nameCn": "機場大馬路／科大醫院",
+    "coordinates": [
+      113.5701715,
+      22.1532132
+    ],
+    "routeIds": [
+      "51"
+    ],
+    "nameEn": "AV. DO AEROPORTO/ M.U.S.T.-HOSPITAL",
+    "namePor": "AV. DO AEROPORTO/ M.U.S.T.-HOSPITAL"
+  },
+  {
+    "id": "T430",
+    "name": "T430",
+    "nameCn": "海洋花園／玫瑰苑",
+    "coordinates": [
+      113.5416467,
+      22.162146
+    ],
+    "routeIds": [
+      "26",
+      "52",
+      "52S",
+      "73",
+      "MT4",
+      "N2",
+      "N3"
+    ],
+    "nameEn": "JARDINS DO OCEANO / ROSE COURT",
+    "namePor": "JARDINS DO OCEANO / ROSE COURT"
+  },
+  {
+    "id": "T431",
+    "name": "T431",
+    "nameCn": "西灣大橋／海洋大馬路",
+    "coordinates": [
+      113.5418661,
+      22.1628567
+    ],
+    "routeIds": [
+      "26",
+      "26S",
+      "52S",
+      "71",
+      "73",
+      "MT4",
+      "N2",
+      "N3"
+    ],
+    "nameEn": "PONTE DE SAI VAN / AV. DO OCEANO",
+    "namePor": "PONTE DE SAI VAN / AV. DO OCEANO"
+  },
+  {
+    "id": "T432/2",
+    "name": "T432/2",
+    "nameCn": "日昇樓",
+    "coordinates": [
+      113.5608956,
+      22.1637901
+    ],
+    "routeIds": [
+      "39",
+      "72"
+    ],
+    "namePor": "EDIFÍCIO IAT SENG",
+    "nameEn": "EDIFÍCIO IAT SENG"
+  },
+  {
+    "id": "T433",
+    "name": "T433",
+    "nameCn": "射擊路／上葡京",
+    "coordinates": [
+      113.573613,
+      22.1451826
+    ],
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "59",
+      "701X",
+      "MT4",
+      "N5"
+    ],
+    "nameEn": "R. TIRO / GRAND LISBOA PALACE",
+    "namePor": "R. TIRO / PALÁCIO GRANDE LISBOA"
+  },
+  {
+    "id": "T434",
+    "name": "T434",
+    "nameCn": "機場大馬路／上葡京",
+    "coordinates": [
+      113.5755865,
+      22.1449303
+    ],
+    "routeIds": [
+      "35",
+      "50B",
+      "51",
+      "59",
+      "701X",
+      "MT4"
+    ],
+    "nameEn": "AV. AEROPORTO / GRAND LISBOA PALACE",
+    "namePor": "AV. AEROPORTO / PALÁCIO GRANDE LISBOA"
+  },
+  {
+    "id": "T435",
+    "name": "T435",
+    "nameCn": "溜冰路／葡京人",
+    "coordinates": [
+      113.5722957,
+      22.1412722
+    ],
+    "routeIds": [
+      "35",
+      "51",
+      "59",
+      "MT4",
+      "N5"
+    ],
+    "nameEn": "RUA DA PATINAGEM / LISBOETA",
+    "namePor": "RUA DA PATINAGEM / LISBOETA"
+  },
+  {
+    "id": "T436",
+    "name": "T436",
+    "nameCn": "溜冰路／東亞運體育館",
+    "coordinates": [
+      113.5721593,
+      22.138945
+    ],
+    "routeIds": [
+      "35",
+      "51",
+      "59",
+      "701X",
+      "MT4",
+      "N5"
+    ],
+    "nameEn": "RUA DA PATINAGEM / N. D. DOS J. DA ÁSIA ORIENTAL",
+    "namePor": "RUA DA PATINAGEM / N. D. DOS J. DA ÁSIA ORIENTAL"
+  },
+  {
+    "id": "T440",
+    "name": "T440",
+    "nameCn": "松樹尾總站",
+    "coordinates": [
+      113.5574044,
+      22.1544143
+    ],
+    "routeIds": [
+      "37"
+    ],
+    "namePor": "CHUN SU MEI / TERMINAL",
+    "nameEn": "CHUN SU MEI / TERMINAL"
+  },
+  {
+    "id": "T550/1",
+    "name": "T550/1",
+    "nameCn": "澳門大學總站",
+    "coordinates": [
+      113.5466157,
+      22.1356247
+    ],
+    "routeIds": [
+      "71",
+      "71S"
+    ],
+    "namePor": "UNIVERSIDADE DE MACAU / TERMINAL",
+    "nameEn": "UNIVERSITY OF MACAU / TERMINAL"
+  },
+  {
+    "id": "T550/2",
+    "name": "T550/2",
+    "nameCn": "澳門大學總站",
+    "coordinates": [
+      113.5462755,
+      22.1356249
+    ],
+    "routeIds": [
+      "72"
+    ],
+    "namePor": "UNIVERSIDADE DE MACAU / TERMINAL",
+    "nameEn": "UNIVERSITY OF MACAU / TERMINAL"
+  },
+  {
+    "id": "T550/3",
+    "name": "T550/3",
+    "nameCn": "澳門大學總站",
+    "coordinates": [
+      113.5466168,
+      22.1357313
+    ],
+    "routeIds": [
+      "701X",
+      "701XS"
+    ],
+    "namePor": "UNIVERSIDADE DE MACAU / TERMINAL",
+    "nameEn": "UNIVERSITY OF MACAU / TERMINAL"
+  },
+  {
+    "id": "T550/4",
+    "name": "T550/4",
+    "nameCn": "澳門大學總站",
+    "coordinates": [
+      113.5462785,
+      22.1357323
+    ],
+    "routeIds": [
+      "73",
+      "N6"
+    ],
+    "namePor": "UNIVERSIDADE DE MACAU / TERMINAL",
+    "nameEn": "UNIVERSITY OF MACAU / TERMINAL"
+  },
+  {
+    "id": "T551/1",
+    "name": "T551/1",
+    "nameCn": "澳大／研究生宿舍",
+    "coordinates": [
+      113.5462648,
+      22.1247743
+    ],
+    "routeIds": [
+      "71",
+      "71S",
+      "73"
+    ],
+    "nameEn": "UM / POSTGRADUATE HOUSE",
+    "namePor": "UM / RESIDÊNCIA DE E. DE PÓS-GRADUAÇÃO"
+  },
+  {
+    "id": "T551/2",
+    "name": "T551/2",
+    "nameCn": "澳大／研究生宿舍",
+    "coordinates": [
+      113.5462678,
+      22.1248321
+    ],
+    "routeIds": [
+      "72",
+      "N6"
+    ],
+    "nameEn": "UM / POSTGRADUATE HOUSE",
+    "namePor": "UM / RESIDÊNCIA DE E. DE PÓS-GRADUAÇÃO"
+  },
+  {
+    "id": "T552",
+    "name": "T552",
+    "nameCn": "澳大／中央教學樓",
+    "coordinates": [
+      113.5465225,
+      22.1280488
+    ],
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ],
+    "nameEn": "UM / CENTRAL TEACHING BUILDING",
+    "namePor": "UM / SALA DE AULAS:EDIFÍCIO CENTRAL"
+  },
+  {
+    "id": "T553",
+    "name": "T553",
+    "nameCn": "澳大／大學展館",
+    "coordinates": [
+      113.5465247,
+      22.1303724
+    ],
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ],
+    "nameEn": "UM / UNIVERSITY GALLERY",
+    "namePor": "UM / GALERIA DA UNIVERSIDADE"
+  },
+  {
+    "id": "T554",
+    "name": "T554",
+    "nameCn": "澳大／大學會堂",
+    "coordinates": [
+      113.546421,
+      22.1340579
+    ],
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ],
+    "nameEn": "UM / UNIVERSITY HALL",
+    "namePor": "UM / AULA MAGNA DA UNIVERSIDADE"
+  },
+  {
+    "id": "T555/2",
+    "name": "T555/2",
+    "nameCn": "澳大／綜合體育館",
+    "coordinates": [
+      113.5432755,
+      22.1339591
+    ],
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ],
+    "nameEn": "UM / SPORTS COMPLEX",
+    "namePor": "UM / COMPLEXO DESPORTIVO"
+  },
+  {
+    "id": "T556",
+    "name": "T556",
+    "nameCn": "澳大／行政樓",
+    "coordinates": [
+      113.5435402,
+      22.1341071
+    ],
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ],
+    "nameEn": "UM / ADMINISTRATION BUILDING",
+    "namePor": "UM / EDIFÍCIO ADMINISTRATIVO"
+  },
+  {
+    "id": "T557",
+    "name": "T557",
+    "nameCn": "大學北",
+    "coordinates": [
+      113.5465209,
+      22.1340525
+    ],
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ],
+    "namePor": "NORTE DA UNIVERSIDADE",
+    "nameEn": "NORTE DA UNIVERSIDADE"
+  },
+  {
+    "id": "T558",
+    "name": "T558",
+    "nameCn": "大學大馬路",
+    "coordinates": [
+      113.5468029,
+      22.1303786
+    ],
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ],
+    "namePor": "AVENIDA DA UNIVERSIDADE",
+    "nameEn": "AVENIDA DA UNIVERSIDADE"
+  },
+  {
+    "id": "T559",
+    "name": "T559",
+    "nameCn": "大學南",
+    "coordinates": [
+      113.5462306,
+      22.1241828
+    ],
+    "routeIds": [
+      "71",
+      "71S",
+      "72",
+      "73",
+      "N6"
+    ],
+    "namePor": "SUL DA UNIVERSIDADE",
+    "nameEn": "SUL DA UNIVERSIDADE"
+  },
+  {
+    "id": "T560/1",
+    "name": "T560/1",
+    "nameCn": "橫琴澳方口岸",
+    "coordinates": [
+      113.5460545,
+      22.1410236
+    ],
+    "routeIds": [
+      "25BS"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO MACAU - HENGQIN",
+    "nameEn": "MACAO – HENGQIN FRONTIER POST"
+  },
+  {
+    "id": "T560/2",
+    "name": "T560/2",
+    "nameCn": "橫琴澳方口岸",
+    "coordinates": [
+      113.5458082,
+      22.1410129
+    ],
+    "routeIds": [
+      "25B"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO MACAU - HENGQIN",
+    "nameEn": "MACAO – HENGQIN FRONTIER POST"
+  },
+  {
+    "id": "T560/4",
+    "name": "T560/4",
+    "nameCn": "橫琴澳方口岸",
+    "coordinates": [
+      113.5456446,
+      22.1413029
+    ],
+    "routeIds": [
+      "50"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO MACAU - HENGQIN",
+    "nameEn": "MACAO – HENGQIN FRONTIER POST"
+  },
+  {
+    "id": "T560/5",
+    "name": "T560/5",
+    "nameCn": "橫琴澳方口岸",
+    "coordinates": [
+      113.5460129,
+      22.1413153
+    ],
+    "routeIds": [
+      "701X",
+      "N6"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO MACAU - HENGQIN",
+    "nameEn": "MACAO – HENGQIN FRONTIER POST"
+  },
+  {
+    "id": "T560/6",
+    "name": "T560/6",
+    "nameCn": "橫琴澳方口岸",
+    "coordinates": [
+      113.5462097,
+      22.1413216
+    ],
+    "routeIds": [
+      "102"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO MACAU - HENGQIN",
+    "nameEn": "MACAO – HENGQIN FRONTIER POST"
+  },
+  {
+    "id": "T560/7",
+    "name": "T560/7",
+    "nameCn": "橫琴澳方口岸",
+    "coordinates": [
+      113.5463794,
+      22.1413305
+    ],
+    "routeIds": [
+      "701X",
+      "701XS",
+      "N6"
+    ],
+    "namePor": "POSTO FRONTEIRIÇO MACAU - HENGQIN",
+    "nameEn": "MACAO – HENGQIN FRONTIER POST"
+  },
+  {
+    "id": "TEMP11/1",
+    "name": "TEMP11/1",
+    "nameCn": "澳門科學館臨時站",
+    "coordinates": [
+      113.55673428009102,
+      22.187011574778563
+    ],
+    "routeIds": [
+      "17S1",
+      "3AS"
+    ],
+    "nameEn": "PARAGEM PROVISÓRIA DE CENTRO DE CIÊNCIA DE MACAU",
+    "namePor": "PARAGEM PROVISÓRIA DE CENTRO DE CIÊNCIA DE MACAU"
+  }
+]
