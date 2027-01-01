@@ -2,7 +2,7 @@
 
 澳泊 ParkGo 的公共交通資料整合入口，涵蓋巴士、輕軌、路線幾何及已公開的 ETA 資產。
 
-**資料網站：** <https://chihin-lio.github.io/macau-transit-data/>
+**自家資料網域：** `data.macauparkgo.com`（GitHub Pages 正簽發 HTTPS 憑證，驗收後啟用正式 HTTPS）；原有入口保持相容。
 
 > 這是公開交通資料與澳泊衍生資料的整合鏡像，不是政府或官方 GTFS Feed。遷移期間，既有資料庫、App 及 API 照常運作。
 
@@ -25,10 +25,10 @@
 | 歷史來源 | 狀態 |
 |---|---|
 | [ChiHin-Lio/macau-bus-data (gh-pages)](https://chihin-lio.github.io/macau-bus-data/) | 繼續作現有已發佈 App／Worker 相容入口 |
-| [ChiHin-Lio/macau-gtfs-data](https://github.com/ChiHin-Lio/macau-gtfs-data) | 歷史來源；舊 raw URL 保留 |
+| [ChiHin-Lio/macau-gtfs-data](https://github.com/ChiHin-Lio/macau-gtfs-data) | 歷史來源已封存；舊 raw URL 保留唯讀，已核對 HTTPS 及檔案雜湊 |
 | [ChiHin-Lio/ParkGo](https://github.com/ChiHin-Lio/ParkGo) | 現有上游發佈工作流維持不變 |
 
-本庫每半小時只讀取既有 bus-data 公共來源，另驗證本庫固定的歷史 DSAT 來源，不再依賴舊 GTFS 庫網絡存取；在排程或手動觸發時，核對完整 Git tree、逐檔 Git blob SHA、JSON 格式並生成 SHA-256 清單；成功後才推送 `gh-pages`、發佈網站。未經驗證的路徑、新資料類別或缺檔會中止發佈，保留上次有效版本。資料與線上清單無變化時，排程和手動觸發均不重複提交／部署；需要重發同一版本時才啟用手動 `force_redeploy`。Repo 內 GitHub token 只需本庫權限，不需要任何舊庫或 VPS 的金鑰。Pages 失敗時下次排程可重試；線上 manifest 僅接受正常 TLS 驗證及 HTTPS 最終網址，待自訂域名 SSL 生效前不宣稱已驗證 HTTPS。舊來源及其 CDN 完全不修改。
+本庫每半小時只讀取既有 bus-data 公共來源，另驗證本庫固定的歷史 DSAT 來源，不再依賴舊 GTFS 庫網絡存取；在排程或手動觸發時，核對完整 Git tree、逐檔 Git blob SHA、JSON 格式並生成 SHA-256 清單；成功後才推送 `gh-pages`、發佈網站。未經驗證的路徑、新資料類別或缺檔會中止發佈，保留上次有效版本。資料與線上清單無變化時，排程和手動觸發均不重複提交／部署；需要重發同一版本時才啟用手動 `force_redeploy`。Repo 內 GitHub token 只需本庫權限，不需要任何舊庫或 VPS 的金鑰。Pages 失敗時下次排程可重試；線上 manifest 僅接受正常 TLS 驗證及 HTTPS 最終網址，待自訂域名 SSL 生效前不宣稱已驗證 HTTPS。現行巴士資料來源及其 CDN 保持更新；歷史來源已改為唯讀封存。
 
 ## 維護守則
 
@@ -41,6 +41,6 @@
 1. 現有根目錄檔案與舊 CDN 保持逐位元一致。逐個 App、Worker、MCP、CI 更新入口及驗收；舊入口作兼容後備。
 2. `road-runtime-manifest.json` 目前包含五個歷史 CDN 絕對網址，保持原始檔案及雜湊，未完成 consumer 移轉前不偷偷重寫。
 3. 已安裝舊版本依賴固定 URL，禁止單靠 repo 改名、GitHub redirect 或 archive 假定 Pages 轉址成立。
-4. 未完成雙入口驗收前，舊倉庫保持原狀；未來正式切換出版方向時，保留相容鏡像與回退方案。歷史來源庫雖已與本鏡像解除依賴，但須先確認任何舊系統的原始資料／封存寫入器已停用或安全遷至私人儲存，才能封存；不能將原始採集紀錄放進此公開庫。
+4. 未完成雙入口驗收前，舊倉庫保持原狀；未來正式切換出版方向時，保留相容鏡像與回退方案。歷史來源已解除鏡像網絡依賴並驗證既有 raw URL；原始採集紀錄未遷移至本公開庫。現行巴士 CDN 必須持續可寫，直至所有仍支援的舊客戶端和發佈者完成遷移。
 
 來源內容沿用原有資料庫及各自標註的來源、權利和限制；此鏡像不新增第三方資產授權主張。
