@@ -1,0 +1,40 @@
+# Macau Transit Data · 澳門交通開放資料
+
+澳泊 ParkGo 的公共交通資料整合入口，涵蓋巴士、輕軌、路線幾何及已公開的 ETA 資產。
+
+**資料網站：** <https://chihin-lio.github.io/macau-transit-data/>
+
+> 這是公開交通資料與澳泊衍生資料的整合鏡像，不是政府或官方 GTFS Feed。遷移期間，既有資料庫、App 及 API 照常運作。
+
+## 目錄
+
+| 路徑（gh-pages／網站） | 來源及用途 |
+|---|---|
+| `bus-stops.json`、`route-metadata.json`、`route-stops.json`、`operators.json` | 已上線巴士靜態目錄 |
+| `route_polylines.json`、`official-geometry-manifest.json` | 已上線路線幾何 |
+| `lrt/` | 輕軌官方公布時刻表衍生資料與清單 |
+| `models/`、`road-eta/`、`corridor-baseline/` | 已公開模型及道路 ETA 資產 |
+| `sources/dsat/` | 來源資料庫的四份站點、路線、營運商 JSON 與兩份 DSAT CSV |
+| `sources/bus-catalogue/` | 舊 bus-data main 分支的五份公開目錄／時間 JSON |
+| `_mirror-manifest.json` | 每個來源的 commit、Git blob SHA、SHA-256、檔案大小；可驗證資料來源與一致性 |
+
+`main` 保留鏡像維護程式，`gh-pages` 保留已驗證的公開資料。DSAT 來源資料不是更近期的上線資料，不能覆蓋網站根目錄的現役版本。刻意排除舊 `raw_logs/`、`deep_scan/`、Colab 研究筆記及私人採集資料。
+
+## 舊入口相容
+
+| 歷史來源 | 狀態 |
+|---|---|
+| [ChiHin-Lio/macau-bus-data (gh-pages)](https://chihin-lio.github.io/macau-bus-data/) | 繼續作現有已發佈 App／Worker 相容入口 |
+| [ChiHin-Lio/macau-gtfs-data](https://github.com/ChiHin-Lio/macau-gtfs-data) | 歷史來源；舊 raw URL 保留 |
+| [ChiHin-Lio/ParkGo](https://github.com/ChiHin-Lio/ParkGo) | 現有上游發佈工作流維持不變 |
+
+本庫僅讀取上述公共來源，在每半小時排程或手動觸發時，核對完整 Git tree、逐檔 Git blob SHA、JSON 格式並生成 SHA-256 清單；成功後才推送 `gh-pages`、發佈網站。未經驗證的路徑、新資料類別或缺檔會中止發佈，保留上次有效版本。Repo 內 GitHub token 只需本庫權限，不需要任何舊庫或 VPS 的金鑰。Pages 失敗時下次排程可重試；舊來源及其 CDN 完全不修改。
+
+## 遷移規則
+
+1. 現有根目錄檔案與舊 CDN 保持逐位元一致。逐個 App、Worker、MCP、CI 更新入口及驗收；舊入口作兼容後備。
+2. `road-runtime-manifest.json` 目前包含五個歷史 CDN 絕對網址，保持原始檔案及雜湊，未完成 consumer 移轉前不偷偷重寫。
+3. 已安裝舊版本依賴固定 URL，禁止單靠 repo 改名、GitHub redirect 或 archive 假定 Pages 轉址成立。
+4. 未完成雙入口驗收前，舊倉庫保持原狀；未來正式切換出版方向時，保留相容鏡像與回退方案。
+
+來源內容沿用原有資料庫及各自標註的來源、權利和限制；此鏡像不新增第三方資產授權主張。

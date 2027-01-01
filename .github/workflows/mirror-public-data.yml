@@ -1,0 +1,74 @@
+name: Verify and mirror public transit data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+
+concurrency:
+  group: public-transit-data
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.publish.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify all public source Git blobs and stage data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/mirror_public_data.py --output "$RUNNER_TEMP/transit-stage"
+      - name: Update verified serving branch
+        id: publish
+        env:
+          STAGE: ${{ runner.temp }}/transit-stage
+          SERVING: ${{ runner.temp }}/transit-serving
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin refs/heads/gh-pages
+          git worktree add --detach "$SERVING" FETCH_HEAD
+          rsync -a --delete --exclude=.git "$STAGE/" "$SERVING/"
+          git -C "$SERVING" config user.name 'github-actions[bot]'
+          git -C "$SERVING" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C "$SERVING" add -A
+          if ! git -C "$SERVING" diff --cached --quiet; then
+            git -C "$SERVING" commit -m 'data: mirror verified public transit snapshots'
+            git -C "$SERVING" push origin HEAD:gh-pages
+          fi
+          deploy=true
+          # Retry a failed or stale deployment even when the serving tree is unchanged.
+          if [[ "${GITHUB_EVENT_NAME}" == schedule ]] &&
+             curl -fsSL --max-time 15 "https://chihin-lio.github.io/macau-transit-data/_mirror-manifest.json?run=${GITHUB_RUN_ID}" -o "$RUNNER_TEMP/live-manifest.json" &&
+             cmp -s "$STAGE/_mirror-manifest.json" "$RUNNER_TEMP/live-manifest.json"; then
+            deploy=false
+          fi
+          echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
+      - name: Upload verified Pages artifact
+        if: steps.publish.outputs.deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/transit-stage
+  deploy:
+    if: needs.mirror.outputs.deploy == 'true'
+    needs: mirror
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy verified snapshot to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
