@@ -28,7 +28,7 @@
 | [ChiHin-Lio/macau-gtfs-data](https://github.com/ChiHin-Lio/macau-gtfs-data) | 歷史來源；舊 raw URL 保留 |
 | [ChiHin-Lio/ParkGo](https://github.com/ChiHin-Lio/ParkGo) | 現有上游發佈工作流維持不變 |
 
-本庫僅讀取上述公共來源，在每半小時排程或手動觸發時，核對完整 Git tree、逐檔 Git blob SHA、JSON 格式並生成 SHA-256 清單；成功後才推送 `gh-pages`、發佈網站。未經驗證的路徑、新資料類別或缺檔會中止發佈，保留上次有效版本。Repo 內 GitHub token 只需本庫權限，不需要任何舊庫或 VPS 的金鑰。Pages 失敗時下次排程可重試；舊來源及其 CDN 完全不修改。
+本庫僅讀取上述公共來源，在每半小時排程或手動觸發時，核對完整 Git tree、逐檔 Git blob SHA、JSON 格式並生成 SHA-256 清單；成功後才推送 `gh-pages`、發佈網站。未經驗證的路徑、新資料類別或缺檔會中止發佈，保留上次有效版本。資料與線上清單無變化時，排程和手動觸發均不重複提交／部署；需要重發同一版本時才啟用手動 `force_redeploy`。Repo 內 GitHub token 只需本庫權限，不需要任何舊庫或 VPS 的金鑰。Pages 失敗時下次排程可重試；舊來源及其 CDN 完全不修改。
 
 ## 維護守則
 

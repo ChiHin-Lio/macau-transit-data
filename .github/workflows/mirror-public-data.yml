@@ -2,6 +2,11 @@ name: Verify and mirror public transit data
 
 on:
   workflow_dispatch:
+    inputs:
+      force_redeploy:
+        description: "Redeploy the same verified bytes even if live manifest is current"
+        type: boolean
+        default: false
   schedule:
     - cron: '17,47 * * * *'
 
@@ -33,6 +38,7 @@ jobs:
         env:
           STAGE: ${{ runner.temp }}/transit-stage
           SERVING: ${{ runner.temp }}/transit-serving
+          FORCE_REDEPLOY: ${{ inputs.force_redeploy }}
         shell: bash
         run: |
           set -euo pipefail
@@ -48,7 +54,7 @@ jobs:
           fi
           deploy=true
           # Retry a failed or stale deployment even when the serving tree is unchanged.
-          if [[ "${GITHUB_EVENT_NAME}" == schedule ]] &&
+          if [[ "${FORCE_REDEPLOY:-false}" != true ]] &&
              curl -fsSL --max-time 15 "https://chihin-lio.github.io/macau-transit-data/_mirror-manifest.json?run=${GITHUB_RUN_ID}" -o "$RUNNER_TEMP/live-manifest.json" &&
              cmp -s "$STAGE/_mirror-manifest.json" "$RUNNER_TEMP/live-manifest.json"; then
             deploy=false
