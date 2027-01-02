@@ -365,9 +365,9 @@
       "sourcePath": "models/eta/latest.json"
     },
     "official-geometry-manifest.json": {
-      "bytes": 45028,
-      "gitBlobSha": "b38c48f1bdb449440ed9786c591873e1b133114a",
-      "sha256": "1e68ca7d7a160355b0c32febd6ae1d933cf2f62e20c724a781e376c8c6793a9d",
+      "bytes": 45026,
+      "gitBlobSha": "51e06f827f1ccadaa29dc4a5a995d58abe86b720",
+      "sha256": "6764d4d1b77c8b123a64b63744cd8efcfdf4278a898c74e01c743013b8b07577",
       "source": "cdn",
       "sourcePath": "official-geometry-manifest.json"
     },
@@ -591,7 +591,7 @@
     },
     "cdn": {
       "branch": "gh-pages",
-      "commit": "8816061ab09ea7fcbc6e5792c719380449b50c5c",
+      "commit": "83609d8bffae84fec9eee1822647fac9071e8235",
       "files": 71,
       "repo": "ChiHin-Lio/macau-bus-data"
     },
